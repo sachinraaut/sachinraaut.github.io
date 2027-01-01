@@ -1,234 +1,429 @@
 {
- "generated_at": "2026-12-31T02:52:19+00:00",
+ "generated_at": "2027-01-01T02:58:30+00:00",
  "categories": {
   "technology": [
    {
-    "headline": "Entanglement In Quantum Dots Shifts With Laser Phase, Shows Study",
+    "headline": "Why Meta AI glasses are banned in the Netherlands | Explained",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "The Hindu: Technology"
+    ],
+    "published": "2027-01-01T08:11:28+05:30",
+    "links": [
+     {
+      "source": "The Hindu: Technology",
+      "url": "https://www.thehindu.com/sci-tech/technology/why-meta-ai-glasses-are-banned-in-the-netherlands-explained/article71875912.ece"
+     }
+    ]
+   },
+   {
+    "headline": "Digital Storage And Memory Projections For 2027, Part 3",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Forbes"
+    ],
+    "published": "2027-01-01T02:06:39+00:00",
+    "links": [
+     {
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREI0UlJkTTFUbVgyZ1ZXR2NTZ2FWN1RlcjhyZ3JLZ3JjalhselMzU0dBcEV6U19JTFVJWktTaVlQS1ZRY1NXMlFDS241R2NXTEp3SzJZR0JhX2JfbUtJbGhwVUtLOTQ5QlJFSjJmM1R3YjZTWEx6NEY0dko3emc5M05qX0E2NDlyU0JodlNoY1NwRTdJMV9VWnNJZ3ladjJCOWZ6aVRTWGlJOTA?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Icon League: Toni Kroos Exits After Sale as the League Is Scaled Back",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "www.trendingtopics.eu"
+    ],
+    "published": "2027-01-01T02:05:04+00:00",
+    "links": [
+     {
+      "source": "www.trendingtopics.eu",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pUlRkaUhRcVZ1SHZWOHFoczROQVFqc0h3S1NZQjFBbWw4N09qdjdmRTdkZDhrdUFDY1B6VzNhaVBCcVVwa1Y0bzFxcGFDOG5qazlQNjAxSWV6Uk9TVktRSnZJSUpnMzVjVUVNZ01JdDU?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Meet Rowan Schouten, the New Zealand surgeon fast bowlers have on speed dial",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "ESPN"
+    ],
+    "published": "2027-01-01T02:01:00+00:00",
+    "links": [
+     {
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjgzWXVJNGNvRy1wUGlZRGJqNUdVVkFyS2FreVlEcFQ4NlpqLWtUN0tIaEJ4UThmLTJjZmUzVW10aWFJWXR2V2MyV0pHQjktNVJSa2dxd2pEa2FmeHpKSHdNYlIxeEpWRHFTZHgwZERkZWpiT1NidjhxcEV0d2dRS1Q0azAzeURXeGpkem1oMzcxdUhqQVpRNVpVRGhwUHlLcGNBMnBQUWVUZV9VSGE5RUJn?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Delhi HC directs Meta to remove Instagram reel alleging maggots in ketchup",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "The Hindu: Technology"
+    ],
+    "published": "2026-12-31T23:00:52+05:30",
+    "links": [
+     {
+      "source": "The Hindu: Technology",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-directs-meta-to-remove-instagram-reel-alleging-maggots-in-ketchup/article71877227.ece"
+     }
+    ]
+   },
+   {
+    "headline": "iPhone 18 vs iPhone 18e: Expected differences",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "PhoneArena"
+    ],
+    "published": "2026-12-31T20:00:22+00:00",
+    "links": [
+     {
+      "source": "PhoneArena",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXJVeFdGcDg5aThmVi1vVXBmcGp6TzdFcG1JbGpUbHh2eEg1VlFaYlVjR1I3UkFxN01TdEZyWDFVUVRRNTBQa3dyUTl6aElzbVowQkZLTFk4YlRrUTVmUTBPR3JObHlOazJqYXdxMG5Bc1kta2tOYjVSWVMxNFhiTkpHU3NMX0xqSnQ5WU5SUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "MMORPG 2026 GOTY Awards - RPG of the Year",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "MMORPG.com"
+    ],
+    "published": "2026-12-31T19:15:00+00:00",
+    "links": [
+     {
+      "source": "MMORPG.com",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRmFkX0o5Y1o2YU96emlTYWlydnZwYlBJeGppc293QTlVU3RmZkRjSTY4VkNIc3VhSUlIdDRvTFZBa2V6TFpOS2tFQ3BkMWJQVjZhVWtoMHpIeVhCYlYxeE80UW00ZldEb1pzMU1kR2FSNUVqdGNodHE5Q0RITlo5Tlp1TXZDZU3SAZMBQVVfeXFMTWMzcHQwcUx1b3lEWGtlS1VNb2x5Y25MVF9td2RTN21RVHVoOE9yeWxMM2I1WkEwRXRjeHhRYlpzSkRDdUVEUjBWWXZHQjBPcWZ5UzFRTlhyTjVzLXB6cFJUdmE3STBBUzVoc25JdVZpZkNDSmplZmo1YXNvUU5tSzY1SkhGR29nTmNKWWI3VkNPbkhZ?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "TechCrunch"
+    ],
+    "published": "2026-12-31T18:30:00+00:00",
+    "links": [
+     {
+      "source": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BcXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "South China Normal University Maps Quantum Atom Interference Patterns",
     "lang": "en",
     "coverage": 1,
     "sources": [
      "Quantum Zeitgeist"
     ],
-    "published": "2026-12-30T23:59:12+00:00",
+    "published": "2026-12-31T17:28:59+00:00",
     "links": [
      {
       "source": "Quantum Zeitgeist",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWTBwb3M1V3M1bUFoNS1VaGs3WDMzMnhfZWVhbDB2RmtteURGU2NxZWU0cl9QbXBua2xsZnZsNU1ucEpGWEpGbXR3ZkpNV09aRHJzV1ZfQll4SVB0YUE2LWhKMXpYOHo2YWNXak12b0U0TnY2MUZWNzJNbkw3MXpWMmhCRVFfT2lXTDJ1Tk9aZGdWalVm?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa1ZnOVM5WjV5RVZkaWE2RnYtano0RFE4NE1Cb0ZhU0VRX2ZqbThGWFlQWDllX3F4bGszcTNidHR5YW1MdXB1QUg5STVYRXhTX2YzZ25NQnhDbHhDd3poYlJlSWduaWNfdUxBWHVtUUdFRjNwVTUtZjhJZ0hYVjUzNkhUSi1GMHFNdWp5WmRZQUdCWDlvRXRV?oc=5"
      }
     ]
    },
    {
-    "headline": "Snap to pay U.S. States $350 million, strengthen teen safety measures on Snapchat",
+    "headline": "New Year’s (Cycling) Resolutions: What’s In and What’s Out for 2027?",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Hindu: Technology"
+     "BIKEPACKING.com"
     ],
-    "published": "2026-12-30T23:58:14+05:30",
+    "published": "2026-12-31T17:15:52+00:00",
     "links": [
      {
-      "source": "The Hindu: Technology",
-      "url": "https://www.thehindu.com/sci-tech/technology/snap-to-pay-us-states-350-million-strengthen-teen-safety-measures-on-snapchat/article71874069.ece"
+      "source": "BIKEPACKING.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4Q2d6OWhDLVlBaFB0TG9TMUFwVV9jSTZBNnNRZndkX2g3Skc4dUhOSXdPc2FxeS1Kc0VXNzRscFEtSTVxY2lyel9ZZ3Z0dzRwMVc3c1BMdUJlOTRvUjJReTlEd2Q1OGt2d1pQdlBpS01KUQ?oc=5"
      }
     ]
    },
    {
-    "headline": "A T. rex weighed about 22,000 pounds. A new study finds it walked on its toes like a bird, about 20% faster than it could have flat-footed",
+    "headline": "Ferrari V12 patent feeds its pre-chamber straight from the injector",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "Futura, le média qui explore le monde"
+     "AutoNext.co"
     ],
-    "published": "2026-12-30T23:22:30+00:00",
+    "published": "2026-12-31T16:42:13+00:00",
     "links": [
      {
-      "source": "Futura, le média qui explore le monde",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOa21hbS0yVkNxdjN2Tm9oU1dkQ2NLRkMtMkpaRm1aUjE5TjBCQzN5UVExVnZNUGxoRHdIRU1na3FNa1pMMDh6TzhLczRGZHBuTjRYcU8zQ0twWTllREdDQWw2SWppZTYycTZDT0x4Zm13WGNNNHJ4cTR3cG80SkVkcjIzc2txVS1laDBrclZIeGpmV2cxdENvMkxNVGJQWmROXzk4ZnhBWFlIWXhKakVlcThiTWVDN0JFTFNoVmVEc1ZEdklUd3ZIdTBVdkdSWXJZY3lpMG9HYW5IOTZFUmpCQVBkX1VSMHhBNzNzX091eEJqRG41aE55QjdMb1ROTEt2a3NtRl9ETQ?oc=5"
+      "source": "AutoNext.co",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UOGVCSld2VEpPb3ZkNUhscV96S1FvWjlLTXZlX0tKYy03NFlyam1CQWI2cUluY19hMW5yNjZtOURuQ2t4UC13eHNFNUlBQ2tRblZtTWVuS2ctaVBrUWswTWVna254ZFVRbVg3T3Bnc0ZrM1pWWHdV?oc=5"
      }
     ]
    },
    {
-    "headline": "PineDrama reaches an estimated 144M downloads as ByteDance bets on free dramas",
+    "headline": "Apple iPhone Security at Risk as Hackers Target Newly Discovered iOS Flaws",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Rundown AI"
+     "Modern Diplomacy"
     ],
-    "published": "2026-12-30T22:54:16+00:00",
+    "published": "2026-12-31T16:09:19+00:00",
     "links": [
      {
-      "source": "The Rundown AI",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNHRoaTRMYXhCM0pzWEdieUM2dUhnM1NkM3BYR3hicDVFZkJMWU94RjJvdVdvZm8xZjFfc0hobHF5b2d2bTF1OFJ6cEtZNWstLVYtc3VLSzdCakNQb0tFOGJRQXRaU3BabDBKQlZWbi1HWU4zR2FuaXFRVm94bXZFeGhoU1NhSldSYXU0cA?oc=5"
+      "source": "Modern Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNckdYQi1oMTZHbVZjcXVoVmpxbGxZOHMxajNiaEk1TVdTMlZLZmtnWjdDbFFtaUEzdFg2R0ZSdHNid3ZpTWNDd0ZWX0pxci14RzJMenk0WlJtWDFzaHBHUDdsY25FMUNuX1BXdGRWcGZKMExaQXlqSktiV3RVeG01U3dFQ0hqSENJbWFWZmZLZU5DWnYzTWFROE9rTThWQkE0dE9pSFlQX1NwczZyTXhQa1VRNA?oc=5"
      }
     ]
    },
    {
-    "headline": "Three tech stories that shaped 2026 have milestones in 2027",
+    "headline": "What the hell is ‘lore,’ anyway? Marketers aim to tap into the year’s buzziest buzzword",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Rundown AI"
+     "LinkedIn"
     ],
-    "published": "2026-12-30T22:53:19+00:00",
+    "published": "2026-12-31T16:00:23+00:00",
     "links": [
      {
-      "source": "The Rundown AI",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOOFROS1A2bGd3WUIzSGxIaEpfYXg5RF83WUN5SEYtcXlmc0x2YlM0am9icjBWaHYxVGN3UzQ2UzNkLW5jWTJtMHh1Y1prOGVYdzZtNU01VXhYNUQ5eDA2SkhOaFd3N2h0OXJDbnU5MGRvdw?oc=5"
+      "source": "LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVFVZbHVnWEMwLXJNLU1YeS1ENWhwX3J4VmhVMmhaRVM2S0hFdGhEakZmX2xsQ3dudFJPUHlZenJCU1hEOURPSFVuWDZnV1NuZWtWU243cUNERktFRURxTDBWdVp4VUdPR2RMNHkwUmNpTVNHeFNWcEdONzBDWUZUM0hMNWxBbkVUVHQ1X0ZnQjN2RlBfOVFFMkhidVRzbFBEaGc?oc=5"
      }
     ]
    },
    {
-    "headline": "China’s push to bring robots into everyday life",
+    "headline": "Fate/EXTRA Record Game Shares Opening Movie, Theme Song Details, Anime Short",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Hindu: Technology"
+     "Crunchyroll"
     ],
-    "published": "2026-12-30T22:30:01+05:30",
+    "published": "2026-12-31T16:00:00+00:00",
     "links": [
      {
-      "source": "The Hindu: Technology",
-      "url": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece"
+      "source": "Crunchyroll",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkdUdHQ2TEtWSFN1a0tIOFV3Ukd0TzRsZ1FsaGgwTTQ1Y0dSSmpGd20ta21UMHNQdWJIMEpXY0ljS0w5OHV4TTk0WFhtWUNWMmFyQnZYUThlZ0M0NU1SdWlQX2tHS2JrU2NibkQ5bDkzTGFjUjVuc0xNVlltTWd0VkJhT08xODhiZW02elVJVGR4RTVuOHJxZmg4T3NfTlk?oc=5"
      }
     ]
    },
    {
-    "headline": "Samsung reportedly sets February 17 for Galaxy S27 Unpacked, with four phones expected",
+    "headline": "Samsung may keep Galaxy S27 prices flat, even with memory costs rising",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "Arageek"
+     "Android Police"
     ],
-    "published": "2026-12-30T22:13:01+00:00",
+    "published": "2026-12-31T15:56:21+00:00",
     "links": [
      {
-      "source": "Arageek",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbUJha3lzRko4VWUzeEtwMTJoQXI3SU5UZ0x2ZmQ5QW95TU1LcV9sUHF3VW5ManBwNUJyNEgwb2hzLTFrYm5SQkRaeVZLY3dGYzgzcFllTi1na0wtVGhiSUJCdXJ3WGlETTZud3ZGV2UtOVNVMGJxbG80eERvbUdrcGhrSHVzWUVqeU52UFBTa3pHNmx6M1lWRlluT0pVREtLa3lmZGlIckZjSHpwa1NFdDRR?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "SAP Tech Leaders Less Sure 2026 Plans Will Hold in 2027",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "ERP Today"
-    ],
-    "published": "2026-12-30T21:34:33+00:00",
-    "links": [
-     {
-      "source": "ERP Today",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxbU1FOGxPU3NWdk9lM09XSFQwZG1CYVFxRzlyNWpxaG5nT1NMaUpTTkNxNTNvcVUtU092eHBNcDNLVEVFeVJxUnZnNllxbDI0Nmo3NW1XcWVKOERkVGhtekZRcXdEZ1hMdUlKYmlRbw?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Chart USD Index DXY Update: Fresh year highs - studies impro",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Continuum Economics"
-    ],
-    "published": "2026-12-30T20:55:00+00:00",
-    "links": [
-     {
-      "source": "Continuum Economics",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYVpZbWNWbUNIUjF1dEZyb25pQVpBR1ZxYmdCb05yaUtXMkJ5VUV5V3hSXzlQTHQySHEzV2hwdW9MVHp3RzFDWWhlUF95RDhVR0VRYzFSMVRDelhLNmk3RzhFc2FDb3RPeFA4WG91UUs2VVU5LVZaNWhOUVAzMkNIel9keGd4ampHbzZqR254ZWpfTlRMc1dOLUF1R1FJOHl0NmhOQjl3?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "GTA Online New Year's event update: Date, duration, free rewards, festive items, new heist objectives, wee",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "The Economic Times"
-    ],
-    "published": "2026-12-30T20:20:56+00:00",
-    "links": [
-     {
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPdEotLWhpVmxYNDJkR3N3emNCRW5TZXRBY2d4azdOWWMtRGdUSTF4WktVUkRxcVBxdFFjY255WnNBcDhZVHFaUGFNLXRqYm85d1VQVGxIS1FJbzV2UGdCbTdfTk83aHdZNTBUN0pKUXRZVzh2NjBKYXF4ZGlmbml2dkIxWjNNSlRacEN6QlozT0M2TWJMVmg3OUVxQXQyNHRkOG5ycGZBMG4yOG9Yb29RdnZFSFZxRzcyYXhCQzYtNHNKenVNa01VSHROQ1lhRnFvb3dFNkJiTWZjdTNTeTBkTlJ1NzFsLWU3VzdUbndRNWt4aEJvWmxUcF8tN0N5MGctUXBDQks3NmJUbkhPVUhBblJRSUxOZ9IBmwJBVV95cUxOb21iZW1ROVI2anRpVVlLcTdvU3dKa2ozT3hsdVRZeV9Kbk5zUEk4Znl0bjF2MHJoZ2xsdEJETGNRN1ZfTThLMTVxMXp4eEJrMXZyLXVXWlFTQTMtX2MwWlo2SEYzZDVnY0s2cG84YXUxR1FZeGQtNEZsUG1IUV9iSWdIY19XVl9WNThrTFZCS1AyV3ZScW1LSlRSVUV1em5FajJGcVhkSzJDYl83MW9kYU1KcHVzNE9Ic05ZbHFVOFg3a0JOUnZWTnpXMVNjVmtmUXhvTXY5cVZyMnQ2UUo4b3pzeGViMU03YnphNWhCc3NQVVRkbkJSNEpMWmstY1RmQ3lUQjkyWE4zaDVQVmJDbC1oVzRGdFZoakZN?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Google Antigravity for Android hits 1 million downloads on Play Store",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "9to5Google"
-    ],
-    "published": "2026-12-30T19:29:00+00:00",
-    "links": [
-     {
-      "source": "9to5Google",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44MWNkQzhFQVFER3pWeW02TVZtTXNqYUZDTGp6TkJTVjRQbTgxNXZRZnNLX2c5YlZPZV9oRW93OEJCWjNkSmVfa0tFM1REbGo2TlFKTXNvZVQzdHI4STQ4SHNfdHNMcHQ1OHgwX3c4NHRGYjllY0UzMWYyMA?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "P7 data stealer campaign uses steganography to infect iPhones",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "SC Media"
-    ],
-    "published": "2026-12-30T19:16:47+00:00",
-    "links": [
-     {
-      "source": "SC Media",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVZKdmg2dDBrcUROUHlFNzljOE56MEtJQVBCSWFHc2xRUG1SX1hLVi00cXoxX1lyVElBR3drWUdlQzk5X25TOHNkOHNrM0xkSV9kS280Sk5yS2c0dGJBS2hsUmF2eEU5MG9qdm5DMk1KRDdocC12eVVqQTlTT2FTbU1sWk5CUGhMeTJ0enhyaUVvWHJwOHc?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera - GSMArena.com news",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "GSMArena.com"
-    ],
-    "published": "2026-12-30T19:09:02+00:00",
-    "links": [
-     {
-      "source": "GSMArena.com",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUEQ4Y00yWEJ0ZXdJQ1RJTHpTZ1FqcXE4UDRFS1Frc0N2WUR5OEsxelc3Z3JCSGlJeEpsakRQMTd0LVFZYTBpOVBOWmlWV2J6VWN5UlY1cUN3Nk1NaDQwczgxZnRQaEJuaHF3R2hMLTZmREhSWTcxd2dPWmg2U2Q5MG9JZ1daTmt0bzA0MWJFZWJEeDBBVlcxVnhOc0pibkE0SS11MDFDdG9zQmvSAacBQVVfeXFMTl9Fb0VwYXlTVGVwZW85bGZPdDkwblVrVF9jZ0tnY3RwemJtdlluOHIxSUQwaDdpOEFYdEotc2ltdXJpVlhFLUZ6UnZyeWdxQnhxelFHR3ZxS2cyQTRwdF9KakRQeDUyQWdxYzFybWtLYlUtUzZkWG1XdGZubTdWOGVURUxSVThfNFJRSFdDang1ck91Rko3RHpSWVd4amxZdE00endtOGM?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Top 5 Articles of 2026, #2: Prominent People in Packaging: Ally Petschke, AirLife",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Healthcare Packaging"
-    ],
-    "published": "2026-12-30T18:29:03+00:00",
-    "links": [
-     {
-      "source": "Healthcare Packaging",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU3JlbXk0VXdPUTJ5MVg0UHVVNXhqOXRMdDVKcnFib1RuNk5EdGhFX3dueF94bDNOYjZhRFMzRG5DV2NsNEgtM0JicVprdmt0UlVwV1BMMXAxeXhJcTlJaG1QSzVEYXBtZGh2bHZ5dV9haGhqNzU5VGxDcEpJMjdUUEFZc3RhMlFGdnFrNTNlc2std1NXNlgycm1BMm85aXl5cG9ubV9TLXk0OU11RGYtczRfdC1rUjZ2cUFhZ1lSNW1YY25JZXJ6MVk0dEd5clE0VDc4cnV2TDA4cWtwTFpKdkM4eEl4MFg4bnIwaw?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Microsoft Dynamics Partner Roundup: Foundation management; CRM AI assistant; Partner acquisitions",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "MSDynamicsWorld.com"
-    ],
-    "published": "2026-12-30T18:08:06+00:00",
-    "links": [
-     {
-      "source": "MSDynamicsWorld.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWF8tZ2NNbDFfLXVLbzdDSVROaFd6T1hSYi1kMTdvTEhQdjR0VlE2QWQ5QnhDZ0RLNk1uRllaeTZKVzRRMjZFVmU3VkwwMkxab3g3SVVyem5JVE1hQ0hndXN4alpvY1hQRWRKLVYyT1hyUjd5Y1Y2eUpockxiRnlZaGh4QmV1QndFMldhNHZOeHhxcEIxUGtYbEdLZW9oTUNvTHpoc0RsaUJmVjVxOGhTd3d5T0xSdw?oc=5"
+      "source": "Android Police",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxZXBualB3VWw4Y2NYUVF0UGtQOFZuaGFqV1EteGFoWXRBZGl5RlpXamNMaDRGNjNMNHdXejdXZTMyaXhfVnNYTlRMbkd4eHZFdDVJQUJiYkVzcGE4OElkTExTd29qdw?oc=5"
      }
     ]
    }
   ],
   "ai": [
+   {
+    "headline": "India’s AI scope: From outsourcing powerhouse to owner of intelligence, global problem-solver",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "The Hindu"
+    ],
+    "published": "2027-01-01T01:30:00+00:00",
+    "links": [
+     {
+      "source": "The Hindu",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTVI5Q2k2a25BdGtQbXhZcC16OWJIVGZUODUxaExHUXhlaUp1alZKT0pucFVqcHg1RzhvWjRHSDZ1akszWVIwXy1QbV9rVkdfdlA1N3NMbFltTnNEeUFtOG5rcmNZQzhPYjJwODlaUV9JTWJDRldkemJmUE9oSW8xSmMwZ3B6UlV0TnVjeDJVcmdNSDlYNzRxU2dFb3VpTlpVR3RlOVU1WEp5LUlJX2V6c2NmajRRRFZVdFcxTE9RYm5xTFRscVlGQ1RwYnk1cjBhUldQX2ZBWm9SZ3J4R0ZEZHpXdXBQeHRD0gHvAUFVX3lxTE1CU2RIck9ZYTA0OHFnUmZoeVc2MnlRODRTRzFNVDBpN1I1RUxKQ0xrMmtZeF90dHhDVlB3WlNGbHhfQmxsdU9KejFzeXVIYlowNXpSUkhxZEY3cW9fMEYxOVNkbXdSMFhWNmFtZGFYOFo0WklDOGtHQmxnRWYxRElkaFlacEp1YlJLYzRKTmlOOFk3d2puN3FsRGtlSXdyY2dGTlFNSWRQeU1neGZ2RXc3RkN5dnJxQXlISG5hak16Sk40UUNOYVJDX2FHcEFsb2ZIbUlYZXJUSmUySmo4eF9jWmk3Z1lIZ1lnVXJ0bVFJ?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "When AI Becomes Bhasmasura: The Growing Need for Human Wisdom and Control",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Indian Masterminds"
+    ],
+    "published": "2026-12-31T22:26:16+00:00",
+    "links": [
+     {
+      "source": "Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSDZyby1KMmEtcTdfYTNOdUR2d2Z5WGVpMzRMeEhKVm1EaFF2aXVIcVZ1Tmc0VUpMeXAzOHRqelNBZmw1NkpIR20tVThjWl9WS3Eyamc3emd6MkFhVUZSandSaHhrVWoya1NZZmFXejkwYWtkLWU2WkpIQVFrLXNZYnR6ZVNhMUhUNW9wb3JPY3ROeWg2MlktTWZvc25FS0l3S1I1QTVXSWhiNnJhdmZiMVlDbUVkOFhfcjhhS01rQmRFQ0VPcF9MNm9FX2NIOGJ6cUlEMDFvWFJ5VDlFYlJPS3VMLUg?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "India's semiconductor and AI investments gather pace in 2026, focus shifts to execution in 2027",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "The Economic Times"
+    ],
+    "published": "2026-12-31T15:17:50+00:00",
+    "links": [
+     {
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQzFtSVRGOG1KTC1SRkRZQXJSTU5iOHpOVGljRHFRTVR2LTRqY3VxSkJraUJhN1dpcDRWbVJrRTJwYm5FS0tWakd2S3JCYS15cE10bWN5YXNiT2p0Y3BLQlUzX29GTG1nMDhLWEtTNWRIeHpmanlPOW56NW5vZU1yMlR4akNjaGJOV0ZRbl9yZTBoSVBoN1JGZlF6czE5NXFzU1Y4VHBRQ0tCaHExa2Z1TjY5OW8yUXc2aGlrMjFGVHNacDlRY29aQ0lyOFdweEhMZ2hHaFBoSUh0QmFhZFZHQTNoMS0zMDh4N2xnaFNHQmFfVlNtSlQ1dm53Q2NOT3BNQllTYU9Ra9IBjAJBVV95cUxPa01OcE5xWmhvVS1FcDItQ2JKdk00bi03VmRlb1pNNWxWM2NGN0lZZjltbGRTVTNMUmxCS080T0c0dkhHUjc5WnMteFRtRExvazBwckl5OHdWUzkxRVJEVXhhX2ctSDhZUVBBMEtDdmVfeU56SGtBNXRuWkpueVR5MnJfMlRMNXdXS0VHMWVRQUwzaTlrSXQ3V2tjMzhiU0k1SXV6RXljS0dvWUZ4RjVpeGxoakY4cEhXOWZvcFZ0S1BPam1WcUVuUnNTYTBJR1IxQmoxLXlqZElHcnJsSFhmX2RqNWxOQlpzM2QxVWJRelhGSXhNUWl4Uzc1dWR1SnZVcVd1MmV6ODBNeFdG?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "AI pilots won't cut it: India's tech firms face pressure to prove real value in 2027",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "ET CIO"
+    ],
+    "published": "2026-12-31T13:30:55+00:00",
+    "links": [
+     {
+      "source": "ET CIO",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWDVoZ2YxN25UUWw3OUtzOGJvSUVLUi1obTdTdmpPUG9lLURmSk5Ea3lmOE9zQ2NIUzJ0bmFVUmI0b2hTNVpmU2hxU0hkV1RNaTRvV3hFQ3VYZktSRzdDUm9BOUFQb3h1bkllT2VvcWJhNlBZLTd3OTJpbUl4X3p6VldWaV9uY3loakozdkljSkU2NHk5QnBMWjQ4ZEpDZXhtUjFoV0IxMXgxNTFsc0duMk1JR2tNNS1mY3h0SnppNzBQTmtybVNUZUhlNVp1VFduN19iUGNoNm43ZjVlNllIRWVfSGIzUlJDalBIOV9ucE5mY2PSAfgBQVVfeXFMUEVfZWZXdGdRR3hRZmpUdVZ3NGZMUXBXYUx3S3ZNYXh4YkVPc2hqYUd0eEh6bUROanhuMS1pdFloVjRvT2VsZnNHMG1wN3ZrQlBMMllKTDIyU3pDQmplVy1OQWlIaVpBUXFITHBQZlRmcHQ0SEYzTFYweEVlX1JrNXJoZk5ZUGcxZWdJWWJ3QVV6anhPakJSVnVQb2hVbFhfektRaXhTN0Z0TkdMQjNYMUNld3RmMHpNN1ZJUGtMQTQtWDdHWkdKREkyVU81a3oxXzZjTlU3VFFza0NueWF4dFFLOUVsYnFpeEMwSERmVnZmc3BYdFhqVHU?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "AI in Your Pocket: 5 Ways Artificial Intelligence Is Changing Everyday Life in India",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "DD News"
+    ],
+    "published": "2026-12-31T12:21:35+00:00",
+    "links": [
+     {
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc3lhUTgySEpWZHFpekh4eHBEMWY3dEVNTFBPWjRaZXM0NG9YVVRjd3lXcmh4eVN6UmtiR3Bid2p6U1ZRcVNnTUhwanV3cUZ3QjNLbi04UFhfVnJNRHhNUDhNN0ROcVRncldneEVqRmdRU01yM3lDblBCbGpXUUlPV0dhSldKU0Z4NWNFOVJwYXdXRlh3X19DOTFxblBqSkxHdUNQR2g3Ylk4Qy02bUlGNkM1VG9obVJfMWlqZlE1VkthRWJGWnlKbw?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Indian courts adopting AI tools to tackle 50 million backlog cases",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "varindia"
+    ],
+    "published": "2026-12-31T10:22:25+00:00",
+    "links": [
+     {
+      "source": "varindia",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONnBRdEFkY2tzU3l6bkNSWkdWZVVpV1YzYzh2bFdVTzlhYnZKd1RzWkJkb0Y1cFRDWXdrVTYzSUcxYnJCVE5uNTNFaFUxdjlSdzJzZXowdTI1RzBFWk5rb1hTOGZGajlmNHB6QTdXZVNzSlFSSUJ0WkR4ekI3SDIxV3pSNmVtVS1GME9naXlUcGJQSWJaTW5RVjZUcXA?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "AI and jobs in 2027: What Microsoft, OpenAI and Nvidia chiefs predict",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Business Standard"
+    ],
+    "published": "2026-12-31T09:45:31+00:00",
+    "links": [
+     {
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ2xQY3p1NFdwMzJOTHF5dDNzcWNZdXhNUXhjS1BwZktHcUxYOC0wbmNsckZ5NUd5cERVZTQteDVjNlQ1QmxLZGRxTVloSlpldEZWVE9qZ0s1VzREMEtIVkUza1VaRFlnNWswUEZFc2FlTHNJaHF3MV95VFo4dzBNa2NKT0s4bmh5LWhITHl4Uk1reXlLU3FiSDd3UjAyVnB3WUkxcEJkaXdUQWcyaHJheHp2a3g3TUtxbVllVUtmSXFGNVRfby1PX2FsUWN4alZVYlRRWWlSekQzc0ZocFRmc1lVSnZZMTlXYjBMSNIB8gFBVV95cUxOS1ozX3V4eDlJYkFDTldGZ1VtaVVOUEppX0F5dERzS013d0d0TnlKNVhqTFNjamNiUG5Qc1BHd2E2cTdwaGFkcWUxQWVSMTVFU2pJTlYxRFNENng0aGJ2aHB2eUF2aDR6OW0wOXZFcThTS0MzeFVUeGxVaE5JQ2Fubm5zSDBMbUlSbTFtOFpZRm5EZVdCbmJ3TTg3RFJzYXRkZ0ZnRk10X2t6cWJWYThRT2hnaTROOFEwSW5yUEVnTXJ3ME14UjlMcFVxNEVuejVCR2c5bTRwVWRyYzh6OVZ0c09qc19FWnpNM2twZV82eG9xUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Manipulated videos falsely portray cricketers criticising Indian Premier League",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "AFP Fact Check"
+    ],
+    "published": "2026-12-31T07:49:58+00:00",
+    "links": [
+     {
+      "source": "AFP Fact Check",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56OThPeTFqNzhJMmhxWC0xSUp2akZGa29SZUtHbEcxVUo2M0hhNEdvYjNjTnRQaDJLTXNaNE1uX0FTVDMyaG41LUFaZXBXQkk3ZGplbjZZYng?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "ChatGPT आणि Claude सारख्या परदेशी AI टूल्सच्या वापराबाबत केंद्र सरकारचा अधिकाऱ्यांना इशारा",
+    "lang": "mr",
+    "coverage": 1,
+    "sources": [
+     "ETV Bharat"
+    ],
+    "published": "2026-12-31T07:49:00+00:00",
+    "links": [
+     {
+      "source": "ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSnBzdFBCQzZqOF9ROGNrdlpQSkliQkU0SXB2Q05pbTlVbkVwTVhUdlhIc19JeUdtX2gwdHp5cW9iWWVIcG0wamg4czF0ZUsyUXhIUndiTXMxWlZSYUNJcjVpRERvMmJpa0g3WEhLUGl0OEdESXhVcFN5WUZFMW1FOEl3dUZLaUo1dFQyTXF3STJXT01WYXAtU3JSYzFCYllnT3lUYWFGYlVaRkRWd1A4MDFGRUJpNEZRWlZzWtIBwgFBVV95cUxNeEowcVhLZXFKdmJTVl9WVFFPaU5yd2tiblV2ckJiTGFqY1JCX1ZoWXlXLXk2cUwzWUZSQ29hNXBJaGluY3Etc2c4US1sRTFacTlCWDc1UEMzbEVIaWo2ZG9kdm84NjJHN1JtNmxKTUxOVUtnNGVTcWZmcDdfYmhmakw3QmRDMGRtTlZvS0pmNWJLdjg5VDhkR3FhZ2UxbnFvQTVmQTlBME9ScEwtc3VsNWlRcFM4U1YzWHFjN2ZZNi1hdw?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "AI Data Security : सरकारी कामात विदेशी AI वापरताय? थांबा, केंद्राचा 'या' कायद्यानुसार कारवाईचा इशारा",
+    "lang": "mr",
+    "coverage": 1,
+    "sources": [
+     "Pudhari"
+    ],
+    "published": "2026-12-31T06:14:21+00:00",
+    "links": [
+     {
+      "source": "Pudhari",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNamtoTUd4clFZWW5MNi00ZHBNWWZTSzAycUxUOC1Hdll4UWR5ZTVlSGVSRVFoTUpXaS1XVGgta0tpVWhkX2RCdTZnVXRFdHRRdXRUS1pESUhHQWhCTW54UnFIMkhUZ2h3OUd6SWFBOWhKNzNUNTczTUpZNTdZT1laUHJOeF9na2t3VWM0U0NHZEdKMDRpUkRVbE8wV3V6a1FGRWY4?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Tata Power Builds 3.8 GW Data Centre Pipeline as India’s AI Boom Drives Power Demand",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Convergence Now"
+    ],
+    "published": "2026-12-31T06:07:21+00:00",
+    "links": [
+     {
+      "source": "Convergence Now",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQzJXZS14RHFHV25fREJFUlNTUDBCT3lFNlZ2cTN3Si1jdVlZcjg4Ulp3WDJXNEJyam9DRWZvSzltdFBiM1V6ZW5kVlRiLTdUR0lES3FkVWxOMXFMUDNkUWo5d2cwNGFGMUpSSVJWanNMQkp5Q05WY1dlSzNsQ0ozTEgzeG1GVEx1RUJRS2RKbml0M1YzYU9jQ2FfOGpCbFk3S24xeHZLWVo2VDFCa0s1UG5hMXEwUTRiV1htT0E0U2dGN2VPMG1kbC00RXRQdENwQ1oyTzhPMA?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "India has world’s largest AI talent pool, ahead of US and China",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Mathrubhumi English"
+    ],
+    "published": "2026-12-31T05:29:48+00:00",
+    "links": [
+     {
+      "source": "Mathrubhumi English",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZFB5QW9BV3FkT09yWFJlcTFXcUlibDhTR29Kd2lXMW11bk9xNUVqRlVYVUw5akZrR3ZWXzQ3R1g4V3N2OVlKM0diZC1FLUhkOEpPY1JoUnJja3k1WjM3M2RZVlVGRC16OVBUajYxV0JYMHRUY0VSZ0VKUmVsMlcwdWhHQXlrOVhLMWhsSERDclB0ZU5jeEpSZ0dib0R6b1dBbGIzUXZ1M2JvRllBeXA40gG0AUFVX3lxTE1yZVhhcWFyTVBCYjQzNDJkQmFnZFZpSGg4Q1UxV1dFMmwxdUxBblk3Nkhlb18yZGgwNHhJSDFRanJlMkVRbVlvdXNmQnB3QnFoT3lKbTEtUFd3NExPUlJJenVCOFlXM01pRk1vOXBGUmJXRTZBLWRfbWpGbm54MDFZcFU2VXdXVkpRcVF3c0tvUllZYV9HUlMtMGJiemY1eHBMalVQc2ptNFdnaHFwX2twb2laLQ?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "PM Modi explores Artificial Intelligence innovation exhibits at India AI Summit",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "DD News"
+    ],
+    "published": "2026-12-30T19:19:53+00:00",
+    "links": [
+     {
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmNEWTJOcGJfV1kyUnJCRzFwT0R4QlNEdnJGZFZ1aGY3bXZ5RENYTFE1cUNUWU0xM2cwLWdMN2RFckE5aTZIcXZjSUdlOXE2ZFR0YzFOTV9tRjJNMjI4X1lYR3BORm1Gb0h6WWdCNWdYdWt3YlUtVkJjNWQxODcwaVdjeS1qU3NHU1U4ZDM3YmtYLVIzV0h6MHJNa0VISlRaMi1sVi0yZTE?oc=5"
+     }
+    ]
+   },
    {
     "headline": "Google brings Connected Apps feature to AI Mode in Search & Gemini app in India",
     "lang": "en",
@@ -258,453 +453,282 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHk4RGllZ3ZlVndVNTh3RkQ1MWJpVk5fZWtscll1aHU4V3Jjb0FwUS1PZmhmWWJzdGM4N1BKeHBYTjhkYUlCLWZ2ZkdWX2lTV0xKMGI1cEd3VUtYdzVkbzFnVjM3VENjTTZRN0dvN0R3UTZHM1p4alpJSnpNWjBiX3ZZMlh0eW14QXJadW5XNWZOaFI3SFhvWDJSMDVpT2tVVnRjQXVVc2pOSlIxRGtkb3M5YkZkMTZWSERvdV9CZlBDeV9xOUVkV1FRZ0V4UTJlVlBfY3ZHR2dhZ9IB3wFBVV95cUxNTTB3YTBHSm9lYUhaSDVuaW05clRkZENzamc4UnRaYVJicXBaLTFOcU5tc1pNQWJYSlVhRXk2Zl9RUElLZlJOd185MEVPbXB6S1hqVDgwR1Mwb1MzZFo4UFAtMG83QzA5T0RYTm95M2tVRy1FZy12ZThxbllOd1NjbTk1SU9ZdnRmalJZZUo2cGZhVi1rSERqa2x2M0hvRUxtR01JM3ZJM0wtSmowOHk0aUFmem1jYXd4alJTY0E3VlFVQmxhaWhtdFBMWHZUeEJKc2wxX2tydjlUcWhKY0Uw?oc=5"
      }
     ]
-   },
-   {
-    "headline": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "ANI News"
-    ],
-    "published": "2026-12-30T11:45:00+00:00",
-    "links": [
-     {
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb2RoV3A3NWlqdnIwc0ZKNUpUU2ZLYkV2TTZNa1IyUjhnbkhQS3E3Vl9TT01TaXQwTUtYcjRucU1EOHNnUzdGVmktai11VGNHY3lBOXl1YWhrWEVWYVZlYnY5SHFtV01UeTRFakwtclRKOC1rN1d0Y1NkQkwwMkhkV0NITEFTM2xOVEJlNkZXU3g4ZElLc3pFTU5mWERJTHg3SVJqWWNqc0JDZXlwem9WQ0lteFdCT1R6WTNGZU1VTm5TMlQwcmRfYmpmVkFKbktqLUxXRjNDcw?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "From users to revenue: OpenAI, Anthropic, ElevenLabs stepped up their India enterprise push in 2026",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Moneycontrol.com"
-    ],
-    "published": "2026-12-30T11:11:36+00:00",
-    "links": [
-     {
-      "source": "Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSXpXN1FnamEySEVhb0Zuai13OGJFWGZGOTBwbFVpdW1vQWtwbW14YXNiaXk1dzZZeE9rSkk5M3JvWWhIOFVLakRBWDZ3d3BzVzdnS2NnYjhOSDBDTElReXE2Q1RuNWtYQnlGc2FVeE1wVmZndTJDZ1k3bjA2NGk0SUhucWN1NkR4aXFlbU1zejZiUHhqa1NhUVNPbkE0MzhubjIySUhRd1lndVFPdG9xYzFEbm9mU1ZpaDBabm5FM0pHYzRiVVlMeUpfN0VVOTBPSWFoU2h1VnI5TFBfdUFSMWxRV1ZqdzJCRUNacGZvUEJtSVFiSFd6Y3N4ZzhXcjNkXzFkUkxn0gGLAkFVX3lxTFB1dGxkMkJvMVlYckhwQ1V4eG5wNkVhclZhdW5CV1M4eGlnc05MaExTZGNtM1pqeGo5MzZFdnBjM1lCeHM3R3JvU213WDFGT3hmNUNhTlF0VUZRZmw3Mko0YlViSjNlaWZCZGhndGRFU1lzeWI3MFdaWXcxNjZ4UXo2TXNvZ190WGpIWnhGaHE2TTljSW1nMXVpZWw5SDVqNFl6aUV1SFpnakQyMFpvY3A0Wmo1d0NNNC1ObHdvcDZwZkZRNUpfSjlsQVJnRE5yNUpUMlNCSU5EeWxIS1hUTkc4dEhIQ0NaQlJtMjBMbmlEb3A1MEJlU1VVRV9FVV9CTzFoZUFiSjdRTHZibw?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Meet Sanjeev Tirath, the BITS Pilani alumnus who pledged $1 million with his wife Namita to support schol",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "The Times of India"
-    ],
-    "published": "2026-12-30T11:11:00+00:00",
-    "links": [
-     {
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNZDdNYk5tZkhxRmlmTU4xdnlyd3E5d2E4LUU3bWNNZm5FS2VGME1qU2xCYlVJNTNNdTJubzJ0SFBpSi1kM2FwTHFoWU4tMjA3cm5STzg1VUZRNHRqYk5kNjdqUXhNNGpfWDU3b3J5U2laTVZnQmlmYXI4UWJLRkhxbFJmUDI2M3JiSk91V2xkV280UVhVV3VIcktSd2xzRjN3ZXVoSDVhdlVUYW00TUs0MWNTSDlaRVRGejRIenJBdUQyUk4tVE5JNlNxbFp2N1hkSlJ6Rm5HSHJTckxGaU5LSjMzR054NWo3a0wxa1lnYW9XYWdXMkJrMDQwSU1HQWk2VjhqN2M4aHhEdUZhRkhHT1ZIMmFLZlNlNElVbDdha3FwZ01jUWgwNlBBTzg0QTRYNU1IbVd6NFBfVl8zVzY5ZDdOeGhJOWNTX1VEY29JVTlvNVpBX0tBdGI1ZjJOWmNoQTFfUGd2U2IzTmdiTWlBX2tZYzNIbmdjYmlaeXhOUWlLc3YtVEViVEYwdXp4UjZLUVViZnpqSGPSAZ4DQVVfeXFMTU44YlA5NWMxeWF5c09ib3JkYjNoeEtCYUhhUS1lVlJqaFVnZjdwSEE1RXB3SmtZNmhTWWNqei1PUWtYNEtRME5pNHpPamRLZ1dkdHJ4QlI5Ri10VEl1R2tHZ1BlMjRzQ1Z5cVBPOF9BNDVGZlBSSHFiUjZGNVNlbHR1T0JvejBoZ0tJNEIwbGc0Q2ZQb0ZGWUpuUEZtcDhqSEpsTmt6bHRKTmprRzVjcG9VYkhpOWZUSmR4QkZMTGhYOW1aWjhNVEVEMi1lQlI0bnJjOV9sMW1lQ2dLMGpDelNTZV9YT2hFbDBNa2s0TjNacE1fLW1HVGVJaDJYUWRuQ3pOZ21mQ2IyUVY5RkZ3WXRkSlg3TFRqUHB0WTRQcW1Deks3aXptWWttbHhzeWc3TDNrZGlCUFZVMzJYZjg5N0x3NnFHZ1hSeTh3SnBCZWNzZkJlVFFCTkd1SjlIejNwSGh3aUs4OW5Sb2NVQlA5VzF6MUFydTZ3NDduTnFuVmNaS0ktUEh0bGdKVVdrdER4R3B3YXgzSzFZZVBXZEhR?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Andrew Garfield invites OpenAI employees to watch Sam Altman film Artificial",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "India Today"
-    ],
-    "published": "2026-12-30T11:09:20+00:00",
-    "links": [
-     {
-      "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUGhBbnkzRWtUM29hR0d6WEptSUJxMjJuVjRSWmp1Wms5aU5RbjI5MXpvMEtjVHpsQkNFWk9mN1RGQUhkbVplQzhHa3kwQ2xfNWNidnlSUm5HQllWUHBDSHVHNHV2N0FhZUZYeVNpZ0oxYS1nRnJ0aW9NVGxsT001TmV6bkpaemJRdG9PR0I2c0g0WTVfUW1vd2EwUV8yT1hPRnFoaU9fVkFFd0xKeVoyNmp2S2NhcGR6eW41ZnVLOUtrM0xuTm04Ujcxa2VxWVMwUTJsRC05Z9IB3AFBVV95cUxPZHpaVFJDcDY4QV9Lcm9uN05fM0RvSFVKVFJDR3FuYXNpZk0tcVpHUkc2YjZhRU80WEN6T3BPTFdWSjhicW1DOWpNcmpUSy1wVzZPSDJVRTlYNk9zdXpPbXpzeVNEMmc3S0tLU0QzY20wMFdNV3k4YVVJVGY0SEpCOVdGakZIVEpHX1JoWUg4bE5mSDRDUUU2LVlIdC1YVEVoQjhzYXdzeU5uYmxUd0c0QlpZd1FhLTI5OGJ6S0c5YWN4aUxPZW9nS1NBUk1GbXNYUko4Wkp5Mmh6N2tQ?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Will AI Alter The Economics Of Legal Services In India?",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "NDTV"
-    ],
-    "published": "2026-12-30T09:52:16+00:00",
-    "links": [
-     {
-      "source": "NDTV",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcHlZMENiR0tkOVVlZWEzZUxDRWFObFpwWXc5QTdwMm9pVk5BdjR0R1AySXZpdVpsZzZSMGJxWXRNTTFHR3RXTjM5RGVpb3FwZUgzRVlWZEFDTnFzVk1qR2FpUHNDQlNCUW5GSHhyMHBIZ1dFcXZ4eWYwUlZCMllwWUZjblNWbnE0blJmVTFZUG12MVU?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "AI-Ready Management Education: How UGC-Entitled Online MBAs Are Reshaping Career Growth in India for 2027",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "ANI News"
-    ],
-    "published": "2026-12-30T09:26:48+00:00",
-    "links": [
-     {
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ05UM0lfMmdnbUVCQ0tQTG9tSlhFeDVldm0zTllnLW1pcE83dTZZVlFMb0cwd1ZNQ2tCZUI1VzI4cDNLQTRsNndpcnlmbmdtcXJrVFpCT0NUYUNYNlN0N2ZJOUNOa3Z6TWxnWG52QUc4R2ZrcFgtOV9iSDVISzVURzFlWlBJNlRaZGZrdVNxNHgtWE13NG8zeUxERVlLWW54VFloRk5uNFVmNzNvTFFKZktzc09VMjBWaXZsbWhYLVlKSmM4b2R4WWNJZXpZeTJDN0Ftbk5va3NzRkVUaWtpdklqWFcyXzNqRUp2WQ?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "From Drones To Artificial Intelligence: How India's Defence Priorities Evolved Under Modi In 2026",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "News18"
-    ],
-    "published": "2026-12-30T08:56:00+00:00",
-    "links": [
-     {
-      "source": "News18",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSk9KNVlLcU1CZDk4MG8zTEtIaGlmTk5weEJOT3dnT3B3bVBhREp5dGdhbl84OHRLWlpJTTFlSXpvQ3ZiX1B1T1lrNzNCWU1yU2duT0VJa2M1em5HWE5sNXNoU3BuXzNLWEU5dENfSnVDb00tY1lIVU1HVEtqOU15VXkzUEU3c3RkZFB2aW1nNXQ3dUZRemdSNkxpcWxoSkdGdHlqUHM1TXZNbHdnNkFuUHZfSFdPUnp0VWdHZU42T2FSWDQ2S0wtY0xyUU5OUE1FclJKY1Flal8yLUNzbnfSAeMBQVVfeXFMUGxtYTl0QjB5dkt2NDVna1d1bXBUU0JJRmIxbDYwdFFtcmhmck44Rnd6WHBmamtQMzJiMS0ybC1KRUhMZjlfM2p6anBBM205NW5UZzg0WHVBX1ZVRzJOX0JiZnJNLU4tVkNqUmRoVkhmV3RmTWNNaGIyR09XSl9BWTZIT1VJaUtlTTVYMmNwNG1UWlpXRXlFZGhEblVTa2VNaGY3MEhSTjRwb1MzVHFZSlFhcVNJdVBuM0RETEg3T0NaS29rN0ZPalRzS0l3eVowZjUyTldtV1BGRk5LVEZlWUpGQ1k?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "IIT Ropar’s DeployAI Winter School concludes with focus on real-world applications of artificial intelligence",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "India Education Diary"
-    ],
-    "published": "2026-12-30T06:18:09+00:00",
-    "links": [
-     {
-      "source": "India Education Diary",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTFltYXJzRGhYWkxxM0hkV3Jzbm5oem5FRklBRHBRbFNSNHVIV2VmTWF1MGcxQmV4NkVMYmtkazVFbTBuQ3o4WVg5bmlJODA2ZHctZ0R0ODhtQmdGSDZtZEZabUQzbkJqOW14T2hpVjlTcVJxTk5TYWdZbUVZZWNDSGhNcmx3R2FmVW5fLVVGZkNoMmFSenVGT3lXSGVEWGs5ZjNYQUtFejlTUnpQLXcxN2s5RXRwamVSVkVPaXYweFk2YUtKcTdyaG93YVlvc3phN01MN3IxOA?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "India seeks to assign liability for AI-related harm",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "MLex"
-    ],
-    "published": "2026-12-30T00:20:41+00:00",
-    "links": [
-     {
-      "source": "MLex",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMm04dHIwb0l5cTlNNldxb1VvUlJOR1J6Y3NKdTFsbUczVXMzeGk3Ml9NZmJJWGxXYUZUd1dmOF9KUDAxSjVRbkpOS1EtTi13dDRaNi1ObFAwTjIzaDllTlA0RnBESjE4QzVTWGt1dkQ4T0c5OXRINmNDcHZOSTBmWEF0anVWMTJ2bTc4ZndiOGVhVVdJR2pCRU1R0gFaQVVfeXFMTTQtTzZ6bTkzVllqTDk5WE5ocW9Pem1hS2dBcVB5dFM0X19LWTY4cUVCR0NCdlF0endFeW5DQXVDVGszUWN4Y01BcVpmSmlINUdrMC0tSG5tWlBn?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "India weighs need for AI law",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "MLex"
-    ],
-    "published": "2026-12-30T00:14:31+00:00",
-    "links": [
-     {
-      "source": "MLex",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9faFlZazI5SU5oOEw4bWlnNk5BWi1ac1p2STY4Qkt5MlBZSmZxZEhyS21xTm9mUm5TSHF6U1hoeVdxSlMwWk4zcjctN2lSbU92OGpIaU8wazd0Ymh0MzlscXFSX2lvVGFTSUw3U29ENXZZV0t4UlpWY0E5c9IBWkFVX3lxTE11eFE1bnFUN0JTVVRsWU1xTl9kV2xyeWRiNnVsUE5qN1huUWJOWlk4Slh0eGdCckx0UVIxZ1VqMGE5cFl5MDhaU3hCN3Z3TTUzQzN0RE8taGhzUQ?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Parliamentary panel calls for AI-based surveillance, time-bound action to curb illegal mining",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "ANI News"
-    ],
-    "published": "2026-12-29T14:52:00+00:00",
-    "links": [
-     {
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS2NDaURWRDZvYVVpTE9FWkEzZW5VZURwT2dVTG9WaGtKekd1c1pzc25ab01ON3VRQ3lJODBPaGZkeG5IRVdFakFKOGZiNFBLWGxEa3hwX3JBanQ1b0RjZDN2OW55WXIxRGZ2cUNBWW9zS1VCbTRiUGNNUFJnSTdBZzdDbmFiZFUzTEU1NVNaaURkWC1rZnd4cUE1ZlRxdENDMV9xVmlfVEFHWmxYWHRMellPRGtSVVN1dDJpbnk4dTBSX3VYQnFWVENtZUVOaVlQUFdLUWE5SmZNdmJG?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "India's limited exposure to AI stocks could become an advantage in 2027, but a global AI crash remains a risk: SBI MF",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "ANI News"
-    ],
-    "published": "2026-12-29T13:23:00+00:00",
-    "links": [
-     {
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNEpNU3l5U3kzajdxdUZCU0dRSHpWZ3lWcVF3QzZMbkZ2bGNHeXQwS1dudUJSVlJxYXhobGlLNVRFNEVkNjJCU1NxVGF1anF3a0VTSUVleEJmbHVGU0hSdm1hbll5eTRyeHNBMXlVaGxwWWNMcnV0S0FsRDQwaUVaVEhGeVJwbnBvMTkwem5aZXpfbHE1R3FHR3FaWlNMX0NsZ1lrVGxDQWdDenUwYV9Kd1J5SHJJMEtOZmpwS2dfRE5uUVF0czg0aFdVaGJDSGE5dElHV0lqTFVtTFZRLVZhdmtxREFKT2s4Q1VnQVI1bkRNcXR3cjZFVTdB?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "How satellites and artificial intelligence can make Indian agriculture climate-smart",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "The Indian Express"
-    ],
-    "published": "2026-12-29T11:30:16+00:00",
-    "links": [
-     {
-      "source": "The Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU2J6bWdwbHdPb052bzlpVVNXMUI5REt1N2N2bzM4R3RGOEVkUlN1SklYYkNpamhhUWZKeEI3aEk0SnNDdzlmZzZ6S0VXZXpDVzgtTnZSM1NVSWpvN0U4MVRTcjVlcGRqdUx6Szd6a1hHdGlqMWVkQ0NpOWkwMjVNaHo5QXZEc3ZGdk51WEpVcmpHN0s4RHlpWFVQdU14X05hMHd1VDhXRWJxQ1pMeW8yY3JVUks2YUhncmJXak56RXgtQlpmMVZ4X1QwdXhKVFNzb09r0gHaAUFVX3lxTE5MYnRYMklteG1aSUNOZG9ZdUQwU1pYUDN4YklySGh3SWpTak95NC1hZWR5WjQ1X3FxblFfRW9wS3k4THRtOTJyYW5CaFdUTGluTENsLUtrMXRiOWgtSVg5Y21Md2JlMi02eGV0X0xJdXl6LWFTT0hQa3JmZnhoanVtN051ZFl4dVlJU1VrWUFrc09ody1GZXEzeHJXZ29CYjktamtBSS02S2Jyem9zaXVxcy05R291Znhvc2djN2UtbDBPTWN6SnNqLVJnY0xSdGEyckYxaTVnbWp3?oc=5"
-     }
-    ]
    }
   ],
   "finance": [
    {
-    "headline": "मेटाचे AI प्रमुख म्हणाले- माणूस मंदबुद्धी, खरा बॉस AI: तंत्रज्ञान समाज-व्यवसायाला आतून पोखरून काढेल, त्यांच...",
+    "headline": "भारतीय बँकांवर परदेशी गुंतवणूकदारांचा कोट्यवधींचा वर्षाव! येस बँक, आयडीबीआय ते आरबीएल बँक; पाहा सर्वात मोठ्या FDI व्यवहारांची यादी",
+    "lang": "mr",
+    "coverage": 1,
+    "sources": [
+     "Loksatta"
+    ],
+    "published": "2027-01-01T02:30:00+00:00",
+    "links": [
+     {
+      "source": "Loksatta",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT3M2OVl5VmhqNGtmelZzOHdBM25wZTIweGNBQUpBYnVvLVJpTjUzajRxaEdRdTBsOFVtZ1E2aWxTcHVzN2pka0c2MlYzV0hQcTd5czVBQ3hzZEt1bmJ4R3FtVlpXYjN0TkVMUzctMDB1ZkQwc0ZDTjNoQnQ1ZXkzUHI4cno2UmpkTGdIODRtQ3g2Q1FyTGtzQjE3RHp5THFfUi0zLVZPcUNETkplbUdhTktmd1NSd3VXdHgzMEpJNk_SAccBQVVfeXFMTVVObEJoekllZVRETGMyU3FKVVVYWnVfSXpaS2VvdllTVG1GbmxoV3piRWhZWm96aTlxY3FDVWdYZVN3OE95bU1QMjhURWxQQWd0Zm84eEFyOHNubXptQUQ5NTJuYTlvT0N1eEczMDVyWW5NLXlZVmp2N2tCTnVWcEJ1cGYzM0ZWNkxQamVRWjYyejlNeUo0VnNETFdOcnoyaHc4SmpjQUlzZm1FR2JkLTFBdzhQTFBjNmZsXzkzQjVPT0w2eXVRRQ?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "नवीन वर्षामध्ये डीएमआयसीत पाच, पैठण एमआयडीसीत 3 उद्योग येणार: कंपन्यांमुळे सहा हजार तरुणांना मिळणार रोजगारा...",
     "lang": "mr",
     "coverage": 1,
     "sources": [
      "Divya Marathi"
     ],
-    "published": "2026-12-31T02:29:31+00:00",
+    "published": "2027-01-01T01:50:12+00:00",
     "links": [
      {
       "source": "Divya Marathi",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUU1kX1ZQbW1hZHRSSlZlSmJPOEkwQlFzelZfQXZCWkVidEc3SzA3bEM5WnpULUxMTXBFY2RSZjY4MlEzUElpYVZEa3dyQklQeUlFdTJsUEpIZENCdHNvcGV5N01jUG5GOWFqTk12UGh1cVRQajczRE5iYnVLVUtwZDZwZnhyVUQ3WGFvUGFnTU8tUWsxUzFlbWhJbXFaMUdhQWhDeklYeXVZS1NDOHdiZ1Y5ZjhVVkdpWmxBRGlIQ1dQUFhkcVp6N2RNMDTSAdIBQVVfeXFMTkZ6TDhZTTdwZ0k3amRvZmMwNkZMWXFPLW03b2dZVWJjbWdOR3ZGcE1hSWVEb2doaWRLWnEtWEJpT01IQUkzMlZLX29JUjZ2NWkxQ0d4QVR3WXhMUFhSaFhUY19mT3dhbXRYdGo1RW9hSVZka1JqY1R3Vy0tdE9FY1AzWER0ZW8teEItWVZ5WTNQNHk2dmxQTUZ6QXB1WE9FVHlnVTdkRkpvM3c5U3J2ei1VamttUFR1R01WOFdXLTZKa0tzb2ZRdVRFSzFHNGx6SjJB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNSExWV2M4MGFrWURFQ0xBZEtvOG1FaW9fSFktS0h2TE9fM2U0R3NvME5HM242ZFZYX1BadkFieHdNWDZ2cmNxenJ5cXdlSEtETklkZk9XVWtFVVlIUTRzSHNxTjJpQzVfajdPeGVnUHJDSlUtd3RKclZPWVJzM1BuYWlEZG45MTZuOTctQzlhSHVzQUtCUUFsRTEzakx3RGQ3aG9TcjgzZ0RERUFTQW94RTlCVklRc24yMkhJWkF5a2E0TnJpZ0ZldjlyWU5xZzdSbjM1WDVtQXFjWXdaN0hFaEpWd2J0SjlleTBLYVVGS3J2RTZ5Y0I3bmNtUi1RWEdJdWxEWVh2cTNuY1MwdFMtVjhkTkNQYlIxZnFkZnBIbDlrZDFNY19EaDd2MEpBVDBzaGZQVWZtdTFNVEF6dk5mUFJlYXdILW93d1NzSlh2OEZVbl9n0gHaAkFVX3lxTE0wS0l2NWF1SXhpbXZtbktObG9vb2xsNVZaMXMxMjRrWElaUDJWR3hjQnRhQ1FOdXRvaXJfYkl6M2hoT0dDaWVqSkZEZDRCcjB2c2JKVTB2dDg3OTZYM1hZX2M4TmVySkxtQ3haRm9OVFVtcTZITVplSldqbWNKTXhua1JLZzQ0cGJKM2hHSDdtSUNGVkM5bEExLU5URmZjb3JqMHFzc2dpMGxEMm9xMlY5anRJZjNuQlA4SjZtQWc4VnluVXBWSWQ1TEdfU0VsUmU3Wk12WlVVMkd0dUZHeHVvWURpeF9Rc2dvOG9xRHlWeHgwd0dFNVZfUHRoeVJWVEp5V0N4T3FrUHNibUJId3ZEV0dUajV1cGJVcGl3a2c0RmdDdkI2X1lwYlhNcDcycHRjUl9aaWt1TWZnNlJfaDA4YTltaXVFVGdPOFlteHoxcnI1SS14VlVZbkE?oc=5"
      }
     ]
    },
    {
-    "headline": "Satara: कूपरच्या ट्रॅक्टर ग्राहकांना मिळणार वित्तपुरवठा सुविधा",
+    "headline": "New Rules 2027: 1 जानेवारीपासून 10 नियमांमध्ये बदल UPI पासून WhatsApp, मोबाईल, आधारकार्डपर्यंत",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Dainik Prabhat"
+     "ABP Majha"
     ],
-    "published": "2026-12-31T02:27:00+00:00",
+    "published": "2027-01-01T01:13:18+00:00",
     "links": [
      {
-      "source": "Dainik Prabhat",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnNGYlBIQmJ2QUtJZmlEazZSdTk2NUw4QU93UjRPUVdRM0Y1Y0VnYUZLSWRYVWRuYjMtM1RwRGVrOHJZdzZyN0d5NHpSUGhYRzk2VUlhcEdCOWtmeEVBUElhdDhEbzhKZGtINkVQRHI0SG82QTh4Y3IzQ2wyYXFpeWZuLUpaLVpGRXhz?oc=5"
+      "source": "ABP Majha",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQm52LWhla3ZpcnJxWVpUN0s3MGlqN3VvWlZGODRIdlFjQTRkeEhoRmdfbWZoWXpfVTFIRFV0QWNjaWhpQUxqUmlhT213ek1wQ043dWRhR0R6dGdCeHlkT1B5a1UzQmFYQTNtTUtORV9SRmtvUV91aHNMby1IYzV6TmpTdnZ0b0tQM1kyR0JUdUdQQ2Y2dFRNZ05SZXdvZUoxZzRNVXprOHdjeGxXRHlGN1VmQ3Ridm5YbWVxY3JUOTJwOGFmWXNEUlpaNXNQeDI4MnpMQzdZTFdtbERwYmJTSnZHNWFPa2RoTlFTUUE3UnBhYW_SAfgBQVVfeXFMUEdaWmE0UW1Nd2hqU3VOOW8tVl9QQXdfRjkyRnk2ZDFCSG55c2NSOTBGQVdieXZXVFFkOC1CalNLRlRRTG9ZQXF6SnVncktGcE9zVWNiWEJiMzNqLUpibTIydXM0S0NZTTMyNkI3ci05SlUyUTJkRVNJUVJvT0V1Ujd3eHJmalV6c01IZ0V5MXNob0VXQUhxZ0p6c2FFeTM1WFdFOUFLZ0tvUkVaaHhLRDNTdC1aOHkwa213b0psTW5xMmdxMTZtdkJoQlJ4bmFKcFZLaEtDUVQ0cDhXMkxEZkF2NVNRV2k2cnNqdWRHRGV5bUtOMmhfY0o?oc=5"
      }
     ]
    },
    {
-    "headline": "Alto, Swift की i20? कोणत्या हॅचबॅक कारची पेट्रोल टाकी सर्वात मोठी? जाणून घ्या लिटरमधील क्षमता!",
+    "headline": "ICICI Bank Down: आयसीआयसीआय बँकेच्या डिजिटल सेवा ठप्प; लॉगिन अन् ऑनलाइन व्यवहारांत ग्राहकांना मोठ्या अडचणी",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Navarashtra"
+     "Lokmat.com"
     ],
-    "published": "2026-12-31T02:04:00+00:00",
+    "published": "2027-01-01T00:15:00+00:00",
     "links": [
      {
-      "source": "Navarashtra",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQXFYeDNrR0NZZG9MNGZTNVl4akNKYTI2eGItUTEzNGcyNU9rVzRTeUQtWTR5MlpTaGFrRE1MSXNDbTgxWGtpOXdUMHZHQXFoM2xRVkQ2RkxzQ21CMDZjMXlreVVxQkFNRGM3Ukg5ZWp2ZnZKLWRXVnR0ODFiM2I2ZGNSd3lDX09LOWNidW9SZmJYSm1TTHhaNFdObGZRQmhzbXdBb1BwbzRYd3VPYUFmTjhYWlNrVUhlMHZqQjJPRkkzX0FxenEteWxEeWVuVDlpbDdRTFpzM0JtTVR2OVHSAd4BQVVfeXFMTkFxWHgza0dDWWRvTDRmUzVZeGpDSmEyNnhiLVExMzRnMjVPa1c0U3lELVk0eTJaU2hha0RNTElzQ204MVhraTl3VDB2R0FxaDNsUVZENkZMc0NtQjA2YzF5a3lVcUJBTURjN1JIOWVqdmZ2Si1kV1Z0dDgxYjNiNmRjUnd5Q19PSzljYnVvUmZiWEptU0x4WjRXTmxmUUJoc213QW9QcG80WHd1T2FBZk44WFpTa1VIZTB2akIyT0ZJM19BcXpxLXlsRHllblQ5aWw3UUxaczNCbU1UdjlR?oc=5"
+      "source": "Lokmat.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQWJpR2J4amh4NlNzdzV4YURVOUl6SnRtb0lGSHRqRzg4UUNCa0FodEV0TnA0Qk5hX0RDY3hwNlF4UDd0TUtDa29naVN4NnBQYm0zbU9SVzdMMGw0czVDSEI4R2c5Wno4bzNJbU92a3p2VEQweFNDLTc4a052aXU5cGpXbXdvYkpsQV81QnU1czd0aGNPTmJEZlgzMG16MkZJTjZmdHQxbkVxbHdYT0ttUENIdTJUZmRhM2N4aS1QODI4ekhDY3BJVU1YWmdmOXA5Mk1rYWd0d0NBUWR5a2tjdTgwNGxJUTJSaHk4UTA1Z9IB9AFBVV95cUxOUnllRXQtYnh3a0R0WTdaQ2xrU0ZGWlVKZ3dndm91VGRUZl8tRV9GS2pzMnZMQmNldE14djcxQUhGdnM4dlppVVNTcUpJOGl5NFdjazNYMUpLZHVVZVEzZmxWaTRaelktUUFUQTJFYjh2cE90Ynd0dk1JRmkzZ2hSZnh1RGlSMzJlQ283bFVYUVY3NFhLMHRIQ1VhMFBCTDV2ZnNMc3FTWU5wV0hTSGJRTG1ycWgzaXN3YW5BWXlUZGVZZmprbjhrTGxKdWlMOUpMNnRraDhSeWRMYTd1UUhtOVkyODlOV3JNd3VXSlFVdTBlX3E3?oc=5"
      }
     ]
    },
    {
-    "headline": "Cyber Security : सायबर सुरक्षेला आरबीआयचे प्राधान्य",
+    "headline": "PPF, एनएससी व सुकन्या समृद्धीचे व्याजदर केंद्र सरकारकडून जाहीर! पाहा कोणत्या योजनेवर किती व्याज?",
+    "lang": "mr",
+    "coverage": 1,
+    "sources": [
+     "Loksatta"
+    ],
+    "published": "2026-12-31T23:30:00+00:00",
+    "links": [
+     {
+      "source": "Loksatta",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVUVia2czV1ZWQkp0SE9ZbUd6VGtEYno3Znp4M3lqYVNhUE90THdEb2tuaG5WdkdsN0JQLVU2bVRIbGktWDdZQkQ4SGJaNVZzdWlSV1VvMEN4TVVabGw1OUd6VVhTSGxqWEFEUEl0dFZOZ2VXNEgtUmFmWDU4dllIaVl6WGExM0RVYkpCTExLQVFKUDJOelZHdERwSjJXT2Q2LUU4M3A2Sk92QU1BZ01BR0w4WTVWbGxfVUtXStIBwwFBVV95cUxNSWhuVFZfQXRyaUc2SkdiYzJhclBjV01oYmtuWjhFZE1TU1RhMTdpWEFNZ0xwaG8wUUpYVFlBTHBrQ0dwRmJoZnZ2ajFwQ2JxNVgySVFBcGJ2T2pGc2tqN1NtSERSZ1hFWk9LbkRHdDFxMTAxMldiRXg4eWwxNHcwd2tIQWktdnZSSHNzN3Q0a0NrdzY5a0l3dnJYb3AxeVBLbjN5X0I2U08tcmQyREI4YlJ2QzMweUJYOEhmeEVWUzBHRnc?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Popular Indian Sweets 2026 | २०२६ मध्ये गोड पदार्थांत गुलाबजाम अव्वल!",
     "lang": "mr",
     "coverage": 1,
     "sources": [
      "Pudhari"
     ],
-    "published": "2026-12-31T00:53:39+00:00",
+    "published": "2026-12-31T22:56:29+00:00",
     "links": [
      {
       "source": "Pudhari",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYW9mNEpTeG1GazZ6ZzdDT29tTzlYQ3pxb19VaFdNb3FhMlQxaUF4TnJVTVFUX0hGb0hzRmpYenI2c1Z2MjZlM1l5N010Sm9SNmpMa3QyeV8xVURMNHZfZlVlTmR4M1pCMnBURjE4TW9fcWMxeVJrZlNKWWNtR29XTXJvS2YzQW5BbVZtWHNzN085cTRm?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2dOOVN4d0I1WnljOVVYak1fbTlsWnVMb0hvZk45aFJLUGE2dXdrRnJ4cndnZjdvVEJDT3NwamZoZU14ODZ2anZhYUJ5UVRQeVZ0RjBYNmFGMElTbmRpblM5YzBGUmhFSzZocE5tcWtULXJXaWNuNWY3YmVEb3dKVVYwdjdiY2szNE9EU2ZjNkV4V2NxTFNNaGRaRkl4V1JoMzV3eHM5cVBwdw?oc=5"
      }
     ]
    },
    {
-    "headline": "Airtel चे लोकप्रिय डेटा व्हाउचर महागले; 279 रुपयांचा OTT पॅक आता मिळणार 300 रुपयांना",
+    "headline": "Markets News, Dec. 31, 2026: Stocks Stumble to End the Year; S&P 500 Records Longest Monthly Losing Streak Since 2011",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Investopedia"
+    ],
+    "published": "2026-12-31T22:06:06+00:00",
+    "links": [
+     {
+      "source": "Investopedia",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnMtaWlyYlEwRlZvbURRVEhYVm4zbFRDM2V3dmlqekV0OVNSQ01aY0RWRTJEak9aVjFNR0xRWF84NENZbkE0bDVlTzdMTElnenV3ME5mN2V2M2t1V1JUMWEtb2hGUGNwRy0xT1ZxOHdVOS1scFRJMWduRVJ6MDJkMzQ5MEs0MzZTcU5aRVdnSnZ2UU1LalBtdElR?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "प्री-मार्केट अपडेट: GIFT निफ्टी सकारात्मक सुरुवातीचे संकेत; फेडरल रिझर्व्हच्या कठोर धोरणाच्या मिनिट्स आणि वाढणारे क्रूड ऑइल लक्षात",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Maharashtra Times"
+     "Dalal Street Investment Journal"
     ],
-    "published": "2026-12-31T00:30:00+00:00",
+    "published": "2026-12-31T20:35:13+00:00",
     "links": [
      {
-      "source": "Maharashtra Times",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNkRsR1lzUmRFYk5id1EtUTJDMTd6ZVFqT1ZOY0l0TVhWcXoxZFRMLVN4dVRNakl1cmV0VFg2LV9fQ0VHQUNDVDNXM3BSalFMa3ZSR1ZWMzN1U3RtVXBMamhOVmIxTGpjVFJ0NnlXZUtqWGdXQ2NScGVKLXVGQ2Y0dkVOOThqTzM0MkNmTFFQMVFGVGVVMjZmdFJ0YTdBQXlWU2JiV3lWSndDcm5FeWNMZENsZ0gycFJNcEpLWmljVnhWWGZVN05jdm1sSHhkWllUekhQVTRFZXJBNm5abHB5UTZtZWtvZXJOOUNDStIB8gFBVV95cUxQR2plTm9GVXVJTTVYYjFTX1JNMktyN0FoRFpsaDZSeFNRcGZiSXRzdWY4UTdCNHJ6WnVKVERvVFJrbjhERHRhcS1vcWRORktBeElWLTgzRzdWdlRSQWxMUzV1a2JuUm5Wdk1ERTE0cnd0TWpLRVF1cGQwUDJDaG44bFF6RUNIVzIwZ29lY3BXeUpsSXl0YzBma0I1VGhPU21MNlBBQk4tMzRDb0QtWEh6bFljTWhxa0JsNFRxeWFCa1BxUXdkNDFCZ1M5WWZlRGNhYkhHMGVDT2plV0oxV1NYMmR4M1JsZDhrR0N6ZHAxY0NlQQ?oc=5"
+      "source": "Dalal Street Investment Journal",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc1prbVdSWEFaMV8tMzR2NW52RWt3QTNoak82Z0dNWndySDNTeUlSUUxGSW9RWjZFaDBmbWJZMG96bllpNXcwYWlXRkJaY3dZdGluQk5LcE5NM0U3bHczQWdKR3ZPVlB1VGhaNUpLWTh5U3c2U1lPRmRLMFhxYzRpcnFlQzZUMW10ZmxfSGlMX200WGZERVJZRHRHVUhTVm5PY19YUFo1dlBiaVFjOVNfclJPVU9ZWFVoNGFLeEExVUdscE9Tb1oxeGpHSW5pWmN2ZjZ2OTFVYllFbTNrSnZYTWJJcngzdHpq?oc=5"
      }
     ]
    },
    {
-    "headline": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-    "lang": "en",
+    "headline": "बाईकची चेन खूप टाइट किंवा सैल असल्यास काय होते? जाणून घ्या इंजिन आणि चेनवर होणारे परिणाम!",
+    "lang": "mr",
     "coverage": 1,
     "sources": [
-     "CNBC"
+     "Navarashtra"
     ],
-    "published": "2026-12-31T00:24:00+00:00",
+    "published": "2026-12-31T18:14:08+00:00",
     "links": [
      {
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LWGQyRzk0RzZ3VmV6RUxvbHBWQ1hieG9ZZ05kNGFYUnJ5THM4a3gzUktLRXF4N1dDRFlPcEYxa3B6RVBSMDdKUUtna1BEY3RoNnhwUjV2TVpnV0Ezd0lyV01yVGVMRXJFSy1QUmRHcnEtNzdiQkJZ0gF8QVVfeXFMTXU2cXFCdTRvWjdxRVVMdUJGT29YTmtXdWVlcEtCOHJaU2VfWHU1dkk4cV9wR2JzNU91cUNhZml6TU9GbTdxYmtyVUs2MG5TeTFSUlR6MjZBV3ZNSXlCWFZCVTNLUWJiT1VhckdGVFpoVF83cnNJTkVUVmFxYw?oc=5"
+      "source": "Navarashtra",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOU9xai1yaWF5TE1Xa1NfdEdlYXU0X0o2aGRReVRCbXBWc0VydEVmN2NZdW54U3pjandDdnNQMlRuSmpNVkJKY0c0b3RGVGoyNVM0NXYxZUMycDhPRXBWTTZfd3Z2TjZvN0RtS2k4UE5FWnl0T3IyV1F3aDhNSV9hTVV0a2xFaEdacHBYY205aGFvNG92Y1M2X3NQOElTVE1HbklMdm42NDYyblFHQ0o5TFdyV1k4ckQ4dm1jODZmdFJabXNmejNHdE1lUThiNkotLVpDdGZUTWk2TDBQbUxUc3FzN2ZJNmNGWFpSTdIB7AFBVV95cUxNOU9xai1yaWF5TE1Xa1NfdEdlYXU0X0o2aGRReVRCbXBWc0VydEVmN2NZdW54U3pjandDdnNQMlRuSmpNVkJKY0c0b3RGVGoyNVM0NXYxZUMycDhPRXBWTTZfd3Z2TjZvN0RtS2k4UE5FWnl0T3IyV1F3aDhNSV9hTVV0a2xFaEdacHBYY205aGFvNG92Y1M2X3NQOElTVE1HbklMdm42NDYyblFHQ0o5TFdyV1k4ckQ4dm1jODZmdFJabXNmejNHdE1lUThiNkotLVpDdGZUTWk2TDBQbUxUc3FzN2ZJNmNGWFpSTQ?oc=5"
      }
     ]
    },
    {
-    "headline": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "FXStreet"
-    ],
-    "published": "2026-12-30T20:28:56+00:00",
-    "links": [
-     {
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUW5yNTFqaUVoMFkwTjVvT1NSRm1obVFEUXlGZFplUmEwQVpvWW0zdHRzNGU2ZGsxcU8yeGxlV0t0d2psX1VObEFiRHhTbFBib091T1NndUpzYmJpY3ZaVFdGY0NZc2wzeEF5MDZFYXRIM0hYSWw2MDRKX2VPd0F1bW1OY3ljQ0IwcVR5VnlkN2ozenlRTV9pcHk2bmxvblF0ekcwOWtOT3E?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Dollar holds gains after Fed meeting minutes",
+    "headline": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
     "lang": "en",
     "coverage": 1,
     "sources": [
      "Reuters"
     ],
-    "published": "2026-12-30T20:02:24+00:00",
+    "published": "2026-12-31T17:43:03+00:00",
     "links": [
      {
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5"
      }
     ]
    },
    {
-    "headline": "Breaking: FOMC minutes show progress on lowering inflation stalled",
+    "headline": "Market Pulse: Key triggers to watch before the January 1 trading session",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "FXStreet"
+     "CNBC TV18"
     ],
-    "published": "2026-12-30T19:15:58+00:00",
+    "published": "2026-12-31T17:03:17+00:00",
     "links": [
      {
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSndydnhzRXBCOUEyVUFsMXMzeWFEY0liM1ZKN2ItMU0xY0E3ZkFiTU5fZlBBTmxYRjlNa0RrS3h5cEdtSGo0dTRZWGNiNVluNUFHaHlDZmpYOXRhSXNza3NrT0NSVDU4MjluNzNFenlMVDg2VVB6MkVjcjlEMzM0clRnVlQ5ZHJuT19taTNDa2hFczllaXlkUld4SzNqZw?oc=5"
+      "source": "CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd1Q2Tk5tSjNSRzBZcFdvYm1NLVk5Z3ZzajdsOHVySVFRWjVGQWVyZ3JmOVRpN0JmdlpiSkkwQlRKYzlLRWVkRGVqMkhNMVFWUmJlYTlkeG1RdmtuUXEwd2FidjFEaEtyeGRGcWl1RU40ZGpyVVFQUkZmRHFXRnRhN1NGNWxXM0tRSE12Q1E0WHlycjdPdjBMaGM0bnpIRUthaXB3SXF0WDdZOWNock1pcTlhSWhHNDVXNmxXOVBIZkTSAcYBQVVfeXFMT1dwRUFUckRUUUlNVFV5SUNPT3JVZjBiRGlDSEtwWV8wenk4Zkc4R3Z5NnFXenROSmlxbTB2QmM0V1F4TWtRdWlNX2stUFJIVWx4TVBZb3lvaDBadWY3ajd1SzVkdzNIcDFWUmJYTXU3a0pZcWJ1OUdyVlU4SUxsLURXU3hpejJrMzhFeWpDVjJHbms0bFRwNzM3d0wxdkY2Nk1ETDZlUGF3a2gtd0NBOXhMdE1GWlJzMkM4VUhUeUZUYmhmczFn?oc=5"
      }
     ]
    },
    {
-    "headline": "कॉन्सेप्टिया टेक्नॉलॉजीजचा आयपीओ आज बंद होतो, 56 कोटींहून अधिक शेअर्ससाठी बोली प्राप्त",
-    "lang": "mr",
+    "headline": "NPCI extends implementation of 30% market share cap on UPI apps by a year to December 2027",
+    "lang": "en",
     "coverage": 1,
     "sources": [
-     "Dalal Street Investment Journal"
+     "Moneycontrol.com"
     ],
-    "published": "2026-12-30T19:15:18+00:00",
+    "published": "2026-12-31T16:42:20+00:00",
     "links": [
      {
-      "source": "Dalal Street Investment Journal",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeU9PbmNZeEljVkxjM09XQlgxZi1ETXkycDNLdVJ5bGFfNlhPVFA2RjNubHBzQzgyNzZPX0h6dUhPV1pQVW9CZHp0ZzVEX2hYY1YydzJOcDhSWnBRaGJXaVVfOFZNOGxTVkJQU05rdkNNUnlDTnZSWC1nMXlQYVV4TGQzZUQ1Zm45VTdVNlVqcjEyNGVYWEJrTzhsZVJyT2ZZd1BDUk9kY0draVYwY1JMdnVVSEFXV0FYMkhaQU5XcWtGS2l4VXEwZnp3?oc=5"
+      "source": "Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZkVfRDdUWXRNYk01ejA1RF8wc21fMTF5S0J3UHBLa0lWR0lKRG14eHVuLVlPOVNsR25MQWxvY1NOTGtXZ3BjdDVFdkhGaEgxMFljRGItdzhmNl82Rmp0anlRN1ctYy1OaVc1QmZqSEZaM1F5bC1XaXJhRVEwVUNuY0RFOFFFQlZfNXNmaVpoRE0tbVV4ajdMd2dBVVlOY3F6WjFHYkZZVGl0Zm50a1UweUoydkp4WTRHV05GbUlacHdaYnhOU3BUMGFkRXBzV21r0gHWAUFVX3lxTE1Tbms5UGtUM1JEWnRObVRFUmkxdjVxN1V3eTVvVFJjNElUdndqMmVZN3dmallEZEx0aTRBeUgwbXp6NU5JLWVRU0p0aHUtTW9ZY3k2YkZXOUpTektPNXZzR0hQd0FGSGdmNTRVbmpiUzcwQWNJTTF2X0RLdmpEMTdMa1hWWjlNcEkwWTlYWTlmSWwzWGluN25JNHZFeGNWUGQwUUdtSWNqbmlUcDd5MnlYU2UyQ1NKYnlpZU8zTE1LdmtRVHVINm14bGswQ1VNaFJnY0lOamc?oc=5"
      }
     ]
    },
    {
-    "headline": "आजच्या पूर्व-उद्घाटन सत्रात खरेदीदारांकडून ज्या तीन शेअर्सना मोठी मागणी दिसली:",
+    "headline": "बाईकच्या मागील चाकात Monoshock आणि Dual Shock मध्ये काय फरक असतो? जाणून घ्या कोणते सस्पेन्शन चांगले!",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Dalal Street Investment Journal"
+     "Navarashtra"
     ],
-    "published": "2026-12-30T19:15:15+00:00",
+    "published": "2026-12-31T16:24:09+00:00",
     "links": [
      {
-      "source": "Dalal Street Investment Journal",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUhONDlNb1VMb3pzallZYWo0R21nZDFwNXFZdnlaaXFCaGdqZFg0Z0V4dFpsSS1udGMyZUE3VEMxb21NZFRUbXlKdFNmdkpWbFYxZndoM1RCX3BKZkFYXzI0YzZEWTNiUHRhcGk5QXkxQ09rTVdrNFJTOWgyMmhraHREUnFpcnllZ2p3RE5uM004QzEzeGpFMmM4SmZNWDZPdkJlclhsbzU4RkdEQ2l2TlIzZGR6aU5rNEdjUEduU0dNMFZ2VlJKZFRGVlJ3NjE5?oc=5"
+      "source": "Navarashtra",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNjhxSWcyeXZWWFdpUlpodUNOOVVZdFBqYmgwejBGTDdXdXpvSWNVcWl4Y3B5SkxpZU1yLTI0TzZuM0JFV3dHMnhVTm9aLVNJd2xKdEhsRkZjZHQ5aXNsTjJ1c0dIQUV6dlVxMDdUejViaERJYnpvVG5wRTduSVEtMDJvWFM0ZncwZG5DNmpxYTRTTm9ZeHc2dnVDNGtxZG1WNDdhYVFjaC1FQm9acEtqLXlpUHZDZWZvRWg3b2VqWlJWWXFIdDRoSkt5cThtcEFna1Z5bWEzTGUxTEpNajNkWUNOdk4wQ3pueDVMQzVQZnJlVHN1MjlR0gH3AUFVX3lxTE02OHFJZzJ5dlZYV2lSWmh1Q045VVl0UGpiaDB6MEZMN1d1em9JY1VxaXhjcHlKTGllTXItMjRPNm4zQkVXd0cyeFVOb1otU0l3bEp0SGxGRmNkdDlpc2xOMnVzR0hBRXp2VXEwN1R6NWJoREliem9UbnBFN25JUS0wMm9YUzRmdzBkbkM2anFhNFNOb1l4dzZ2dUM0a3FkbVY0N2FhUWNoLUVCb1pwS2oteWlQdkNlZm9FaDdvZWpaUlZZcUh0NGhKS3lxOG1wQWdrVnltYTNMZTFMSk1qM2RZQ052TjBDem54NUxDNVBmcmVUc3UyOVE?oc=5"
      }
     ]
    },
    {
-    "headline": "पारस हेल्थकेअरने वाराणसी रुग्णालयासाठी 475 कोटी रुपयांच्या मंजुरीला मान्यता दिली, 500 खाटांची योजना",
+    "headline": "शेवयाची खीर करताना करपली- शेवया नीट शिजत नाही? ५ टिप्स- खीर होईल दाटसर- चवीलाही मस्त",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Dalal Street Investment Journal"
+     "Lokmat.com"
     ],
-    "published": "2026-12-30T19:15:07+00:00",
+    "published": "2026-12-31T16:00:00+00:00",
     "links": [
      {
-      "source": "Dalal Street Investment Journal",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUlZZ0pYYjZBU05GeGRKZ2tON0t6QWtadE5LbVZ3NUFpQjBnWEhVWVpEeVZOZTFYVUp6YW02al8xN2tPRk5Hb19rRWpncXZNUGVqbXZFU0FjanI1YUNQSko4MTBMaWlTQnhsa25ZajZHa3ZjcmJXZmlBb2dFdzMySEF6MXRWWkQxWDNHVmdhZ19CamsyT2tMZkNJNU1tUl9hdXYwdDBnbVgzdjVHdm80XzNPVmY2VHVP?oc=5"
+      "source": "Lokmat.com",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbnR2WWdlSFp1Wm9jQWxBSnByZnpTUGRPRHh5cnlBZEg1dXFpOURWa0RuY1NYVk43NWxvUF9zYWpudElYWnVyU1psZU5FTklXYzZJejhNSFZnZ0hWLUE1UnBOQlB3VDVJUk1sUnlYU0dPTTRiZTk4eVpneVlnZzRXS0RKUGxJQ2RKNXBOOFBWQ0hyTGVHQ0NNR2dwYmsteUgzSDU5ZktQM000NkNsZWtrWm5tWWJGQnZmNktldXBCN04yWmxtZDVuR19nMDhUanVTeVVqR3BaT28yVlBpdm5KWVpHM2lzdXdtZEtLTno1QXAwb0dVNWNBWWo0ek9JdmlIeFl1T0d2bUs3UDdWQVJlZ1NJWdIBmAJBVV95cUxPRFAtTTVlZ2JaeVR2WWNYbEdXWk1ydnBjWWpFZkhEZGVDNUhKRlBCdy1iNVNmamxvVURRNFhjWENnMFdFNk8yLUxDTlNfVm5qWl92VGFuNFNCZkwzTnlBdU8xX0Rnd0VMc3pJM2tmLVRvQjVKeVplNVJ3MUNxa2k2Z3ZjLTN4c1p1aS1aLUdxZDduVEE1ZEpnN0tTWWNPZXhrR1Fsb3VnZFZHT2lzNFI3c1B6Qm90RG1mb05DRGE4dVhBRDNNWkNvdm8zZlhlTFJpbTB0OHJjVDJWeUZZYnFiOXllRXB4WVU3M21PRFZQUU43Q0hXMGUwZnl0cE5JZzkyeDRjLWhPUUlmOEs3alNOOEZSNXNrUUJa?oc=5"
      }
     ]
    },
    {
-    "headline": "टाटा पॉवर 2027 मध्ये 3.8 GW पेक्षा जास्त डेटा-सेंटर संधी पाइपलाइनसह प्रवेश करते.",
+    "headline": "भारतातील जुन्या स्टील स्क्रॅपपैकी 57% हिस्सा ऑटोमोबाईल क्षेत्राचा! देशांतर्गत स्टील प्रोडक्शनला मिळतेय चालना",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Dalal Street Investment Journal"
+     "Navarashtra"
     ],
-    "published": "2026-12-30T19:13:04+00:00",
+    "published": "2026-12-31T15:34:54+00:00",
     "links": [
      {
-      "source": "Dalal Street Investment Journal",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDNCMkhiaS0ycUY1SGVwSlk5UGlzZ2FXb3dFV1hFeHpmVUd4elFZOFc0aHBMa1gzZUZXR1NQWFZBRlJYaVZiRUpTemR3M1lYQlVaVlVUajZxR01MWUhWSEp2b3BOMWZyRmZiYm12UDVaQnBCaWxlUkdWUmFrOHQ5VVdVY0xFR01PcGo3aDBOLWUtVldLbGl4djZWeFpoV3ZsdUk2YmhVSkZiUTF2UUxVcGtpX3ZxS2Jz?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "होनासा ने 85 कोटी रुपयांच्या फँग ओरल स्टेक खरेदीस मंजुरी दिली, बहुसंख्य नियंत्रण घेण्यासाठी.",
-    "lang": "mr",
-    "coverage": 1,
-    "sources": [
-     "Dalal Street Investment Journal"
-    ],
-    "published": "2026-12-30T19:12:58+00:00",
-    "links": [
-     {
-      "source": "Dalal Street Investment Journal",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHlTcl9fVHpKRmlsbF8yUjUwRTVRQkJlVmpfY0xfOUFzZUNTcW5MSDNvZWFkTi1xcnVjTXJpUWZDdGlISVpyODJ6WXVUNDNyRjUzQ1VXMFBGSE9vRzdTdk50MzJZMWptVG5uajFUcHFrUkZXQ1ptYTJtY1RmYWNnMDg2b2tXdUFFT1VvLXZrMDNrX1RKWUxXZ19yLTZhLTBoUW9KRHZScmtZU1Vld3pMYVRtQTBGZ0pGRFljRlN5eHk?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "7 seaters: Ertiga चा पडेल विसर, 26 किमी मायलेज, 7 जण आरामात बसतील अशा 4 MPV",
-    "lang": "mr",
-    "coverage": 1,
-    "sources": [
-     "News18 Marathi"
-    ],
-    "published": "2026-12-30T18:31:00+00:00",
-    "links": [
-     {
-      "source": "News18 Marathi",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOd1VDUE55Wm1POWQzV3Bqd1REN0lvOTFPN1E3eGpjejducS1oMlk2Ull5QWNoMG9Qb2d2Q2xHcHFvMHFLeXhpTHA0RGs4NVpUS0lHblJKUXFLWXVzN0ZCVE5PcGdMOExOMUtVaXM3aGx1MDNHX3llRktEdERhR3lHVHREWU9WZzZYc1FpdUg3VURXcnBXXzNpZGJYS0hIZ21xQnRpN3JnV3JuMTNPa0ZBRUNTTWo0VGtPY3QwcW9IWU53TTl3aEk4SGM4QzQ2YlY1TUZ0SXYzaTFPdmQ3TXZNU21WS3Fpdw?oc=5"
+      "source": "Navarashtra",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONUZfcXlUOVlJdmMtd0g1UHp4MTlkaVZaQ1hJRFAtRVRLYjRxVU9iLXJpbTRoY3pyN2g0cm5UVzl1VU5obG5SWmtzeUNMNWpoeDRXUzVWZnhHYkEyUWw5SXItMVY3RFNPMU05ckF6NklXRXVOVlVfd2tfTkNZR1ZoQ014WlhZOEtkQjRydi03RXEtdmpBV0ZpdzdJMlhZQ0RFWE9IXzVWbm9LREYzWjFrNWxnZ2FmS0ZCVFVFX2Q3eW5mY3Z1VmlobHNpV2tpQ0Z1VTNvUkFB0gHjAUFVX3lxTFBOSWR1OUpyWmktakxzbkZfaUNHQ2RnYi1qc00zdHlzY09CeXVZMmF0ZktOVkxfMUJmdi1SR25nSWRNZXRWUzZPemtraEd5c0pxbW9Bc2IxZUxuczBOajZ6d2R0U2dHTXNETVZ2eTcySkVzeG93b3BDcFplMjluQV9rdW05U001ZXBDSEZkNHdSaTh5c3lsc3lkN2VfcWNma2x0a2lXQTl6Y0pweXltQ0duQ1BVeDB0cml4VVlUbTdZZi1HXzBGX00xXzRiMEVkWDkzV0VIWkdVVXlxRnh3STlBYjdZ?oc=5"
      }
     ]
    }
   ],
   "stock-market": [
    {
-    "headline": "SEBI Order for Compliance",
+    "headline": "Oswal Cables IPO Allotment Status: Check Online on MUFG Intime, NSE & BSE for Live Updates",
     "lang": "en",
     "coverage": 3,
     "sources": [
-     "Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-     "Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
-     "Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE."
+     "Kotak Neo",
+     "The Financial Express",
+     "Upstox"
     ],
-    "published": null,
+    "published": "2027-01-01T02:29:18+00:00",
     "links": [
      {
-      "source": "Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html"
+      "source": "Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRXA0eV9WS2VIdThJenhmX09KdXlPRk5yZzI1MkwzVVd2dllzclpaaGpHeFd5VDJiXzlNVWx3WUpYT0g2SkF0VG4tNlRBRjFpbzIwVU1yc3pnU1k4UmpaNlRnLVZXVHRQYXZvaFdoMWpEN3ViR2xFa01VdWZTdmJjUU9TdFRFeV9xNEE?oc=5"
      },
      {
-      "source": "Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html"
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQTRHeDdReHNNVlZWYUNvSE1ZMVdJM0dGbTNaVVJ3cGlQOXJ6LTBWejB3Zmg0WlFiMXNnVnhNU2FDX3o4eE1aLVFPSVpLSFFHMmlVcWVaQzFac2Q2SVhzbFRZX0Ztc0M0dDJPaVhPZTd3Nmp0ZjJPN3dJYm9SX2Q0RjJDUWNBTU9OeGNzdllpempHRF9FVzBGc3JTY3Q0VEQ2UkctQkJQRERhVkVCbGNTY0FMdjBURlJ0LUZrcTZuRFJzZHlyZThwVVhJVHVoVlFNTTdvbGRPa9IB3gFBVV95cUxNSC1sbXdidWM5c0pNLU5tV3RKUk1oZldUTm1KRmcyN21aaFpjY3piVFNEb1BYcXJ3Q1FfYzlNU1QxMnRTalZtTXd3Skc4VTJmSWtDRmdBOHhTbU9ZVU5BYllCd0hzM0lYSndWMzhsZC1QNEFFT1NMUEI3S1BsMW9Tc1VYMFNxTjlvZlloTmJfZUlkVHRBSkU5Z1ZnQmxkdXp5M1RiSFlZODdGb2htRjVQZDdPV2ZQWmdIQjF6YzhCa1lJdE15Zm5OdVI0TWFlWW9zYUdEUW1OZVVJbEROUkE?oc=5"
      },
      {
-      "source": "Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html"
+      "source": "The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVFBxSUxwc1ZCaWxrdFpkNnd1bHpJNERKS0t0Mm5LbFJxNkdIcWlyWTBwTDhLeTBOTWNUQ1RhWWRER2RJM3ZLQUprbWpKTmZKejRMMXdfZDNUNWNhdXIwRlhpQTRpaFA5SEduTXdxVDJkRGtFME9LdDhJOGNRSWYzSmdFWkpWcnktX21oUm1iOXlUb2FPSk9KemhGcENFUnU3eVQwUEM2OGZocmk2T1RYZTY4YU1ZN25MN0ZwbVMzQUw1NlUwanpybWNVc9IB0gFBVV95cUxQSjcyRjhZdGRZOHcwcXM2Rm13dzJDNVliQ0N2ZEh6TDNTbnNwdkoxNU41cXEwU0lmNGczUV8wV0J3eWRaVi1FX2FKZU1DMEtlTXI0WmQtMEZhU1FGNml2bV9qY2xTckFyZHE3ZWxST0JzNFBqcGpTanBLTHVhcHNYTmw3TTNMcU9CVTE1ZE45ZFNjNl85azF5OUdHbkQyNlVSUGpDZXJzTXBBZTd2bWk1ZzNmSnRnOEJzMTcwc2VRWmtaZkptaThKZWt2NVhEZ3pKd2c?oc=5"
+     },
+     {
+      "source": "Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOS2V4QkRNUnRoMnB4VWNGTW9hbWJFMmZ2WWpRNnFyYkQ2TGNRSFpDNUdsTUxiSHdBcFoyTnNJdDBXQS1vaGF5U0tiR1ZaMzdyUEtOM3lMS2hoSF9sbExWSVhJUmFQTU1ybmRzYzM3VnpGckJvR2NDUmVKMHJ3T1dYLWVmdmFwM3JqbFpsb092LTNIdUZacW0tT0xYaDk0QW5UbnNoc3pzdUZKekw3ZmFnU3JET1VCQ3hwc2JKMmE3SUZCUnBkYmpLYkJPTFF1Q05iRVNETGpNaDNwNi12ZGlFNmx0X2pVUVpySG1rWmQzclUwNzRCbjdwVGJ0M01URlE?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Sensex, Nifty open flat in final trading session of 2026; volatility, global cues keep investors cautious",
+    "lang": "en",
+    "coverage": 2,
+    "sources": [
+     "ANI News",
+     "ChiniMandi"
+    ],
+    "published": "2026-12-31T04:34:56+00:00",
+    "links": [
+     {
+      "source": "ChiniMandi",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbzhPcEM5R3lLZERtRHloYy1iMk1qWFNlajFHalI1NUdoam9yVzZ6UHF3b19VOTE3NFR5eUl2TmRIdGlTUHl4NENRcVh0S3V2SVpxTWVKVV9VOHZycDBYaHdnTVJiMEJPMlRnd3RaeVc3VFYzaU5VZkw3bDd5UGlhb1RxOG1kQzBacUZ4MnZsbUFRWm5oWXdaR3ZWVmdXSjJ0MWVTVkVrVGd2ZFBIcVV2MkkxazR0TG9ndHJlVElUaEdEczlnS3hmdnV3?oc=5"
+     },
+     {
+      "source": "ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV1Z2M1Z2TmJkbWZqNS12VGRIUXB1ZVJlYnUyZy1GaDRpSlBnOThWLXFFQThVRjFqSnhFRS1KaVROamNUNk1OX25vSnd5UVBQaEptQTlNNi03d05INFdNYTBkd1VmVkpPOGp5OG80SUFCdWl6VlRwUU15OVFmTzhqOHlBUFAybldPdVRGTFBTTWtCS1kwY1o4ekt1X3E1Rnlyd2FxNmo2eW5ac2RHenZnWVdvY2NudXFIbU9wX05qSHVma1dFeWN4VjVwdkxUdlVLcjRoV0VOZzJGNE53N3RCS2ZIc3BkOWgyTmc?oc=5"
      }
     ]
    },
@@ -729,656 +753,641 @@
     ]
    },
    {
-    "headline": "Pre-Market 31 December 2026: GIFT Nifty Hints at Negative Opening as Sensex, Nifty Extend Year-End Losses",
+    "headline": "SEBI Order for Compliance",
+    "lang": "en",
+    "coverage": 2,
+    "sources": [
+     "Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+     "Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE."
+    ],
+    "published": null,
+    "links": [
+     {
+      "source": "Completion Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106549.html"
+     },
+     {
+      "source": "Release Order for Recovery Certificate No. 7981 of 2024 against SHIVKHORI MERCANTILE PRIVATE LIMITED in the matter of Dealing in Illiquid Stock Options at BSE.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-for-recovery-certificate-no-7981-of-2024-against-shivkhori-mercantile-private-limited-in-the-matter-of-dealing-in-illiquid-stock-options-at-bse-_106547.html"
+     }
+    ]
+   },
+   {
+    "headline": "Pre-market 1 January 2027: Indian Equities Set to Enter New Year on Renewed Optimism Though Concerns Remain",
     "lang": "en",
     "coverage": 1,
     "sources": [
      "Kotak Neo"
     ],
-    "published": "2026-12-31T02:40:53+00:00",
+    "published": "2027-01-01T02:37:33+00:00",
     "links": [
      {
       "source": "Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUWw2bF9OOTRXSGVoNE9Yc0tub01DQXBQcjdyZExwSWFzS1VKX3JpcEEtNDFQYWt1Z2VuUnVUQk5mTDRrSURERDlObUx5R1JZNjl2aUIxSGRtdXZUY0JHcFJtZUJoZDl1a2hsUTdKUXlVeGZyOFhjcnBDeURrYkdVRmozblVYMlFiODhNejh0V1NUY1RWaWhobURXZVlQUm1VcktNUUE1bmZUZkw3MFh0SGt0OTZmTWx2Z2tRY2Z0bzQwYTRzQnllUDltRVc2eUlxcUtTS1E1WlRLUTFLMWl3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeTlNMzlsM2dMOUNvYTlxQXRjenVuTGNNUklHQU5kVVhVUl9xSTFFNFhBcTdFd0VCZVRIaDZnY1RCa3diRGhaemV5OHpJYkY2aTdENG91WmcwRWJJd2dXbDdEb2dvS0RIRjZnejIyMzdqQ1BJZlNPTGo4MkpxWXFVa0hVOEo5LVBwODdIcXc4SzFhRGhFWE5XeUlTc2FvMVZlbFUxRDd3OTRyQUozUy05NzBraHgyMlVMejlIaHQ1Q1Jhd09lcEtIeHhUYUJ3Y0ZISG9xbzB5enRRamhmc29Jc3JR?oc=5"
      }
     ]
    },
    {
-    "headline": "25,500 level key for Nifty; Lenskart among three stock ideas: Jatin Gedia",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Business Standard"
-    ],
-    "published": "2026-12-31T02:22:46+00:00",
-    "links": [
-     {
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0trTjY3WE41LVIzd2xYSDl0SXBLSHlHR28xSUVvcy1HRXMxMU9BREtqeXRMZEhfUmFEV2hUZGxNSE5rbFNVZzJPYUwxYlNKYjlfb25SRGZlRE9XeklaOHZrNjg3UUpNQUE0LU5jWXpkV0Jfc0V4bWNMNmhSMzFESXpnYVZFRVltXzRrWGstbFRnR2xtd1F4MDRvZ2xVRzdJemJ4SHNDc1JCTXdEMHNSNXdRVlpaMUdTMEFVV2hqX3Z4SHVUMndWU3RoQXMtc2ZYLVNxUdIB2gFBVV95cUxQYUMtZjVWR2VxRk93b0ktTThVUmFrSkZtTTdRRUtVRExXSExNMVhXSjkxQ0V2WXVWSFpJQWlJbVFfSEV0RGVXcHNDajEyMmpMakJlcXNrRWFWV0FGYXFLRlJjTUpJc0hiU1BheDFTYlRHNWVxZUhuSVBrZWdVZ25zMzJWTWdrS2xBQVlUUGtNajNfclctVExzWHZqTHVSX195bjZnS0NQZENjdU5MMW54WmIxZ2lFSzBHdVg3Qzh1aXNTSEduMXpXeHN2TVd2N3hoLXFLekNuQWdFUQ?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Stocks to watch: BHEL, ICICI Bank, IRFC, Asian Paints, Zydus Lifesciences",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Business Standard"
-    ],
-    "published": "2026-12-31T02:18:32+00:00",
-    "links": [
-     {
-      "source": "Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZVN5NFIzOTBpdXZlU196bXFfUHRVRWcxbnIzc2EwX2dUdW1sLUVELUpPRkhhYzR5XzZrbHhkQTdPLXRfbWFZS09hZjliWE8tYm5FVFFQVDBlWDVpdUkySzFYU3d6MGFqbUFzTjgzbjA0NklaZ24xeHZEeGdyVEFJYVRheU4xcTM5Sl9mT0VmMEE1OWRPNFNXcFIwQkozTVJXWHZHZ092YmdoTjlsT2JzdTNWakZnQklsd3BybmJ0cklWeUtodzRYSi14dzZfcGpSOUN0Z01YdV9lTnhtbXNRadIB5gFBVV95cUxOcWZKcnVpVGctN1dnY3BuT2FYVmd1d1h6UU50MjVYVHdxalVJZDBCOThXYk1GaHduZGZuclQ4cHVvaTFVN1RuMmhrVHFnUzd4VWNSY0NacjBYcnF0NE1QTVg1UFNaQ1BQRVNpbk9OV0cxcEtRczRfejh0V3UyODhNWFJ1MDhWQmNwLXhsMDVMTWczZUhHWlpfNEFJTVYzNHdQWk9hVklaTFZNNVFERXNIc1BrdGM2VVQtdmVONTVqQXRFLU1mbHJQbzJmazFIOFQwdVdWZmR4ZmdzdFNnMG5GYkNScHJuUQ?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Pre-Market Update: GIFT Nifty Signals Positive Start; Hawkish Fed Minutes and Rising Crude Oil in Focus",
+    "headline": "Pre-Market Update: GIFT Nifty Signals Weak Start; Brent Crude Surges 7.1% Above $90",
     "lang": "en",
     "coverage": 1,
     "sources": [
      "Dalal Street Investment Journal"
     ],
-    "published": "2026-12-31T02:17:15+00:00",
+    "published": "2027-01-01T02:34:16+00:00",
     "links": [
      {
       "source": "Dalal Street Investment Journal",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUWN4eUFOZFhQb2VjS21PalpqMEtYM0xIMlhBaElqenNobXpNOUVockl4dmlPUzhqXzNiNXF0UmdMU0luQlU0MF94SmNhS1A4R2ZhQ3VkbS1zaHd6eFZNTUU0Mm40cVkwdlpsZVlYb0xOaXdWWGE1UU41UW1zTGMwQURqbzdaLUNoNDZydDlWeTMzM0dWX1owY3FseDZFMmtJUlZNcUpxWGtDTjdQczNpTlZfUkVQQjFRaUREeTF6WTNFaFpNOWFIQ0NSR3U0dmd1NWdhSGpyeEhXY2FRODd3WmFvRGU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORllNcWs3aHFGVUVsOS1BWXhnRGhxSUQ4bnZiUWZoOXgwSmdEOVpVMkx2TWlwV0JmeGJHZkxBQy1EakZ1NVctNGt0TC1IU1dENENWVTRPUDJ2T0FHZ2toSXlVZTRSTWtQNVBOVkFDZmxZT3V4LXduWkF4c0JwY1J6Rk90VGd5N0laMXRpT1dGdkYyQnUzcWcyWGhpSnp1MUNkTWVDYm1YdXZCRGVVRkpIcWJ4eVFETHM1ZnppcENoYVlGT2hrNGc?oc=5"
      }
     ]
    },
    {
-    "headline": "Transline Technologies, Shriram Food, Oswal Cables IPO allotment today: How to check status on NSE, BSE, M",
+    "headline": "Nifty50: Analysts flag a cautious start to New Year 2027 as Brent soars",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Business Standard"
+    ],
+    "published": "2027-01-01T02:27:02+00:00",
+    "links": [
+     {
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMDdMUWxHYXFTTjdhbGdtMlU5VWx0ZlU5Uzc1a0h5N004V01FZTFZS3RJYXhCdzVaUWdiLWd4QUFlZHlZei13TVlMaXFham50V01NcjZGR2pqTWlBWWo4MXc2azk1bkpiVVBiUlRmMnEzTVpTSmk1eFB0TVhvRURDRkpSWHM5eHFWamYtWUxCZ3NNLUVEY202QXh3RTJuTENRNHRscWF1RUNQaU84X2NzTUUzZHEzTmxrYTJuT1lRcHdTTEl2NEx1VjlvcEs0UnJRdDBN0gHYAUFVX3lxTE1EN2JKMzhzczBPUVo1d29DbFM2T29Oc1pYcFFhTEtZQzlqaWlCaUFiRUxoOWN3OHQwdllFZ1JqU01RM1VPOWEtUmJqWHcyRk9GQnVvYm0yS3pkbHRtTjVVTDBBbnVyM3J1QkZmZWtmQ2t3Vlp3R0JQRlRtb1NxS1dsbnh4ZFAyMmdxY2FkTDMxVHoyVmhIbW5zX2JMVXQyOWgxWkFHUktpdjBxWjF0VW9lRFhSQlprX011S21WLWVHTHIzc25rd1J4elVBSEItQ3dpb2hVMnZoTA?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Stocks to watch: Cupid, Lupin, Adani Energy, NCC, L&T, HDFC Life, Axis Bank",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Business Standard"
+    ],
+    "published": "2027-01-01T02:24:03+00:00",
+    "links": [
+     {
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSGk2RnlfTjFrSjNpY1RkYi1mU2hhTFFpZ2wwVkN4bS1jaURGTHdhWTJmSHBsRjVhTV8tNWEwRlpaSi12Zk1hZUpGdi1EWnJwZ0JnSEtHWnZsbU0zQjNmYVMyUnNjcV8zUTdaREVPVjlTUVM5eG1PT3ZQWWpWTGRCLUl6bnhISGRlVnl1VF9fYXZUd04wVEV2clhNci1TRzhTOEZJc2drRFNXWmZrN2E4aEJPTmlPYnEyREE4aHYwa3ljWUd3bGxDWGtDdVM2ejBK0gHWAUFVX3lxTE9VRTFlM3NoVndkdDhWQm5NTnkzd2lmMnEyaGlLcmFEbHVCb01yc21vUXBDN1lTZ1V0U1ktYzQ1VWM1bWNRMGpzT2ZvTzFaU3pQQlNxaUxRU01qZGpiZUFaOWlNQS1LNnBiTHhZLVMyZGk4WkNzY003QU9iemVtTElpWVJpNVVXaFlYcXQzTEp5TWMtVWdZNTJpRlJCRU95XzNKYjhtTlJXYUhQSTdrUFdXR1NlNUZGcHZlSUIwdVdOeENQUXdBUGVwVzBMRy1KNi1ZTDJzdGc?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "BSE, RBL: Motilal Oswal Wealth Management shares 6 fundamental stock ideas",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Business Standard"
+    ],
+    "published": "2027-01-01T02:20:38+00:00",
+    "links": [
+     {
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHNGQWY4eUdtdUVjc3JGNFM3UWcyQzZyTHhrTHJSUDdILURhOFQ4dWJ1TThpTUo4UTJfM05peFI4bUF0NXg5QThWQzNhU2YyVGZuN1dBd0RPSjd2TTh5RDV5N2ZiT3VzZWx0WDdzdnlOcGtOa0dIbHA5MDMyRENubGtvZ0s3V055c2dQWjNLYjRQTG9ObnVYOS1JbU52dlRIb1R6WXU5MGVWLTZjdUZYaHFVZjFVVlcwYkJuTkFESUJ4bkZoWC0tdUVlUlFXTnRPaEhmak1tcm5fWjRrRVR5Um1rNHlyUdIB6wFBVV95cUxNUFkzci10Skh1TGhCNEZDcmhaaXJsSGtsZTNyM2l5LUZUQWJCZDdZVDVSdW5KRUx1YjhFREk1RUk5cFptUGNFSFA0d0NIR3c2QUVZVU9mTGdXeS1VeGZHTnd4aVpHOVYtOVZVb1loSUl2WjlobEpibTFjLV9uOU1EZzdaQ2JkcWdMSmVsakJCWFVSenhSLVdEeTdleUJpUXZyTmVLdHlKVFpRSnNvSkQ1ai0tbDJxYXpBejcwMGxoQ09yRlIzNVVXSmxQYmswQnVqV1M4Smh3dkNaSmhtcXJOaG9sR245a1ZER0Nv?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "GIFT Nifty down 137 pts; L&T, Wipro, Cupid, RVNL, Lupin, autos among top stocks in focus",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Business Today"
+    ],
+    "published": "2027-01-01T02:13:46+00:00",
+    "links": [
+     {
+      "source": "Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRjFwLWJpT1NBcWprUF80Mk5BcFhFdF9PcXE1Z1RnSlY0aUtCbXAzMVhvczBXTG53TV9NNG4xUDk0U3Uzb3ZRREQ4Z3VXNWxWaG85Y3RYSmVEdXFyQUY4TFZMZjNkcHJ3MXpFa0dRNEgxa3dHLXZncUp5dmpWeTlRZm82U21WRGNQcW9mWFFZcVR3VVJ2bk9Ma2pEdzNDVGVWbGlIVDI5UWozR1RxOHA0dnNYdVg2VWFKblNDSHJaX1RLREw3Ylp6SmNkVjAxX2g4VjlxYmo5clZoenhCRHZZZkNHaWJRbm5IN2M5U3gwc2JwNjBN0gH0AUFVX3lxTFBGMXAtYmlPU0FxamtQXzQyTkFwWEV0X09xcTVnVGdKVjRpS0JtcDMxWG9zMFdMbndNX000bjFQOTRTdTNvdlFERDhndVc1bFZobzljdFhKZUR1cXJBRjhMVkxmM2RwcncxekVrR1E0SDFrd0ctdmdxSnl2alZ5OVFmbzZTbVZEY1Bxb2ZYUVlxVHdVUnZuT0xrakR3M0NUZVZsaUhUMjlRajNHVHE4cDR2c1h1WDZVYUpuU0NIclpfVEtETDdiWnpKY2RWMDFfaDhWOXFiajlyVmh6eEJEdllmQ0dpYlFubkg3YzlTeDBzYnA2ME0?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Markets in 2027: How to position portfolio in January? Experts guide",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Business Standard"
+    ],
+    "published": "2027-01-01T02:01:32+00:00",
+    "links": [
+     {
+      "source": "Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONENDMy1LMjhlUk5KeXpsYjBEWWZUMjA0OVdEWGZZdFlkdUZxdXZUNDdkd0VLdGFMV1ZoYjZnOUcxRTV6TVJQMHFuYmFyZE1lNlZXNjl6OGtBV0Z2TmM0eXgwVHMwMG1qRHhlTEV6Q2JQNG9lNkVBdkJPY0dEMlF4N241aFVXSmlnY3c1blhieTlIZm1VNzBNaTlrdkZNa2RfbHZ1MlROMDJfN2ZGV2hhajBFVzRBbHFIWkVtWi10Z0Zqd3BpRHpYMlZZbmJTUQ?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "D-Street braces for weak opening on negative GIFT Nifty cues",
     "lang": "en",
     "coverage": 1,
     "sources": [
      "The Economic Times"
     ],
-    "published": "2026-12-31T02:13:27+00:00",
+    "published": "2027-01-01T01:48:23+00:00",
     "links": [
      {
       "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcHZyUThXZGc2bkk3YWJiWWg0QnIxbVY2RFR4Q0JSUTFiY0F2eV85b3NPTXFzOFhLN25jNVIzYTlLaW85MWhpQThZN0czYkZzOC05YUl4bE5wOUpOY2RxdmluUVJ2RUZad3pHQVo0aVdCdmNOVjhhazBLWGJpQ2hhZWFIODlkQU12S0RNc1FKMUUtSzRZMUp2Z0JYNW0zdldTRVJQSDgtV1JQaFN1dEZKcXdHYUVWZjQ3ZnNwTGtKaGcxUWd2LTJyd3pScWVTNmtvSldacTBhZUZBY1RVZlhobVJmNWY5MWN0aFpseURKTTJvLWkxNDdkSWpHa0YzcHdmckgxVzhDUE5RaEt6MXJLempXbzF3TzNTUnU3N9IBogJBVV95cUxPZnlublpqVWJkblRTQ1NQT2IzMTJiaExNOGNKQTNjdUhSWk01cUoxc3ZSOXhpVEoxb3VoX2ZZWk1xY1Y3eVZ2VUVZOUVIbUxiRUZraFh1YTFORkJudGdObnFDZTdJWnB6RnJTaU1ZUEhBVUN4T193M3NHTTh2TGlSbWpyLTlkMmxlZDFaS3o1X2owYXp0Q2pDMWF1eF9vYjU2Z1I3bktjMW9WMXJaNUlNSVNpVEpvTmFqNWZCTmNZLTdsanRSZzlIQVdLTkQ2UjdJU080cEg1SXRMQ3NjNFpNWlFxSWlDWURTT0ZYemRCODdBcFI4RDN4YTRSRC1iTV81bXRDSklvajZ3VlM3MjEyaUc2OW92T2RlRHV0anp3UmhrZw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX2N4OFhBYjlkMERrWGVfMVk4Y05feld5TksxWm5NTlNoa3l0OTItdWdfQ0ZlUXROWEJLN2VyVmJ4NVRQWU9SbzdEbVZ2eEhzaW1qTjFINHJYQVREOERWYl9zUHo4TXJyWW9ZRk5VdkF4YmRqUExtMEhLVTJndk1Qd0c1azg0VzNXRkc5T2J0UldublVSYVhTOTlZejQ0b1M2Y1ByRjFnbllYeG5vbXhzQUVMc1NEdldBOTB0aFVFbW9mbXNoQ05xVXhXMG5Ma0HSAdQBQVVfeXFMTTVGR0hxSEVTbnpnbVQtU25uZWtZa3hEbUtSNHF5azRidGhBZzN2eHpGY0JoU3o1SVlCckRUWkQzTndMOEk1WmVNWl9CWnZSbWlCNFpnYWxFWXA0Um12ZFppZk1zdWNhU3lsYnBGd1Z1VVVxLWwzVXktZW5TZkNzTklKTG5FOWh0aFVjdGxscTkzMkdFQjlObUs1akFNYlZCbWhZbmtZU2VVYTN6QUhDZFFQWlI1M3pjREJlNU83REh0QTJRTjM3Y3dYaF9xMER6WDdjcjc?oc=5"
      }
     ]
    },
    {
-    "headline": "Shriram Food Industry IPO allotment: How to check status online on NSE, BSE, MUFG Intime India; listing date, time here",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Upstox"
-    ],
-    "published": "2026-12-31T02:05:51+00:00",
-    "links": [
-     {
-      "source": "Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOS2V4QkRNUnRoMnB4VWNGTW9hbWJFMmZ2WWpRNnFyYkQ2TGNRSFpDNUdsTUxiSHdBcFoyTnNJdDBXQS1vaGF5U0tiR1ZaMzdyUEtOM3lMS2hoSF9sbExWSVhJUmFQTU1ybmRzYzM3VnpGckJvR2NDUmVKMHJ3T1dYLWVmdmFwM3JqbFpsb092LTNIdUZacW0tT0xYaDk0QW5UbnNoc3pzdUZKekw3ZmFnU3JET1VCQ3hwc2JKMmE3SUZCUnBkYmpLYkJPTFF1Q05iRVNETGpNaDNwNi12ZGlFNmx0X2pVUVpySG1rWmQzclUwNzRCbjdwVGJ0M01URlE?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Indian equity market heads for first annual loss since 2015",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Multibagg AI"
-    ],
-    "published": "2026-12-31T02:00:42+00:00",
-    "links": [
-     {
-      "source": "Multibagg AI",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUY4NkMtZDI5Ny1CSlcyZjNDMnQzMTd6c1Z0cmtoZWZwVldtRjRxdDA1QnVPUU8tcWxLMkw3UnVvWWxoMFUxWEg0UnRZbzVUWHRBT1Y4dTktZkdsNEJ2c09JSGV1VUJYZUw4bzhTYllIS2RweVZXUl9WakFKTFRMNWFQT0dfUQ?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "GIFT NIFTY futures signal positive open for final day of 2026 on Dec 31 amid a 4.4% pullback in crude oil prices",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Upstox"
-    ],
-    "published": "2026-12-31T01:58:11+00:00",
-    "links": [
-     {
-      "source": "Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbWtwV3ZpeVhONm1Oc25XOXpQYlJReFU3Y2wxNjVUWVN4NXcyczZUc2lWMnRIbm1vS181RENqazRUUVpDWFJBbndWVkU3eHpZZlNmNzJEcUhrMkRjZ1RsY0pEZWVmZ1RTRnRwem9IcTF4T1VqQVNHTTJ2Z2hOQXE1NExmamprZVFmTThVSi11TG5jWlRyQmY0Uy1PXzd2akpHRTA0YzVLcWo0N0VNa1VBTGFQcUkxRFktUmxaUkFrOWh0c2hGZFk4ekNvdU1VSHB0ZDJibjRaQ2NVcFlzN2V3dzh3ajNaTkoxcm5SdWgyZG9FeFBURW95X2R3OWhLUFU?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Top stocks to watch today: Yes Bank, BHEL, Adani Group, IRFC shares in focus on Thursday, Dec 31 | Full list here",
+    "headline": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues",
     "lang": "en",
     "coverage": 1,
     "sources": [
      "Livemint"
     ],
-    "published": "2026-12-31T01:52:55+00:00",
+    "published": "2027-01-01T01:20:17+00:00",
     "links": [
      {
       "source": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQcFZvdVR5UkJhdzY5OVBTcHpJOG9xak9WWkFINkNHRE1kRXhucm96UUNrWWdxckNiamQ4WDc4U04wUVB4X2JIeTBCeEI0QXQ4bERmS2xYclJDQnMzcVZpRG9PcmdvQVF3NzQ2Vm5XT2dJcXdkeHFyVlRLc3ZQVTVJY0d1U2RkRzh5RXBvY0p3cFJVZXd2c2Y1U2psVG5VZWszalV6cmw1ckMxWFFtYkE2ZnhHc1ZpNElBM3AwVF9id3ZHa3NXM3hzUzB0ZmFtUkFLdWN2ZkZPeDhzd1ZUeFh4VlVBZDV2eWdqSGdsamxTcjVGSEZVOWplM3Jid3VOdWtZLTd4TDBNa9IBjAJBVV95cUxNSEZ0UE1uV1NOQXozWWxsSllsRFJCVGVXMzdnOERvQk1XME1PdFR6V1hpX3JDbmdFNzF6SDZRMUFuYzdIbVhwNFpPTmJDUmRvclZWelRBazkxYzYyV1FDWmh3M2ltRm1aWDUta21MR2ViYlk4MzUzaE1Pdl9UQUxJQi1fd0xSR0k5QmhHM0tsRHQ2ZXQ3NmlsZG8zTFc5TVVaa0N6X21vQ292OTRNOW1Ddy1kZGRMcWNZaDZhY1FKMXdiMldVWVV0bFRqdkxLOTZaVkE0Z0c5bldnbkdsWXdwdy1RTFFYUTRPY01MQXJEaW1mWkhmZG9CTmF5R21FLWJUSFZwOHI3TGwwTlgt?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUk1iUW5XTUdXZWllTTVWRTlUdmlzOTB2QVJQa1YtTG0zU1FhMVQ3alZFRTNFQ2JvaGR3RU44cWRaa2NPRjgtZU9mNzBlR2VOSm1GVE80em9Yd3hfWmJZMlpWVk1OczZ5QjZ4SVJjRUpOS1pMMW81eFQ0M0F5QUVyOEtKR3pnWlFub1hNYXU2NzFuVURPQnM1ME0tdFhZX3dSMkl2S0tUdlpzcVZGX1pCblYxa0dyZzhsZEREc3B6VE9Jd1A2cGNfeUxGTlBISEpPRjNxQnJxVGtvQ3RxNHBuU2UxR0RzbWxOOTEwNlpIb9IB9AFBVV95cUxQWXBLRHhidnM5N3I0TXlwdDdUclViX19pVDF4VXhaR2tYNzBBZmM0WHF2d3Z2T3V6UGtIc2ozajR5SFd1R21rRmlfTkg1dDA0N3NjNDNxTHRHYVduXzdDbVg1cjNJRVV0N3d3UUVsbFdZMEp2Uy04R2RQWENvdGtfVTVjSkNvTkRNTHhIdkl2MTRjeGZNNkdGTnRpbUVqTFBzSVY4X0VQWWpuSk9fajFJS2xYN1BrTjQwd3I2QkhLRU1rUWVDWnpETG1KVG1mZE1qbm5yQnVzb3doankyd3NEMWEyc2xnRU1HOUZtaG5xZUUyR1Vp?oc=5"
      }
     ]
    },
    {
-    "headline": "१० वर्षांच्या तेजीला यंदा ब्रेक! सेन्सेक्स ३.५६ टक्के, तर निफ्टी ३.२७ टक्क्यांनी घसरला",
-    "lang": "mr",
-    "coverage": 1,
-    "sources": [
-     "Lokmat.com"
-    ],
-    "published": "2026-12-31T01:20:00+00:00",
-    "links": [
-     {
-      "source": "Lokmat.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZjRTeFFvOWV0dDZsOUFSZFRVcHR6RGNQeUF6U0hzNTBkODkwYWlCODBCcEhleXNpM3VaVUUtOXJDVEF2T3Jsb1lQYzk2RExiMjNqNzJIbjNSRm5HTWxMQUVieGlCak50aHJhU0J6SGxLbEtzT184UzU5b3F1aGhRN0lYc2s1ZlF1VjNrd09ZemNLWkIzcTBnTGEzaElIUWoySFlBak1qbXFYVWJOOWdCekxmM0o5blVjbFZWWk92YS1OQlJLT3ByZGJHajhmT2JRRl9j0gHYAUFVX3lxTE5xV3lIRFhQOEx5QzI2SjFWUVU3OWFCemllWkowdVl2cEJCTHFnblNVbEtDODVZUWhkMkctN0RZZ1kxVEJpUGlpWEUtbUxOY2tmSDEwcnREamRwY1hpb0pBckdfZFdDUk96M3NtQ0RmbExSMWphdVJkalJndU85OFdWU09wR3hvbzMwQk9vS2NQVndEZnFMdGtEMmRhenNoYXN3SVNnblF2cGxiMlp3eTFZMnpjZEFueFFCU1doUWpRaWlIZjUtZzRiRl9VV1l5NVBTYVNlUTV3MQ?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Records without returns",
+    "headline": "Nifty at 30,000, Sensex at 1 lakh: D-Street sets sights on new highs in 2027",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Financial Express"
+     "The Economic Times"
     ],
-    "published": "2026-12-31T01:10:28+00:00",
+    "published": "2027-01-01T01:11:44+00:00",
     "links": [
      {
-      "source": "The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUVJ4LUs5VS1lU2g2dHlOa1JHRllrUkNwbWxCY2JmWkd3YTkzemJKTW5WY1ZQMjhFLVVOeGJlYWVpelZScEs3UUNYUGVHb1UwbFRVODBGTl9SN0g2c3pURk9GNlN3NlM3cnBjLWZTWHc1OW1Rc1p4UmFXOE1qY1BsLVQzV3BnV2FyUjRjX3JyQ3VtdndXcVFIQk9kLUZUYi1qZ05FZlRfSG9aOGhiRXFudDFYZElQOWRDNnZCNWt5c9IBxgFBVV95cUxNTnpJUXd4U2JydC1BS19vRlZoaUgxRVQzaHUyZWhrUEIzRXF4aF9hUGplMVRQdjlKUFhETV90U1pTX3ZrNWtOOVRpeHBDT2Y1MnJZLVFLY3lkNDBndTA3djBTdzRXaWc3YW1KbW1vMktIMmNGRkVvTEJIbWxRRHZFdm91a0VVTGNVNnhzRnVQYlZKTnJHRUVHbW92LUxyV2lfNEIzZ29hTThpNmpobkhRUm9pUTR0dmVDY1lkMHhVWjFjdjZKblE?oc=5"
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTTZnNnAyeTVMUzgyb3o5d2NmT29YLU5lTlFWaURzZDZXdVFjbkF2UUZDRXRybkRIVHFvOEdwUEtDeFhkZG5BLTF1Y2xqWmR3a3BFb1BEcHY5eFRsaVNILUhTZHE4eGZLRzQwdDdRdmhWazlkZGlnSmFkNjI4M3h5ZDFuSHZnemdqSERaZVpvN0R1ckJQd1poVjJ1QUR5MkhpTTUyOEtGaXRsbkhzaWlRZllJX0dCWnJ5a1EwSngtcUNaWUxt0gHKAUFVX3lxTE5oSnZDUFI0TGdQYjk4NTZIX0RoczBoYVNVT2Y1RXJpWV82eE9STlB3SjNFZFl6M2RVZzR6U0xTckZsZWU3dHBKZjRyRXp1VkN4RHl3Tm9DTHVWaE5rMkpiRTdXTlhqZFFIVkZUZWFfTS14TEZIcE9LazF1aHRnandraDY4T3hqRTB2eHE0NHAzVlpZUzhfRHBUWDMyVkU0YVdFU2NqSG00SFdRMElETWw2UHc3WFNMNDBqTEY0NUpGVlc4QThjdEZFSWc?oc=5"
      }
     ]
    },
    {
-    "headline": "Supreet Chemicals Ltd Ends at ₹143.38 After ₹162 Debut High",
+    "headline": "D-Street ends decade-long winning streak in 2026",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "Multibagg AI"
+     "The Economic Times"
     ],
-    "published": "2026-12-31T01:00:49+00:00",
+    "published": "2027-01-01T00:27:55+00:00",
     "links": [
      {
-      "source": "Multibagg AI",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGtpM0JWZVVSdTlSYm5XVlJIV213NHlUNFZaSHhJVHNDTHRXX3VkWHA0NkxyR01jWE5STUlJSTZSNkpOWmFHZkJkYWo1TlZ4aVNPWjdQekRxVmpjaHZDWnllN1FpT3EwbmF4WUVrX3I0UG1KX1dXM3BEZTNIc19nU2V4b0c1NWZCQ09iag?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Physicswallah Expands Technology Operations in Noida | Kwality Wall's Backs Acquisition with Overseas Loan | Top Buzzing Stocks Today",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "Equitymaster"
-    ],
-    "published": "2026-12-31T00:30:00+00:00",
-    "links": [
-     {
-      "source": "Equitymaster",
-      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPY2JfUXpCbVFkTndBTlFKU3UxT3ItODQzXzlndUxVbi1fcVp4R1EyTk1YQjdLOGlLN1o5bkRyZmpXTXpGX25ycXZKTU12T1E5Q0FabVRKaUhsbmVWSk9xNlRsWnlKUW5ab0F5aDdQUVZpbVRCT1BtaGhiY0FHWFFINFB3NEtHM1VJaU1zcDZ1UmtaZEI4VmVMRDdJZXBFSGFaMTI2VDV4X2Q5SXpsZUI2clU2NEFDS05nN0tjS2FJYl9BZC1nNUFzXzJ6UXhUWDBrVVJobWFXNDRRQWVCMDh1QVp0ajY5VVBWMzZSTXVwc2RnUV9hQzJaeEN2U1dyTGlzUUxHMm1USEJQSk1MSDd3c2FrM1hxcDdHZGRoX0tERnlEaU1aem1tNzdDRWlKMGczMkgzZHpXeUJLTndlNTN3X1BtdzZWQU1NeVBGRjB2RVlyNVNldThwMUc4Q1E1REJLLUJwMk85LWxtN0lFb0JXS0ZSdFJub3gybkVUTmoyNA?oc=5"
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajZ0STZ4VWdPWENVNUt3MXB5ei1wVUdmLUFUQVNZX3RkQWdKOHhWZHpuRE9hbEM0Qlg2cXpzUllZajF2akRtU0ZTT1l6bFU4OFRxOEtHU0dKMmQ5R0NlMGNZTlhweEJmZEt6QzMxUHlYYi1Uc1hxTWhGdlI5VkpLeTA3bmxrUEpHdkt6YjhITFMzZS1QTUtRX3FuemhHTFNULU13anFNVGF3TFg4Z25RSTJjWEVSYlZnbm5xUlVwa9IBxAFBVV95cUxPb0U0dTZ1TXg1WDZja2lFT3p0T0FYRFZ0UGl5bmt2YjlwTE02ZjVSU2NhOEhTdDdrOEI2VXdsZ1lQTTc5MEMtb2V0cDhQQ2RBMUZtMG9neFRoc3B6cjNtbFRHVllzaWJwVUFUMkVJY2s2c3RjdGVTU1JTVXhRbVpjNGtkTEtqXzZxMUIyYlJldnFSWERmU3RjYWxtY0tjOTljQndweDZ4YkVNR2JRV0RRNllYWUhKcG8xTlFEOUZMTFN5VmpU?oc=5"
      }
     ]
    }
   ],
   "health": [
    {
-    "headline": "Which Health Tests Should You Do In 2027? Essential Tests For Every Age Group, Men And Women",
+    "headline": "Adults facing greater food insecurity tend to have a higher BMI",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "Netmeds"
+     "News-Medical"
     ],
-    "published": "2026-12-31T00:04:52+00:00",
+    "published": "2027-01-01T00:21:00+00:00",
     "links": [
      {
-      "source": "Netmeds",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRWt1UzRuVFVxdWQ0eHg2bkFoQzhxZzB5cEtsSUFjbGY2MVRubGgtTEtFcm8wMkhQTW5mb3BtcTFkWXRVQl9HVGNkWEJBNDVGTF9pOFU2N1B3YUZCN1RxYVdKbDJVZjJ2akpfR1dIUHZ3VDZ4SkN0dUVhZXRNbVF5R3EwSnlsVEZCT1c3TXctZW90eUlzZFNodEhEbVkydEt0YVJicHBFbnEwVUIxaGFoQjVfTnZMNkZWS01Wd3paSV9zNTdWWEpsdlpVQWstVmZYUlE?oc=5"
+      "source": "News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUdCVEgyaXhiTk9MUEk1bm9MMk1QYjZpbGZMOXJHQmcxeXFoZzhobXRFMThHVlV5dnEwUnJ0bXJPMHVwY0NLbUdXZm80MnROeFhzWkFfTUx2bjlIaTVYYkxqZ0VWWURSZjlaRnd5aTVqSk5nS0liYUdmRVVfdEpLQnhCRDVsLWRUc2V5dTNOdFdQbGNXOTNSVHpHcmkycGhaNHBsUW5Ud1VMaE9kMUwyQw?oc=5"
      }
     ]
    },
    {
-    "headline": "People will consume alcohol worth ₹1,800 crore on New Year: 75% will suffer hangovers; new ways to get reli...",
-    "lang": "en",
+    "headline": "नवीन वर्षाच्या पहिल्याच दिवसाची करा हेल्दी सुरुवात; सकाळी रिकाम्या पोटी खा 'हे' पदार्थ",
+    "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Bhaskar English"
+     "NavShakti"
     ],
-    "published": "2026-12-30T23:30:00+00:00",
+    "published": "2027-01-01T00:01:00+00:00",
     "links": [
      {
-      "source": "Bhaskar English",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLWt2RmR0bG1RNEJzcHFLMHhKMEZ0TW1vUy0wM1d5bXdscGVKZFRiVkh3MkprNDl6eDZmQWNKaVVkckZLaHNGR2RtTDVGdmY1eEJXNjNZbW5HWVQ1c3pGal92VmNZRF9LTWh0LUN5VWM5bmtiNnFQQzFUam1FcDZucnFtdDJlX3BNWWlBMUFtVC1kZ0J0azlXQmNEcFpKdXBvZW9McUhZakNkOERRZTVsd1dpSkxIOUFMSVhrWTJn0gHDAUFVX3lxTE1OOGtKblpjY2xhUWhmQ181WGVxZ1VWczFlYzdRUF9Bbll5SlpLanNYWndvRmFVdW04N3l2QjJKcW5BZXZFeVRQaGtpcmVWbDBEaEZTUVdTWUNmM1FpX0NubGwwbmhWQTR0SmJmVmRES2dtSVducGJxMTFpaml5TFBQSW5iWUJzd09KWlhuWFYyQXAyallhcmthQUV3TkVFc1k0eXdvNlBOTmxnZDFZUlFmX3FhUjhWUThTdzJ6bXZUdUFSZw?oc=5"
+      "source": "NavShakti",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdTdpdlFFVXZSRXVQczJhVjRWei1rNl9XTFdBU0kxRDAwM2NGWW5Da3dRV1hwR2NheXhhZzJIVjBxbVZULXBzU01xeXBGS0tWSGdhcDRQZlVTa25DRThDUlJjZUJxMC1YWWVMckFjNmFVdFQ5bGlHZHRXQ0IyZWhFeDZIOW9EdlZ6S2ZOU3NLWW1TNFFqcUdHdWotcjZOZmlyRlZrWlJfWkI5Y05qc2dybThrakxhRG1zell3aXZNQzAxSTM30gHSAUFVX3lxTE1JRldPUkJYLU00aUFXUTh6MExTeV9nMVlBbnpfd0dyYjZUR0tCZEVSUFNfNjg0Zy1WeWk3WF9uRzlLVWJOOVZxWVJhX25wY05QSlRpYWF6ZjU5TTFoQUNqRU5xWkVkNWZiWHVsLVdMd1Z0eFZiSktTd0RvSE9faUgyTU1SbG9vWE1yalZfb0VheV9BbG5sQ2VSOE5GeTVHZ3B0b1U2dGxiamJCUWJqdUdCeUQzMHNCUTg4OXBmNWpLcng2V0t4RHBZcmRreG5rZTdZdw?oc=5"
      }
     ]
    },
    {
-    "headline": "AI’s 2026 science gains gave researchers more leads to test",
+    "headline": "Top Cancer News of 2026",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Rundown AI"
+     "Cancer Health"
     ],
-    "published": "2026-12-30T22:54:54+00:00",
+    "published": "2026-12-31T22:45:04+00:00",
     "links": [
      {
-      "source": "The Rundown AI",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0dmNqM1lQRDNRT25EUmlEWHNINWJpTDduYUtSbU41SVQ1OW5FRkhOaFJyRzYtUFhYbjRsT2RTbUI4blJwNS1PN0YwMmV5NmNuMDduamhFTjZIWG1QcDQ4SWdhakVrekM1N1gxLVhQWUR5SzBHN2pYaEhR?oc=5"
+      "source": "Cancer Health",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85czFmN214c0xyLWJsSjlObWhPcEhvdTdsUmxRN291djBwX2xrS1Qxb2xnWEJDZ1F2RndPOGE0M0xPSkpJTllQU2hCWE9vVkQtbkk2NmlTamR1ZXM2bjk0WU5nUTFpWTRH?oc=5"
      }
     ]
    },
    {
-    "headline": "Boston University AI detects early Alzheimer's signs from speech",
+    "headline": "WHO says household contact of MERS patient in China tests positive",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "NewsBytes"
+     "ET HealthWorld"
     ],
-    "published": "2026-12-30T20:03:00+00:00",
+    "published": "2026-12-31T19:40:46+00:00",
     "links": [
      {
-      "source": "NewsBytes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWXl1MnY0Z1o1Tm9jUVE4bklRZ2FMTzlseDhjTnNBNzBiN2tCSHY1S1c0ZVVEa016ZmtWQm4wM2Q5dmxwYVhDaDFzd21KQzZQNGFiV2dPbVdabE05Sl8wdEIzdTJ2S0pqbXR0STA5N05xNzZJanpxdXB0NzlnRTVqa1ZPSlNFdFpoZzJkRVR1U25MdnVpT3BaYzM5aC1UdjE0SkdRcUxHcHdqNmFjWWNn?oc=5"
+      "source": "ET HealthWorld",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQXJNVGtNb0x2d2pkSV8zdmI3MVBILUxNdkd3cmxiWVFLR0I4NG4wVGMxbFNOOG5GZXdONE9VTkkxMWRQMndOdERpdEZaNzUyUkFTdjgwYXl3dXo2akk3Vm5leEZ0TV9ncE4xZHozZnp6b0dvQmhidGVNZmI0dHVjNzFTY0gySTVPRmRjSTVXWmhQaDhVWnVjbUtNVF9wVzEtR2lHVXlBYVo1Z3hFVkg2R09MWThaVFdmOWlkYnFkS3l0Y3g2OXV6eVlILTNTcGPSAdQBQVVfeXFMTXR6TEFuaDZPUnB0RE1jb2pNZTlRUVBwTk9IeWdHT25vOVBlZDVtNHd3RkFGNkJpaDA2MERZd3ZFZGtoTm01OXBBNFg4b3BPVllGb2JITDFvMzE0R3VHbFhfamVGV3ljX2txeHdFM1NjTmVDMXlYT1RQM1p2R1QwWi16amxkMzBUSFQ3X2JGT3FfUFJyRjg5cUxWX1o5MDZPVGttS1F6V0xFQWNLbUtNSG1Hb3RrUnZHTDU4SDRkdllFNUpMNkpGeFJXdFhQYl9ySUhjZEE?oc=5"
      }
     ]
    },
    {
-    "headline": "ICYMI: Highlights From The Liver Meeting 2026",
+    "headline": "Italy's Perijove Covid variant more frequent than seasonal flu, data show",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The American Journal of Managed Care"
+     "Euronews.com"
     ],
-    "published": "2026-12-30T20:02:08+00:00",
+    "published": "2026-12-31T19:00:11+00:00",
     "links": [
      {
-      "source": "The American Journal of Managed Care",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hbXZraDZaNDVaRXlJbDZzYnpMdTI2SGlGMXRjVWVMMEdIRk9TQVhHZXY4YTdIdU5iblE1NzQ3d2VjSzZBYzRzMXd2LUQwekg0eUNNSVZDUGFGcWc1RVhidDlKcmtCWDJCWTVuVlVnQWE2UVBkUjJkVnN3?oc=5"
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0NFRXhJS0NaVlYteWtlcHd3QmFBYWRnYi1ETE04NF9WWmd4aFQ3amY0aGF3UjlzN1k0R245dlFBLXRNVDlucTVCX3pCZFByVE40OGdMMXRlTFBMdVRJUGRpaFlDc2ZQazVjc2p6UlF0ODd2c0V3c3VTWDBOYWtLU2RNRGVRRFdBY1NyX21FQ1Z4ZlJMSXpoY0xFcWxsajJGTTRuaXdabUZ2TGM?oc=5"
      }
     ]
    },
    {
-    "headline": "ET Graphics: Pharma's 2026 breakthroughs - Cancer drugs, gene therapy and AI",
+    "headline": "2026 gynecology highlights: Top 10 most-read stories",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Economic Times"
+     "Contemporary OB/GYN"
     ],
-    "published": "2026-12-30T19:31:48+00:00",
+    "published": "2026-12-31T16:03:44+00:00",
     "links": [
      {
-      "source": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLWtfM1p2Nkt3T0lvVGlJOFBKcTZCazRabmxIVzVMSzFlZEZUUzdzNVlkM0JKMmlndTcwLThOel9DemRMTm0tTXFqMmQyaVNSYmRiNkdUUUo1d29FN1dzeTc4elB5ZUkxQ281dWJCT2hGcVA3c2F0QVlxT2E1MW9tU3gxb20tQ2ZsaTRTV3NxNjROeWFvSzFSS3BNMHF4cUxhckJ1a2xFTm9ueUdXRHFEN3RuVE01cUQ0S0dsSlpsU2w3MFk1U3B1cDk2SWIwdkljQlE3UHNMSms0SHVFbkRKWXlmcVFEYVdtYUgtamsyMHpKaDZ0dWZNTVdXTC1Bd9IBgwJBVV95cUxPWnljd2JTVGhiM2Y5VW05TUhpQlpUMFl1YjNCak9ja2h6cFhMeVRROFJNN0pLMUJRMGlGeDJGcFllMEMzYXlYblhVWHNYV2VCd0pRT0ZBNmlZNzJIbTNxOGVYamdEUjNZb2Vwdkt4OVlUT3NpbXFPTFczODNXeERZTjlEdDJVU3RFLWlJVXFPMDA0dW1OMEdhSGR2eVVNbFdGZE5HM1dJVG9MV0pTd2lqWW1ZMFBmSXZwOF9Zb1NLb3NRaFJuTV9DbzN1N0pNT3B1bFdSaVZodmk1R3paMFo2MDUtazlndV9maEZzWExOMWt0VEdPbDdPc3dCdUpSa0YzQW5z?oc=5"
+      "source": "Contemporary OB/GYN",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUmQwZjZFZTg2MUh6QU5XWE50M1dCUTVWcXh5ekZ2SWJtU3BFOXJnd2UzUDd0QzA2OGM2UzBQelloa3NOZTJ5ZkhveUhJMDFwdjRVZ2RYNkxnSVlPLWZLWG5nTFZXM1JUSEhxb2tMSzZQR0swdDhPTm01RlNOREdHV2JiRTc2T0lxVHJvVXQ4RG5HWmp1?oc=5"
      }
     ]
    },
    {
-    "headline": "Antiviral Response Linked to Milder Asthma Attacks in Children",
+    "headline": "Liver Health : 'जेवणाच्या वेळांचा लिव्हरवर परिणाम होतो का?' वेळीच जाणून घ्या",
+    "lang": "mr",
+    "coverage": 1,
+    "sources": [
+     "Pudhari News"
+    ],
+    "published": "2026-12-31T15:00:02+00:00",
+    "links": [
+     {
+      "source": "Pudhari News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbmNiamhKODE0YlJWdTRwdkctZmtwYTJnaGZidkc5SnFKR0ZwRXVjUnpKWmhtb1ZpQjR2VGUwdXZFQ2NMX09jeFpfanJNdFJkbkw5ZzAxMm1wcFpWNDRadE9jUzlGUmZObHZBYkJxY0haZWllTkJ3ak0yN2RPLXJLdTNJc3VYaWZSTVJ3bHY4eGF6M3hH0gGUAUFVX3lxTFBuY2JqaEo4MTRiUlZ1NHB2Ry1ma3BhMmdoZmJ2RzlKcUpHRnBFdWNSekpaaG1vVmlCNHZUZTB1dkVDY0xfT2N4Wl9qck10UmRuTDlnMDEybXBwWlY0NFp0T2NTOUZSZk5sdkFiQnFjSFplaWVOQndqTTI3ZE8tckt1M0lzdVhpZlJNUndsdjh4YXozeEc?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Max Planck researchers have raised protein production in tobacco without slowing early growth",
+    "lang": "en",
+    "coverage": 1,
+    "sources": [
+     "Protein Production Technology"
+    ],
+    "published": "2026-12-31T14:17:03+00:00",
+    "links": [
+     {
+      "source": "Protein Production Technology",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOVY2MTdmSk5pSE1rUlJlTnlfek1SeC1iVm5tX1pPZFhqYUIzdGFqZGoxZnBLMFJ6MkswcThzSldaU2FMWTRlWXNaaXBRYkk2SE1JeHRqckQyZXpaQ2Vja0ZPY1c5WTRlLUtiWDRTOEkyUWR6eFFqalJ2eTNKS3BnMEYwVVVrenFwLTdWTXZuTkFOWEYyX1VrQ1F5MEhmZXM?oc=5"
+     }
+    ]
+   },
+   {
+    "headline": "Radiation Exposure and the Risk of Parkinson’s Disease Mortality",
     "lang": "en",
     "coverage": 1,
     "sources": [
      "EMJ"
     ],
-    "published": "2026-12-30T17:09:07+00:00",
+    "published": "2026-12-31T13:04:02+00:00",
     "links": [
      {
       "source": "EMJ",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQajhqMFhOdjZaSENuWTZ6a2dRUDVvZmctWGVQY3JEamNMa1JIQWMxMGtjTmNGYjBQNjZmWk9qdEtSOTMtc0RvcFFVQ0ZZVWw3WFJ6ZkJCdWh5QVB5S0FEUWhjNkhqY1MzeXB1MEI0ZHNEOUtmdW15NFB2T2k4NFpjX2dhTkJfWDFCSjdvT09LeDJzbVJQQXhnWm9GTkVpclJINjJLV0V1SjhIUUk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY1loWFVpelB4VHBsVkp6UHdCZXNFaUN3VDNtSTVocG1rYVlLdDMxRDZZWlhja3I5NmhkRzlUVmhxR2lXa25EejlQYTZKRVg1X09NNFhTN1ZOTXAzTF9wY0JrTkFJdVZYS0ZaQ09NXzRTdWx0WThwYm5UYUl2SmRuOGJpSjNBVjNLUndUbmp3QWxKMWE2UnYzc1dQeE52anVYU25ldzQyVHdkQQ?oc=5"
      }
     ]
    },
    {
-    "headline": "NUS Scientists Develop Smart Nanoparticles to Boost the Immune System’s Attack on Cancer",
+    "headline": "Cancer myths and facts: Oncologist explains why misconceptions about diagnosis, hereditary risks and treatment can be dangerous | Health",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Indian Practitioner"
+     "Hindustan Times"
     ],
-    "published": "2026-12-30T16:51:27+00:00",
+    "published": "2026-12-31T13:01:26+00:00",
     "links": [
      {
-      "source": "The Indian Practitioner",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWVWSFhUOW1QaV84ek9vTEtnY3c3Nzh0OGJUd1QyRUJfSVhuM005RXFTaVZfejFtcS1aU1o2SUlUdlNZc2Yzd1RwRGsxNzhKTVFHZWhCRlFIcjFQdVA4NlpXS3JkazhfQzIyRXNUblh1Qk4tTEMtd1NDOXdyN04tbGxmYWJQd0VfcEc0bC1XNUJzN3BkcXdMd0g0dFhRcV9IV3dPRVB1WEdNVVNXRTlMZmtSang2cmhVQ0Z5dU1Tdw?oc=5"
+      "source": "Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRE5oUjdLSWRQMVBDT3lRUHctTV9JVmFkaEtjb2RrODlFRjliLW11d3BINlY4MlFHUktUcmREdnBoeldxc0psZC1admkyUDZFQm4waEwwdGUtWVdySkVwaVRLMElQMW53YWV3WGZvT0l4aVdVRUlQc25MMkRDbm9kdU5OeGFjTXZYZzVOS3JFXy1jRzVycjdnR2s4aUN1dURqRzBLUkFQcmtaVGtjVnZtNGRrTHdQcno4bXRFcEhmdHNLRVBadkVvY05ldENjSmNPSm9VRXNrM3BYU3IxWVI3Ukt4WlR0eElYWVpCYW56RVJWZjF4dWpLbXNiWVJPTXpicy1ncHBvTm9YazVISjA0endWQVZLQUpxTXVlRzhRWdIBpAJBVV95cUxOWVdOUXNkMkVlenZZXzNkM1ZIaFdZSktYLUZJSGFYWTV0R2c4czl4SXZzOVVPd3I5TWRNa1dQNjZpSndQQW1tMmVZMFRJM0JiVWwza0RkemNNT1BwX2tENlgzaXpvWE5NV24yTXdtNUlzSURIbVZoMjl3OW1PUWdhSXYya1locHNGYVFBOEtHaUZsYWgzRGxGcFkwenl1bjFZMVBqamVJT2t0TmJfMkR6VFJPVVY5ZGFCZ0ZYSmotcEZnVWRXQVJabDBia3hrXzVhYkN3TS1oUXM4bTFfaUp4TzdFSlRyWndEZ2lDck5sVjlRbDlNZllfR2pidy1Rei1yN3cyWmpDR2dLd3lOTDJ6ZDV6Sk9rUl9jcXVyZVB2cVJQa1ZC?oc=5"
      }
     ]
    },
    {
-    "headline": "Do certain diabetes drugs increase risk of phimosis?",
+    "headline": "7 ways to feel better after a New Year's Eve hangover",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "Medical Dialogues"
+     "IndulgExpress"
     ],
-    "published": "2026-12-30T16:00:37+00:00",
+    "published": "2026-12-31T12:59:08+00:00",
     "links": [
      {
-      "source": "Medical Dialogues",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXZvY2VjQ05SUkp6dHNQUm53b1F0N0ZLc1NRUTRuOFBaMUFCVHI3M1BNYUtqeHdSMWVkRUVfbFJSeGVZX0M2elBIbG9JWjBqMVV6emN4aEpxVlNJTzFFcVdsQXNFNy1FM0dyRzJ4WFphZWlvUmgzbEltUFZ0YTBOMmI2NG93QnpoU3lYY19jdDJpc05sVzhKM05pNnNpMmEx0gGmAUFVX3lxTE9qRm1sWUJZaEk3WXFBYjBYYjluTTk2YVdkWTFOMXpkRmRiNXB3ZW1zS3JHSXBQYlZFTGJBcW9NRlFxdUtRMTYzZ2NtY0NFWFVweENFSVk0NFhZRTVITWtCQWRnZVppdWRSSUxjbHNEQUdSa01GT2gtQmFUV0lzRnlOWEI5NzZNVnR1VklCUFNob3Q0N0c4ODU2NXFobkZ3T3U3d1lTc2c?oc=5"
+      "source": "IndulgExpress",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDNUSU41S1VVZjFLbnduLW5JUUw2LW9paUhQRHVCNm1jdXprNktvTHM3d2lPVFhKMjF0d3p0d1VlcVNIYkhOUDE4aEI5enVfQ0dRXzdQZXE2VGYyWXpnVV9GaEFsZXdCTk5hSHVXZTdYeTAxY3ZUQTVTQXU3U2pnbmVJU08xazIxaFUwMk5GOTlNd3l0OGtBRjFGTTJXS293aHhEbXpYRXFJdlhNcHBkdUJBeXVjWVhC0gG4AUFVX3lxTE9YM1RJTjVLVVVmMUtud24tbklRTDYtb2lpSFBEdUI2bWN1ems2S29Mczd3aU9UWEoyMXR3enR3VWVxU0hiSE5QMThoQjl6dV9DR1FfN1BlcTZUZjJZemdVX0ZoQWxld0JOTmFIdVdlN1h5MDFjdlRBNVNBdTdTamduZUlTTzFrMjFoVTAyTkY5OU13eXQ4a0FGMUZNMldLb3doeERtelhFcUl2WE1wcGR1QkF5dWNZWEI?oc=5"
      }
     ]
    },
    {
-    "headline": "CdS-based S-scheme heterojunctions for photocatalytic hydrogen evolution",
+    "headline": "Eye stroke explained: Ophthalmologist reveals why ignoring sudden blurriness could cost your sight",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "EurekAlert!"
+     "India.com"
     ],
-    "published": "2026-12-30T15:44:08+00:00",
+    "published": "2026-12-31T12:32:06+00:00",
     "links": [
      {
-      "source": "EurekAlert!",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CVkt0dkJxX3ZWUHRiOWR0NmJnN1l6NXI3bTByNjBBT2wtN19zbWk5U1J0RWhRa0pNSmRxdUQydDd1WDgxWk5DRl8wN2FQUzY0NnhubEZmdVk0Y1ZH?oc=5"
+      "source": "India.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT1hKTXl0TzNTcWhRdWJ2MVBjXzBqdnFLdHBLcEY4Zm5talo2V1FDeTFqQnhUbWx0RWNMY19udENGcng2WWdJRTl2VDdyblhZbHMzSlo3bGE0OHRWVlA5dzNrNnd2WkM3My1DQjY0ZEZHQ0l2R3RoRERZTGdkY2laS1BvSWwzaUwyeUNrRVRaSkFKS1ZFVm5ZM1B4cFM1SGFwZ1lFZmFjZVZqaUxVREJsdnp5MzZaclVmMFphLVFLcDZ0T19rWnB3dVRIS2N5aXVw0gHWAUFVX3lxTFBuQ2E2MXFSZzkwVDdMZk14eVpIbFNQUm95b1Njamt0WUpqVjRoQ2V5M2g0VkpoSmx6S0cwUXVuUFZ6UzQyWVlNaFZ3RVl0cHlwSzMySTMxcksyQXZKZVFhc2tTdnRPQVZ4ZjVyZG5qWF9RTWxrcUU1WDhLMm40X29pcmhnblE1dzBGU2lKcGUxR1FyZlVjRHdsay1aQTh0Z0h1MWhwMkdnVXQzdjFfQlMzZW5yQ3doX3I2UmpXczM2QWxua0NZcktKaHY2UjlTWUdWSllNalE?oc=5"
      }
     ]
    },
    {
-    "headline": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+    "headline": "Transcriptomic, Epitranscriptomic, and Translational Responses of Aegilops tauschii to Mesosulfuron-Methyl Treatment",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "Medical Dialogues"
+     "PubMed (.gov)"
     ],
-    "published": "2026-12-30T15:15:41+00:00",
+    "published": "2026-12-31T12:06:34+00:00",
     "links": [
      {
-      "source": "Medical Dialogues",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTDRvcW55dFZNVUpZbVZDYzZ1dXJGTGdWdEZKOW5iT0FKZERiSk9fdHFMR050ZkpQM0o5VzJSUkhsNEJabWpkWEt0cko5bUNKS2I5SXZhNTJmNzEydW5fYi13Ny1DM09QMTlUT2k0cG52bDR5SHdtaWlnQkF3dGNUMWtZT3MxZmpoaWZTR3Y3by13SDUtRUo2cHJXWU81QWlGeEFIWVV4N0ttSm9jMXlnSEw3ZHpwZDBvMUpYOTl5M2tJNjY3bGNEVWpYNNIB0AFBVV95cUxPckRNSERXOG1ZWkNNX0FTazR0RVhQRzhGdGdlYk5mdEFkUklHQjl4OTZSYWM1M05oczJXMEpzR0Y1VmdyUWRsSTQtRlh5OXgxejRDSTJUbDRWMExsUnpKZ1ZaZTBya3dHMXFURUtZNjZGVms5bVFfZlExUFpqbG9ZeFVNWTVtc2YwLWMxWklVVXBYa1ZUaWxTaXczbms2ZmEwN3NIaGZ1WXFHb1NscXlPUUFqRDh1eE9TQnFYblN5LWUzb0hPS2R5Ql84SnFkQ0N0?oc=5"
+      "source": "PubMed (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNZkNJVElPQk5GbE9NcF92VjIzaTE3dnlmTGQ3WWJmSk9PUzI3SFNCQjV3UjhZNFRSbXg1cnM3TTBXd1pJNk5oUmNXOF9iazhHRmlVanBsODBnN1Zsc2JSMmRpUVA2U2x2V09aMHZZTFlTOWpPMFJnRDhlVUZ5WVAtNjM3bDZhNFdRTURUQUdZWkU2NXZHd043MnhjY1E3QVlyTjV6eGR4MGtRTmE0eUllWXZyV0NoXzBqSGxJNzR1ejVqOGM2S1pzYTdlTEVkMzRyWF9fdmxXdVdRMlA4ZmE0YS1qa1FFcFVDY05zdGtzYnhQZ0U1MUdXR1ppQllNLTIyNS1qYXVsQ2RyX3lIa05XZDl0bWM1ZkI3ajVROS00X20?oc=5"
      }
     ]
    },
    {
-    "headline": "Doctor speak: Mental health issues among the elderly",
+    "headline": "Tea, Coffee Or Juice: Only One Of These Five Everyday Drinks Showed A Link To Migraines",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "The Tribune"
+     "Times Now"
     ],
-    "published": "2026-12-30T15:03:42+00:00",
+    "published": "2026-12-31T11:18:41+00:00",
     "links": [
      {
-      "source": "The Tribune",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeG5DYmVMUUNEN3NoSkUtTnZ3LTdPbGZ6bE5PbzlsWi16S1pSSUJqcV8yUGZQcHRxdy14bWRDaDVRRDliZ0Z5ZGd4Q2ZpMlllcENBZ1ViWG1xX09USzhPWlhiSHM0VHROSzhIU3Y1NDNBLTZrVDFoSHNqNnFtUWZPUEJvVTEwSnU0aHRPVy1PR2JIeUlQZnh5UNIBnAFBVV95cUxPVUMtX2trdmY0WU9fNWRYYjRnb1pwVWZrOFBiV0NOYkJpQVktNGU5TjRNYVRtSGgyNVVkVW9YYmlqeWtLRlBTbldTQS1nbXRFNkZqU2hhM0lrY0dYd3VrUW5PSVpGTURGM1JRdExfOU1KTjYtVWVXOFFjaDV5QUcwaUF5dnVodjJZUEdrWVJaMlBiTmpSS0FSa3BpeDk?oc=5"
+      "source": "Times Now",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPa1BsNzZ5VWRVRS1wbGdlUVNQTk1BNnBncnNCN0xHQWFlZHl4dnpwbUo1RVd4N19Ebm1SUHdaaXhQOVo5dGZtYmcweUxzeWxvY3JiM2dEZkZpRVprRjMzWkltRjdKVVJwMDVpbmRNNXZCbDdtWTlqZkVKdG9nN3l4aThRVE5xMG5hVHFZMlhKLTNpOUJBRTBwSGlxUDlyMDZDYXpQYWFuRDBCenFpQmxzUVVOQ0ZPLW5ZanhvRTFlczNoVUpMWmJUcjdHN0pCSUdBVVNqSjJB0gHbAUFVX3lxTFBmeFZFZEJLdU1aUkpRVXd1LV9keHBvTjRlbDNMWW9acmRIdXlUaVcxMjVOZTB3a2hwRXU1X3ZkQjkxZWFOSTRJZXpmaXNFUzNvZnB0QmljMGMwZ3NqNXJHNWMwY3FKR2h2UUN2SGNqTnhQYjFMam1EOURucWtlOUdCc0FISXZ5V1dNNE14UkQxTEVWdkN2OE9oQWlnS3gwTEd2QU9HOE00T3pLWUJwdDMtMWJJZlhSa0wzYzQ5SEFtNUlCLVA4QURsVWZ3bW5SbTJUWmcwRThCNGpwNA?oc=5"
      }
     ]
    },
    {
-    "headline": "Heart health: How exercise type, intensity, and duration may matter",
+    "headline": "Adiposity and Metabolic Indicators Linked to Adult Asthma",
     "lang": "en",
     "coverage": 1,
     "sources": [
-     "Medical News Today"
+     "EMJ"
     ],
-    "published": "2026-12-30T15:01:56+00:00",
+    "published": "2026-12-31T11:09:02+00:00",
     "links": [
      {
-      "source": "Medical News Today",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXVQN1A0a1JlYmNwdXlXa3Y2S2cxMEhxYzA0UUw4YWx2SERuSHBKYzFWMTNQendkeUs0clh5dTc5aDRQRm5pZWtwVUZyWjcwZlEtN09QaFBlOGozVVFzdmdiWXpaX1J3bklhb3B3Mm1GdU5OSVBYbHRDLVJoV2RONmtCc1BKbk11WXM1amo0aHI0RmFrRTRFOWI4QQ?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "गोळ्यांशिवायही भरून निघेल व्हिटॅमिन B12 ची कमतरता! शाकाहारी लोकांसाठी वरदान ठरतील हे ७ सुपरफूड्स",
-    "lang": "mr",
-    "coverage": 1,
-    "sources": [
-     "Lokmat.com"
-    ],
-    "published": "2026-12-30T14:52:49+00:00",
-    "links": [
-     {
-      "source": "Lokmat.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTlNTcXQ0Uk16MU5Lam5pQ2lSNFhHSHRDM05kaFdYY0xMalR0RExicUNXeXFEajdwVGRpc0RvNFhDZ29OamZnQXRUUGFrYXFKR01Icy1mWWxxSjNaQzBOZDVSZGZsNlluT09VMTRjWDBCcWRpNXpmT19oT2hGdUFCYzBXLTN3VVJGakFmZTRMV0JyZXI2RGdvRGtIMHZ0RlkxTUREd2NWUTQyMXZ0dFFzZ3I2a9IBswFBVV95cUxOTlNTcXQ0Uk16MU5Lam5pQ2lSNFhHSHRDM05kaFdYY0xMalR0RExicUNXeXFEajdwVGRpc0RvNFhDZ29OamZnQXRUUGFrYXFKR01Icy1mWWxxSjNaQzBOZDVSZGZsNlluT09VMTRjWDBCcWRpNXpmT19oT2hGdUFCYzBXLTN3VVJGakFmZTRMV0JyZXI2RGdvRGtIMHZ0RlkxTUREd2NWUTQyMXZ0dFFzZ3I2aw?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-    "lang": "en",
-    "coverage": 1,
-    "sources": [
-     "UN News"
-    ],
-    "published": "2026-12-30T14:48:44+00:00",
-    "links": [
-     {
-      "source": "UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnUC03TzJ4SW4zVTBlZjR5VlN0VFFEZ25aem81RkE5RnpkNmJiUFNETXlocVh5VzhmN0JHTV9WSGMtdGxvMW9NVExWbjhPM0JvMC04VWMtVQ?oc=5"
+      "source": "EMJ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObW1fck1rZlYwSFFzUC1OU2dIN1BmeXFuSXNxbVNQNFpPalo2eUdkTUw5Zm5yNlNjWUhUSDlsaE95T05ablpvUzJkcUdfQjRzMFV2T3Z0VHQzSXFheU4wWUZDUVdJUFVwcUVVODZqTVRSWnZ4bnZmbV9YdF96NXhEb1htRFNqc3I0dWNST3ZkRFl5YnZsRzNNQ01QNGw1RXB1QWFNMA?oc=5"
      }
     ]
    }
   ],
   "news": [
    {
-    "headline": "Satish Rajwade Car Accident in Nashik: भीषण अपघातामुळे सतीश राजवाडेंना फेशिअल ट्रॉमा, डॉक्टरांकडून",
-    "lang": "mr",
-    "coverage": 2,
-    "sources": [
-     "ABP Majha",
-     "ABP माझा"
-    ],
-    "published": "2026-12-30T14:46:25+00:00",
-    "links": [
-     {
-      "source": "ABP Majha",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ25rNnBiamt5c2ZGaWkyOEpWNUxXVVA1ajFva1pBQ2ZSdEs5ZjVuNHFncU5BdV9lUHcwbXdYZHJJeFNUS0VJT1U3TkZfS0I2ZUIyZkNpa0NCQmhLYzFmdjY2R3pfUWQyMFdvQW9iYUNQS2Z1U1ZnMndRZUpibFRpZUlUUzVfTjdqVFVPOGZhX2JDQ0dNUUV3RGtEYUdycGxyMERpQzVQWTA2WF9oakRNOHhzRzBSR2dBZWxyM0xXX1BiZWh0OUJhTzlfOVMyUmxNR1pjTWNDOEZoc045UXhBSjBTUXU2M21fOFJvd3BhUnV4bXg0emJKdTRVRDVHS1llVGdnczl1Y3huNG1Db2dYMjFn0gGXAkFVX3lxTE9sakR5WElZYlV2YU9HM1Q4cG9ud2Y0dGJBSGU2V0hoM2VRYU11ZWpBOUc0Nm1BdDVGeHdjdlI3eHBqQmlxRWo2RHJES2RSNllhUEwxT1poNVo3dGdYVVJPS2ZWQ2dCMFhaVHk5UDNvNDJ2dm9XMG9BdGJjY1ppWlpEYUFkZ09nR0JLaWhGQ21UV2lUaThNbWJOeDZkUGp3VmVkYVdRYVNfdnVyWEpMVTlTRkJXSkFJOGFidUJxaUZ0dXMzODNudHU0RGNNYWJRS3pUZ1Q4ZkFxdzNrMzdHOUppLWVfbUt0TGJaamRWMHhwWHJuZjUyRzhXSktaSHVqVnVsS1VGbjZPbkZaRzJmU3VVSjJZc1V1QQ?oc=5"
-     },
-     {
-      "source": "ABP माझा",
-      "url": "https://marathi.abplive.com/entertainment/satish-rajwade-and-his-wife-pallavi-rajwade-health-update-plastic-surgery-car-accident-on-the-samruddhi-expressway-nashik-marathi-news-1449592"
-     }
-    ]
-   },
-   {
-    "headline": "Lonar Lake: हजारो वर्षांच्या लोणार सरोवराचं अस्तित्व धोक्यात! गोड्या पाण्याच्या झऱ्यांमुळे सरोवरातील पाण्याचा रंगासह रासायनिक रचना बदलली, निरीक्षणातून धक्कादायक माहिती उघड",
+    "headline": "New Year 2027: नववर्षाच्या पहिल्या दिवशी सकाळी चुकूनही 7 करू नका गोष्टी; वर्षाची सुरुवात बिघडू शकते!",
     "lang": "mr",
     "coverage": 1,
     "sources": [
      "ABP माझा"
     ],
-    "published": "2026-12-31T06:46:07+05:30",
+    "published": "2027-01-01T07:30:53+05:30",
     "links": [
      {
       "source": "ABP माझा",
-      "url": "https://marathi.abplive.com/news/maharashtra/buldhana-lonar-lake-freshwater-springs-altering-color-and-the-chemical-composition-of-the-lake-water-observations-revealed-alarming-findings-marathi-news-1449606"
+      "url": "https://marathi.abplive.com/astro/new-year-2027-on-the-morning-of-the-first-day-of-the-new-year-avoid-doing-these-7-things-even-by-mistake-1449716"
      }
     ]
    },
    {
-    "headline": "अमेरिका क्युबा संघर्षामुळे लहान राष्ट्रांचे सार्वभौमत्व धोक्यात; संयुक्त राष्ट्रांच्या अस्तित्वावरही प्रश्नचिन्ह!",
+    "headline": "न्यायाची गरुडभरारी",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Loksatta"
+     "NavShakti"
     ],
-    "published": "2026-12-31T02:15:20+00:00",
+    "published": "2027-01-01T02:34:15+00:00",
     "links": [
      {
-      "source": "Loksatta",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc25JMl9VVmZQQWd2TmlLSVVUN0tUYVdMQW5XR2tUc1RpZUlCaWRHUENaS1hZTjBHWmxrZXZ0OUFFQ1lqVXRjTF9SdlI3czUyYXVteWRJMW53MTBkT2FIRTc0djBCYnFwdjR2bGlsQXo1Q0JHVFkyTUFJUXk4Zm40OWFtRGZoeElpSU1vcmh1eVRSZXJteGQ0clpBci1uSU110gGnAUFVX3lxTE9Ea2RtdDRnUTFjM3ZqMUZJWUYzamlGZU1ObjYxS3JJZnE1UEdPWTRDZTFNNElYczFrMUI5TWhVTnZnc0lVUjdKZjE2aVN6bHNqOVZCaW9pZTBfbnBLRFdoRWdXV3RqMFhDcGN6R0V6MVFtRVdYV2hPazluVWJXRHk5RGp2SmJUSWtNdVNhaHMxaUFFU0JCVGdTY2gzelpYbzl4dUhQNWFz?oc=5"
+      "source": "NavShakti",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPemFQT0RXRjB4RzJEVVZvaTVPOHlpWWU4YUthYmFPTWw0NnBsV3FxbFdaNHBoZUhha2xpWmI1bElpVHB2b3Y4RURMZWdLNUtOODVFcmRuLWVWaTdoYUlWeHp6QUtUWndwMExqdEVLdkZKMjBHV0o2cXhoenRRdktkc3R3WTZRZTk4bTZ6OUl6WDQ0U3BDcmpkcmFRLWljRVVxbmRpc2lZdWZLWkFZZTVUS3ZfMjZaV1JHZHRKcnR0VnM4S3hSTWp1RXEzVUZFd2lhdVlYbUhKNjfSAeYBQVVfeXFMT2ptQUJFS2I1a0kyOUY5eFlDZV9ZbHlPMVFaWER4TkJ3NEhZOE9lUWlESWhHS3V4WmJyWlp6b1BINEdIR1Fqc0xNN2hGcUdIdVZUU0kyZTFlR3dTOUN3UHIyX1JkMU9CSHJ5QnBXUWhva0pEaXRqa29XQXhuWHRKRTBpNU41YkdmTXpaLVg1eG1QVWlaVEJjUjFRUFNJbzI4dHhlVFB1YzIzamptU1BCVzJIZ1dEZkwySVY2WTE0VkoyYjVYbXVVREk0N0ozbW9qRHdZUnBYY3BoYzRXaEFwN1NuYWxFZEE?oc=5"
      }
     ]
    },
    {
-    "headline": "आजचे राशीभविष्य - ३१ डिसेंबर २०२६, यश, कीर्ती आणि प्रतिष्ठा ह्यात आज वाढ होईल",
-    "lang": "mr",
-    "coverage": 1,
-    "sources": [
-     "Lokmat.com"
-    ],
-    "published": "2026-12-31T02:09:00+00:00",
-    "links": [
-     {
-      "source": "Lokmat.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnJsOUgyckxXZk1nTk5sS21qeXl0QV83aHlxSlA1TVVXXzRjVGV1eUdjdFdRS2Z6SFVGQUszdVJXcm50SUpIZEFTa013cGFQNXVEMVFRbXBjTGdBTjduMzMzWTdCUTB2cHBrU2IzdnpKNWZnMDNibVJXZTdDN1VjZW5uUDZURTM4Mk4wdHB6Z1owNzV2VGhXY1BuX0Q5cFFSNjlINDc2dWw5aHpkUnMtSmhBU1ZMTFNvR0hvYmR3Q2Y?oc=5"
-     }
-    ]
-   },
-   {
-    "headline": "HELLO 2027- नववर्षाचे ग्रँड वेलकम आज: न्यूझीलंडमध्ये सर्वप्रथम सुरू होणार आतषबाजी; जाणून घ्या जगातील 5 अनोख...",
+    "headline": "81 वर्षांत प्रथमच यूनोच्या प्रमुखपदी महिला: गयानाच्या कॅथरीन पोलार्ड 2 महिने सांभाळणार जबाबदारी; 10 वर्षांन...",
     "lang": "mr",
     "coverage": 1,
     "sources": [
      "Divya Marathi"
     ],
-    "published": "2026-12-31T01:42:44+00:00",
+    "published": "2027-01-01T01:53:21+00:00",
     "links": [
      {
       "source": "Divya Marathi",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOczIzRFk0clhCeFZUeUstb3dsVGpWSEdfSkd1RF9WZG5XakNBYnRlY0NqUmE0RmoyN25tQ1hOUlBNd09neGZmNEpYeEpmeW8xcEd4MVlvTjJNV09fUHhrZTNVUXVlNk14TEJfVHdUcklQaFc4bnI1RkN3UlI1NTJhbU84UEhwZXM1Umd3d0J1SlA0c3NOem9zTVFsaEFJUVFHbVAwSTBSel9NYWcySVpTVUdyLTk5LVVQTzlmYThmZk1FM3VSRm9Hd3BB0gHPAUFVX3lxTE5CQWFGVjQ2T1lRR1dETjFkS2VhV2pOYzFTSDhmTVUyeFlXczZJVzYyUXBtZHZjMVR4bFVoN1ZEWjlycklqeXk1QkdWb3ZIWFNIb0NRVmVuVWp4b0tyQm9PcTl4QlBNMDZTZXFOQWlGOUxnVFVrdGRuS0p1V1VqQ3ZMdFcyMWg5ZVhUWDhYX0I3a1p2UXY3TXprWm92QVUzN3FnT1JTRDZWd21SQUE1ektWVmdQV3dJRWY5d0ZZdjFwYkdiZDh6VTA3aVE5d3JQOA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX0NrLWlGOE05MFBLeVp2STNJUkVsQmFmNTZnOWV5UmwybmQ2bklmVlJ5dE40a0ljR0c5YUZjbWFSdTRqa0NvS3VndTQ1RW1MdVBfU01nQk1UNjJXRHcxRGtQcU56RV9IYmoxWXVNaXZuZ3Y1dS0wdF9RZ0dIcGYxbHRPaG1LWW9BR3FzQ3VNaEtpUmR2cnVYYVAzVWxjWTJQbVU5eEhHSl9MUnpGNWRmWEhRc0tkNXdhcWIwVUQtTE1aWTJmYUc0eEhZeWpsQXPSAdQBQVVfeXFMTlIzbk5ld2dFRzBndHduOW12RGVGVlZ5clhBMDYxSTBVZGk3eDRlNmFQZ25fQ3V4MzFhS2xfdXN2Vjdib2FENkI1MzhaWFdySjVYeG9vSEZMX1ZkeUFBc1FGVl9WdVBUekNaN0x6bXNiR2VWNHByNDQ0RlhBZWhwbDJ0MDFUQW9zUzhCMG1hblFCZzZXcjZVTVJSNFY0V0JSZlZVdGVENENnR3ZiaVllNkctbFhDczF2eGx3QzVnQ2l3N01YTWJfMWV4SWJQR2ZrU1JnWFo?oc=5"
      }
     ]
    },
    {
-    "headline": "Delimitation Commission: केंद्र सरकारकडून परिसिमन आयोगाची स्थापना माजी न्यायमूर्ती सतीशचंद्र",
+    "headline": "January 2027 Monthly Horoscope : तूळ, वृश्चिक, धनु, मकर, कुंभ, मीन.. आजपासून जानेवारी 2027 महिना बिग गेमचेंजर!",
     "lang": "mr",
     "coverage": 1,
     "sources": [
      "ABP Majha"
     ],
-    "published": "2026-12-31T01:31:40+00:00",
+    "published": "2027-01-01T01:44:00+00:00",
     "links": [
      {
       "source": "ABP Majha",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOT3RwaV8yRzJ3Q0o0QjdyNktuMTRNQ0R5SWlzT3pVQUhfUHZyOE9uLXJkejE5elVleGI2alp1YzF1Vkc0SGZGR1AyYlVoUXFvQUxGS29CbXpYWFVReFVrRXVOZXgxVk9RQ0JIejZ0VTFWYUhWd2ZlaWJibXVwbG1tWW5sSVo1dGJJcGFZbkM0eURNZG1yNWczcXdTSlZjckEwWnhyY2tYSlk4MEdMSnI0TGNKNGRDZXV1UGdSQzNQaUtPSHdHcnlQYnUwYlJWZXVYc2RzX2xublozNGZnTmFjcllIQUg4VVZURVBZOUNsU2NWZTg1a2Y5ZmV6XzRMUlJrbkJNenZHTm9xLU1UMHlaNjQtemp0YURHN3NhUkRwNnBNR2o2SjVZckNJVW9BaEdqbWczX0VTQWNMc2hZdjdPMWZ4Z9IByAJBVV95cUxPMm55cEhicWdZNkdNSmptX3RDYXZoZHdybUlhTUFTTFNKWmlEYzkzckxhTlNScE1MOHROY3hDVzBZdzNFX3B3a2hGZGhUdXhuMF93ZVhEenNIMmVIVUN0emVhQWNGeFpTSDE0NEg1ZWE2d3ZqWU9vd3VkZlk2TkxOYjRudmo1UlBRazJiTnF0QjU2VDFnVHpRN3hFb0FNUmZ1X2tCVC1NMzhPdUpEUzZJQm1JQkVYOHFPMnNlai1ZM1JVTnlIeUJTeDZwUVo4OFd2Mm10X0pCaWlYX1VpTnQwLXEwbm5kTU1Za09wVlhTMl9QMy12Q1FuWTlQaWI0d1IwZlNMN1RlNS1fZkppR1EyNFdaNkZZV19CZEpsQS16bjNlWmh1SldMZ1NZVVpJVmhPR2M0bUVRV3QzajBqVUswQnVjSmp4YkNa?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQNEo3eUlLTnBiTmxxZjd6WkowTjJFaUNCWXVCczBPMmNrTjUtXzk5dVlHMjdjejI1dnRLalNIYS1aaDBqQVN2V0laYy1IcVFTTDQtcWkySVpROU5MbTU1LTBKckszOEhxanRhTEtGam5uX3YwQW4yazF6VURUUXZVRWx0VTFCSWpXb0Jva1lQMUhzd3RQMFhJYUlPVzRtc2FKby1KYktjbFhBM2E4RHA4TlhmVE0yaU15WlpuQ1Zjb3E3d2JHU0x6U2JQWGpSTzBEaVZ5NHFHZUtJZ1dhWElRSHVqTTFXd2xEUm1pMWM3OGFUamtRbzNYQUhyQ2xwM1RBYnpCU1F6ekZJY0NQSEtFVzVFMXg4bFZrNGZMaHF6WXdLT1lxTkl1VS1sSmxxaEticUxJ0gG4AkFVX3lxTE56MUtDZ3BWb3dCTktDQmxrQlhRUFJCM3NtNXVfRTUyeXF4d0JvbW91ZjdQRDhkakVabjNtYm9WcHlxYTlJQ1hYYjZ6YUdtOS00akI3TXZQeHFTckIxM19wNXhnLXZib2pwaXpfSzNrelNvU2xvbWNCRmpWYWUxRzgxcGtVY190QWxHWXRLVGZRSUI4ZmZWX3Bha0N4UVRoWmg2VjY5MkpMWVl1OFdBWFRiLVY1UzFJZGs2TWlDaGZBTmVaLXhKd2tsUF9MQ3NxdnVGcGR4REQ3SjdCeW9NV2xvZnpjNElYM2NCX3J3NVRnNC1yQi0zTmV4MnozdDlJVEhySnhqTkpXbVdLVFFxNkRUWGNTN095S1ZES2YxeGV0amRhTXQwTkZQUmtzMXBqNW9sNTlkZ0NEZQ?oc=5"
      }
     ]
    },
    {
-    "headline": "Maharashtra Drought Relief: दुष्काळग्रस्त शेतकऱ्यांना पंधरवड्यात दोन हजारांचा पहिला हप्ता : कृषिमंत्री भरणे",
+    "headline": "नववर्षात हिंदुस्थानचा क्रीडाक्षेत्रात कस; क्रिकेटचा विश्वचषक, नीरजची प्रतीक्षा अन् ऑलिम्पिकची नवी लढाई",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Agrowon"
+     "Saamana"
     ],
-    "published": "2026-12-31T01:15:00+00:00",
+    "published": "2027-01-01T01:32:02+00:00",
     "links": [
      {
-      "source": "Agrowon",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNE5aS3p2Vmo0WmpBM0xQM3FtMkl3b3FkaGF1NHdkYl9NM2Q1U1pfeWc3QTVDMENkNVZhQWNaZUtxbldZMXRmTTV5Vm0wZ3hlQ2JReFJ1dVhKdGhuclpTSmFLYXYyb2ZqYnVuZnF4UERfVi1zcXE0ZmxGVUNNRWg1b1hzRUF6cWJ3RXNVNURHMFd5cmJISDlzcmdvZmt0Z05rRVphWFJB?oc=5"
+      "source": "Saamana",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDJ0U3NFcDdyUnVDY0NmMGxCQVdNVlY2NGxOeUY5NmNIdnlxdXZyYVlnR195NHRUZ0Z0dVV5N0pOdWM1c1dtckNvVUJ6OS1nMThrSEhhaUhpcG5telNSZWNQVjVWT2FRRDJWTEZGWXFmalduWHZLcWE1YXVyT0lBWloxRzh4VUlZcjBBWG9uMExVZ1FNYkpYY3pZcw?oc=5"
      }
     ]
    },
    {
-    "headline": "Maharashtra Weather Update: तापमानात चढ-उतार कायम; राज्यात थंडीचा प्रभाव कमी",
+    "headline": "कॅलेंडर बदलले आहे, आता... जागतिक अस्थिरता, दुष्काळ अन् एआयच्या युगात विवेक जपण्याचे २०२७ मधील आव्हान",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Agrowon"
+     "Lokmat.com"
     ],
-    "published": "2026-12-31T00:30:00+00:00",
+    "published": "2027-01-01T01:31:00+00:00",
     "links": [
      {
-      "source": "Agrowon",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHFGMXhKb3lqSmotcnNXYnl5SWZKLVlJM3Q1dG5NalVVUjZpWHQ4U2RISUNvTV9EaDJYUGJRNVFmOWw4WGR1Tk1ub1dHUXN3RzdpUmlGcVFNc1pENENOMTM3cXdfb2dQWGF3cW96Nl9WNVhoZWZMNUs0N3gxVFIzN2RyX2hyQTNsSGVwU2tURUVmYVBZRmk3T29oLWVCWDdaVGlvNi1Ncw?oc=5"
+      "source": "Lokmat.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSFgxQndXYUkzR3h2SEJBeHF3U1RSM29wdC01aVZiNE9ENDYzX3I5REFEQmtZWWJNclh4SVVRS2lodG1WNDBocS00SndUT2F3TG40cWprYm5NYmVuYlJOM0VZcXNTd3pGWG5VandHZ3lMTnF5bWxxZlAxLXZKVlBNVXpKbEpXdVRQblJaVEhacFZaRC1EUVpWUUNIOFVNa1I4b2lYNXd2Q09Sdmlkd3JtY1p0Mmt3eHlBVTJXQ2dISmh4eUExMFBR0gHMAUFVX3lxTFBBRGtKZXFyTnU1eFB6WDBOQnZTdi1scDhzNmExZHVDMVNEYUV4ZUptblBKbmNYS1VCdW9pSGQ1eVFyT29kS0MwZGRQYnBMUDhlX2pqbDRpaVphV0FQdkQ0dGp1Wk8zVzB0eFhHNmN6UmNFekxvODZaT3BQSG55Zzl3WERqQWNjanY0XzRLemx3VnlZNEtVb2h6VkxnVUlYamxfdjJBOEZRdFRSZXZBV0hNLWdpTzJWNkJZMUUyWjNjSkpibXZmTVJwZ2JBbQ?oc=5"
      }
     ]
    },
    {
-    "headline": "Vidyanand Bapat 31st Celebration plan: पुण्याच्या विद्यानंद बापटांचा थर्टी फर्स्टचा प्लॅन कसा असतो आणि नव्या वर्षाचा संकल्प काय?",
+    "headline": "क्रीडानगरीतून – पंतने परिस्थितीनुसार खेळावे!",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "ABP माझा"
+     "Saamana"
     ],
-    "published": "2026-12-30T23:49:05+05:30",
+    "published": "2027-01-01T01:00:52+00:00",
     "links": [
      {
-      "source": "ABP माझा",
-      "url": "https://marathi.abplive.com/news/pune/vidyanand-bapat-31st-celebration-plan-and-2027-new-year-resolution-marathi-news-1449603"
+      "source": "Saamana",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xOXZ4Nk9wV1pqRHk1OGpEc0tTUm1iMFBzNG5ycVQxclhET29fN05wRlQ5V2dYZ2Fra3V3S29Kb1hvbW1YcWh4TVp2TERLVWU3UXVqSW9RSUZEVkdPZEV2ckJQNTlYazg4UDktaWJyQUpaQQ?oc=5"
      }
     ]
    },
    {
-    "headline": "Shambhuraj Desai : शंभूराज देसाईंकडून पोलीस सहकाऱ्याच्या निवृत्तीची माहिती मिळताच विशेष सन्मान; अनपेक्षित आदराने कोरडे यांच्या डोळ्यांत तरळले आनंदाश्रू!",
+    "headline": "New Year Celebrations : नववर्षाचा जल्लोष...",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "ABP माझा"
+     "Pudhari"
     ],
-    "published": "2026-12-30T23:32:28+05:30",
+    "published": "2026-12-31T23:51:39+00:00",
     "links": [
      {
-      "source": "ABP माझा",
-      "url": "https://marathi.abplive.com/news/politics/shambhuraj-desai-felicitate-police-officer-after-getting-information-about-his-retirement-from-police-service-marathi-news-1449601"
+      "source": "Pudhari",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXBiQkRxMmh4dlFzOEVpcjl5WktWU1ZEOXdyTUhOYWNiYmJ0SlJ5aGROc2hIRUVyazlZelQ1cVdMMmV4TThNQVQzemt3MlVLMlRDdWF5MjRMZmpxS1FRc3lQSTlKVHROblZMLWdsRl81M09ubGduU1hMdTNnY1h3QUJkbjRTY2IxOXlNcXRVb2t3NHFXbGpkaEQxY0RuMHdMVWN0b3RySnVOckct?oc=5"
      }
     ]
    },
    {
-    "headline": "विद्युत दिव्याने उजळला आधुनिक जगाचा प्रवास",
+    "headline": "खुशबू पूर्णेकरांना जबरदस्ती ताब्यात घेतले, संतापाची लाट; मानपाडा, मनोरमानगर आणि आझादनगरात बंद",
     "lang": "mr",
     "coverage": 1,
     "sources": [
-     "Aapla Mahanagar"
+     "Saamana"
     ],
-    "published": "2026-12-30T22:30:55+00:00",
+    "published": "2026-12-31T23:22:14+00:00",
     "links": [
      {
-      "source": "Aapla Mahanagar",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQalgtYllmbjE4d2dka2Y1bm1iSEtXV0VnSm9mMTlYSHlZeVJ1WV9CdXhwTFJ0dFJxM05aM1JDZm1wVFdOVy1hYzNtalRIWmF2eTVCR2VDbmhQanJEeWZ4Q0N2Y2o4Mk4zVEJiU0cyR2l3V2NKVDl3dk1VRnpaOVUtaTYyV0w0QjJLNUpRM3h5NnhVY18zbWVpQkxIMUYtcDVLdW9LMlRDWUtOMmt3emhXRGw1SUQ0Wnc4TlQwMFNEa290ZDdsYkZGNEFpcDFRQ1ZvVmJiMzIzbDlDTHkyQmhzdEdvWUV0enh4ZGljUEcxcGYxY19IekRxbVZ3R3Zfb1UxMzVSODdHV3JXaFc5dEFsVm1nQdIBmAJBVV95cUxPSmFTVHNZUVU2bV8zaEhKWlZSSVE0UUtHRG9zTWdObWZIeE82Y1NCeF9TWUZfc0wwN1g3aUpKbzhrV1IxRXFKS1FfcDJNblduWUZRb2VhQUNXZWhSMFVlLWJ6MC1jUG9ZSDFSNVc5cDR6TXBUQ3M4alQwM3pISXRZaTNTOHRSMjJvQ1M4RjNNSm9YMU14TVpCakFFUG5RWnA1VGFNbmJhTXpQVTNqcGN1VklpWXU2V1NkTFNYZkVyM213dVNQN3FKOWJfVEliNzVwYW5xdXNmR2o1OHVCWHROYmxVUjNuRnJLZUFNbFA2czdCMVVMTDJ4aW1BODNxRHdJLWFGck54SU1BS1dyd2NURFVsS0t6NVpo?oc=5"
+      "source": "Saamana",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHhxUXNOVDhFY3lXSVA4eGlCcDhsbGNMeXJhRXJWcEwwalJlQ0RrNEJxTmZnY1Vob3hBRFNuekNkenljcF82YTVJV1UzS3dHTnhmaWpkQ2JuWnZIRmdxeWc4b2M2NXNCQlk0eUpaTHlpNC1OMHNnYi1qdDRyTS1QbW02cHl6M05SMDhZUTFDdGdDMTkyQlZUM1FR?oc=5"
      }
     ]
    },
    {
-    "headline": "Cricket News: युवा फलंदाजानं एकाच ओव्हरमध्ये 7 षटकारांसह 4 चौकार मारले, टीमच्या नावावर एका ओव्हरमध्ये 66 धावांची नोंद, नेमकं काय घडलं?",
-    "lang": "mr",
-    "coverage": 1,
-    "sources": [
-     "ABP माझा"
-    ],
-    "published": "2026-12-30T22:22:26+05:30",
-    "links": [
-     {
-      "source": "ABP माझा",
-      "url": "https://marathi.abplive.com/sports/cricket/hpca-inter-district-u14-tournament-2026-27-hamirpur-vs-solan-namhey-mittal-created-history-hit-7-sixes-and-4-fours-team-get-66-runs-with-no-balls-extra-runs-1449598"
-     }
-    ]
-   },
-   {
-    "headline": "अब्दुल सत्तार रुग्णालयात, जरांगे पाटलांच्या तब्येतीची विचारपूस; एकनाथ शिंदेंवरील नाराजीबाबत चर्चा, नेमकं काय म्हणाले?",
+    "headline": "Sandeep Deshpande wife Swapna Deshpande: संदीप देशपांडेंच्या पत्नीला कंत्राटी तहसीलपदावरुन हटवण्यामागील कारण समोर, उचलबांगडीच्या  पत्रात फक्त एकच शब्द....",
     "lang": "mr",
     "coverage": 1,
     "sources": [
      "ABP माझा"
     ],
-    "published": "2026-12-30T21:47:07+05:30",
+    "published": "2026-12-31T23:08:01+05:30",
     "links": [
      {
       "source": "ABP माझा",
-      "url": "https://marathi.abplive.com/news/politics/abdul-sattar-meeting-manoj-jarange-patil-health-update-discusses-displeasure-with-eknath-shinde-maratha-agitation-1449596"
+      "url": "https://marathi.abplive.com/news/politics/mns-sandeep-deshpande-wife-swapna-deshpande-removed-relived-from-sra-tehsildar-post-what-is-reason-mention-in-letter-mns-vs-bjp-marathi-news-1449704"
      }
     ]
    },
    {
-    "headline": "बुमराबाबत सावध पवित्राच? बॉर्डर-गावस्कर करंडकात तीन कसोटी खेळण्याचीच शाश्वती",
+    "headline": "Solapur Lokmangal Sahitya Puraskar: लोकमंगल राज्यस्तरीय साहित्य पुरस्कार जाहीर,  डॉ. महेंद्र कदम यांना सोलापुरी साहित्य पुरस्कार",
+    "lang": "mr",
+    "coverage": 1,
+    "sources": [
+     "ABP माझा"
+    ],
+    "published": "2026-12-31T22:47:22+05:30",
+    "links": [
+     {
+      "source": "ABP माझा",
+      "url": "https://marathi.abplive.com/entertainment/lokmangal-sahitya-puraskar-award-ceremony-winners-list-2026-marathi-news-1449703"
+     }
+    ]
+   },
+   {
+    "headline": "अमेरिकेत चिनी वाहनांवर १५ वर्षे बंदी",
     "lang": "mr",
     "coverage": 1,
     "sources": [
      "Loksatta"
     ],
-    "published": "2026-12-30T21:39:35+00:00",
+    "published": "2026-12-31T22:23:15+00:00",
     "links": [
      {
       "source": "Loksatta",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkMtUzN1M2xTY0p1eDJrR0VtT0xKNWVFenp2eTFTd1hrWFRQaWNwbHJZenRTT0VqeW5jc0pNRU9XNDVGYmpMUDdtV2tfcWR1VVhFUTVTVDdQRzUxQWVsVjY5YmJGekdTOGRLRmJBczRoY2pRTnFkd29jYXZZY3lESUtIT2dqRDh4Y0JRRDVHM2RIX2hIbjdGLdIBnwFBVV95cUxOUkRTdWxOUmt0TnRXamd2TzV5ekpqbEE4QVlUYjZvb0hGeGpKd2tIcWxWeDZGXzRjXzFXTFhsWk5IWUJMZk9wb3NxdjN2R0JDNmRsV0pRN3VRZkQ3MG82aG02NEI4aHZ4dm9OMk5ONm8xeGt4ODdnekVJY2RfY3YxNUZrUERTbE9sRVZlSTF5LUUzZlMtZml5QlpZZmo3a0U?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQjJTbXNxZFlveS0xal9yUWhkNWpMQlNGYTYwR3JoTVNMYk1EbE55MTM2dlFOWkw4ZTMtQm0walFmcjlsU0xDb0NDM3ZxcTN3S1lBMzB3dEYxSHEtSjZxMFRFakpjZ3hTalJGNV9aWVVXbllTenRtSC1CdUYyN3Z5V0NYV3BPMmxhdjNFa1l5Z0x0eUtqZEHSAZwBQVVfeXFMUEFldVhCckFabUUxM2F3V1M3cTBkWjlvQ04tUXZXTnVrRnFMNVU5WGJyWVd5QVkteWRZd1lqZm1xZ0dyM1FYRGd1bGppNTViZm9MR3RDT2hwNzJmdkg0QVlOMkxucEg3RUxqbXdXcHl4MVpkRl9FeHdXMWxyeVIxMnlNX284Q3BCVmlNRUhSdUJGZzRralZ2Nk5UaWRX?oc=5"
      }
     ]
    },
    {
-    "headline": "Satara News: उदयनराजेंच्या समर्थनार्थ साताऱ्यात संतापाचा उद्रेक; आक्षेपार्ह रील करणाऱ्या तरुणीविरोधात सातारा पोलिसांत तक्रार, उदयनराजेंची कार्यकर्त्यांना बंद मागे घेण्याची सूचना",
+    "headline": "मुंबईत दोन वेगवेगळ्या अपघातात तिघांचा मृत्यू; आयशर टेम्पोच्या धडकेत कारमधील पती ठार, पत्नी गंभीर जखमी",
     "lang": "mr",
     "coverage": 1,
     "sources": [
      "ABP माझा"
     ],
-    "published": "2026-12-30T21:27:28+05:30",
+    "published": "2026-12-31T21:13:28+05:30",
     "links": [
      {
       "source": "ABP माझा",
-      "url": "https://marathi.abplive.com/news/politics/satara-udayanraje-bhonsle-supporter-aggressive-against-woman-for-objectionable-reel-filed-complaint-at-satara-city-police-station-1449595"
+      "url": "https://marathi.abplive.com/crime/mumbai-three-people-died-in-two-separate-accidents-in-mumbai-bhiwandi-husband-in-a-car-was-killed-1449698"
+     }
+    ]
+   },
+   {
+    "headline": "Savarkar Saha Soneri Pane Book: सावरकरांच्या 'सहा सोनेरी पाने' पुस्तकातील छत्रपती संभाजी महाराजांविषयीच्या लिखाणाविषयी वकिलांकडून कोर्टात विचारणा, पणतू  सात्यकी सावरकर म्हणाले, 'पूर्ण पुस्तक वाचून सांगतो'",
+    "lang": "mr",
+    "coverage": 1,
+    "sources": [
+     "ABP माझा"
+    ],
+    "published": "2026-12-31T21:12:14+05:30",
+    "links": [
+     {
+      "source": "ABP माझा",
+      "url": "https://marathi.abplive.com/news/politics/rahul-gandhi-lawyer-ask-question-to-vinayak-savarkar-great-grandson-satyaki-savarkar-about-writing-about-chhatrapati-sambhaji-maharaj-in-saha-soneri-pane-book-marathi-news-1449699"
+     }
+    ]
+   },
+   {
+    "headline": "Satara : घराचा हप्ता थकला म्हणून थेट घरालाच लावले कुलूप, फायनान्स कंपनीचा मुजोरपणा, ठाकरे गटाचे पदाधिकारी मदतीला",
+    "lang": "mr",
+    "coverage": 1,
+    "sources": [
+     "ABP माझा"
+    ],
+    "published": "2026-12-31T20:41:12+05:30",
+    "links": [
+     {
+      "source": "ABP माझा",
+      "url": "https://marathi.abplive.com/news/satara/satara-finance-company-news-because-an-installment-was-missed-the-finance-company-locked-the-house-itself-1449697"
      }
     ]
    }
@@ -1386,210 +1395,231 @@
  },
  "trends": [
   {
-   "query": "రాశి ఫలాలు",
+   "query": "mysaa movie review",
+   "traffic": "100+",
+   "published": "2026-12-31T18:40:00-08:00",
+   "articles": [
+    {
+     "title": "Mysaa Movie Review and Release Live Updates: Rashmika Mandanna turns emotional over raw action drama; advance bookings cross Rs 7.15 cr",
+     "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mysaa-movie-review-release-live-update-rashmika-mandanna-eswari-rao-mysaa-review-and-box-office-collection/liveblog/137213649.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Where Was Rashmika Mandanna's Mysaa Shot? Explore The Filming Locations",
+     "url": "https://www.ndtv.com/travel/where-was-rashmika-mandannas-mysaa-shot-explore-the-filming-locations-12534243",
+     "source": "NDTV"
+    },
+    {
+     "title": "Entertainment Buzz",
+     "url": "https://theshillongtimes.com/2026/12/30/entertainment-buzz-612/",
+     "source": "The Shillong Times"
+    }
+   ]
+  },
+  {
+   "query": "is stock market open today",
+   "traffic": "100+",
+   "published": "2026-12-31T18:40:00-08:00",
+   "articles": [
+    {
+     "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "US stocks stumble to end 2026, down for fourth straight day",
+     "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+     "source": "Reuters"
+    },
+    {
+     "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+     "source": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "query": "stock market today",
+   "traffic": "200+",
+   "published": "2026-12-31T18:40:00-08:00",
+   "articles": [
+    {
+     "title": "Sensex, Nifty end 2026 on bullish note, but post first annual decline in 11 years",
+     "url": "https://www.telegraphindia.com/business/sensex-jumps-702-points-to-settle-at-82249-in-last-trading-session-of-2026-nifty-surges-231-points-to-25309/cid/2196975",
+     "source": "Telegraph India"
+    },
+    {
+     "title": "Markets wrap up last session of 2026 on bullish note; record first annual decline in over a decade",
+     "url": "https://theprint.in/economy/markets-wrap-up-last-session-of-2026-on-bullish-note-record-first-annual-decline-in-over-a-decade/3141194/",
+     "source": "ThePrint"
+    },
+    {
+     "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty signals weak opening; US markets fall",
+     "url": "https://www.moneycontrol.com/news/business/markets/stock-market-live-updates-nifty50-share-price-sensex-share-price-crude-fii-gift-nifty-rupee-latest-updates-01-01-2027-alpha-liveblog-14114786.html",
+     "source": "Moneycontrol.com"
+    }
+   ]
+  },
+  {
+   "query": "pakistan",
+   "traffic": "100+",
+   "published": "2026-12-31T18:30:00-08:00",
+   "articles": [
+    {
+     "title": "Zardaris' 'Jugular Vein' Concern Amid Asim Munir's Gamble To Redraw Pakistan",
+     "url": "https://www.ndtv.com/world-news/zardaris-jugular-vein-concern-amid-asim-munirs-gamble-to-redraw-pakistan-12533422",
+     "source": "NDTV"
+    },
+    {
+     "title": "'Will get my hand severed, but won't sign': Pakistan President amid Asim Munir's reported plan to split p",
+     "url": "https://timesofindia.indiatimes.com/world/pakistan/will-get-my-hand-severed-but-wont-sign-pakistan-president-amid-asim-munirs-reported-plan-to-split-provinces/articleshow/137190294.cms",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Devolve not divide",
+     "url": "https://www.dawn.com/news/2054713",
+     "source": "Dawn"
+    }
+   ]
+  },
+  {
+   "query": "is market open today",
+   "traffic": "2000+",
+   "published": "2026-12-31T18:20:00-08:00",
+   "articles": [
+    {
+     "title": "Stock Market Holiday Today: Are BSE And NSE Closed On January 1, 2027?",
+     "url": "https://www.ndtvprofit.com/india/stock-market-holiday-today-are-bse-and-nse-closed-on-january-1-2027-12526303",
+     "source": "NDTV Profit"
+    },
+    {
+     "title": "Stock market holidays 2027: Are BSE, NSE open or closed today on January 1, New Year’s Day?",
+     "url": "https://www.moneycontrol.com/news/business/markets/stock-market-holidays-2027-are-bse-nse-open-or-closed-today-on-january-1-new-year-s-day-14114660.html",
+     "source": "Moneycontrol.com"
+    },
+    {
+     "title": "Is the stock market open on New Year's Eve and New Year's Day? Trading hours heading into 2027.",
+     "url": "https://finance.yahoo.com/personal-finance/investing/article/is-the-stock-market-open-on-new-years-eve-and-new-years-day-trading-hours-heading-into-2027-133327524.html",
+     "source": "Yahoo Finance"
+    }
+   ]
+  },
+  {
+   "query": "সংবাদ",
+   "traffic": "200+",
+   "published": "2026-12-31T18:20:00-08:00",
+   "articles": [
+    {
+     "title": "ডিএসইতে লেনদেন ছাড়ালো ১১৭০ কোটি টাকা",
+     "url": "https://dailyinqilab.com/bangladesh/article/980995",
+     "source": "দৈনিক ইনকিলাব"
+    },
+    {
+     "title": "সূচকের উত্থানে বছর শেষ শেয়ারবাজারে",
+     "url": "https://samakal.com/economics/article/391189/%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%B6%E0%A7%87%E0%A6%B7-%E0%A6%B6%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87",
+     "source": "SAMAKAL"
+    },
+    {
+     "title": "বছরজুড়ে পুঁজিবাজারে স্থিতিশীলতা, প্রাণ ফিরেছে সূচক ও লেনদেনে",
+     "url": "https://www.banglanews24.com/banglanews-special/news/bd/1703172.details",
+     "source": "Banglanews24"
+    }
+   ]
+  },
+  {
+   "query": "oneindia tamil",
+   "traffic": "200+",
+   "published": "2026-12-31T18:20:00-08:00",
+   "articles": [
+    {
+     "title": "ஜம்மு-காஷ்மீரின் பந்திபோரா மாவட்டத்தில் பனிச்சரிவால் உயிரிழந்தவர்களுக்கு பிரதமர் இரங்கல்",
+     "url": "https://www.pmindia.gov.in/ta/news_updates/%E0%AE%9C%E0%AE%AE%E0%AF%8D%E0%AE%AE%E0%AF%81-%E0%AE%95%E0%AE%BE%E0%AE%B7%E0%AF%8D%E0%AE%AE%E0%AF%80%E0%AE%B0%E0%AE%BF%E0%AE%A9%E0%AF%8D-%E0%AE%AA%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AA%E0%AF%8B/?comment=disable",
+     "source": "PM India"
+    },
+    {
+     "title": "காணொளி: ஜம்மு காஷ்மீரில் பனிச்சரிவு - 'சுமார் 60 பேர் உயிரிழப்பு'",
+     "url": "https://www.bbc.com/tamil/watch/cm5yypvq5g1vo",
+     "source": "BBC"
+    },
+    {
+     "title": "ஜம்மு - காஷ்மீர் பனிச்சரிவு: 28 பேர் பலி! 6 பேர் காணவில்லை",
+     "url": "https://www.dinamani.com/india/2026/Dec/31/jammu-and-kashmir-avalanche-28-dead-6-missing",
+     "source": "DinaMani"
+    }
+   ]
+  },
+  {
+   "query": "elon musk",
+   "traffic": "100+",
+   "published": "2026-12-31T18:20:00-08:00",
+   "articles": [
+    {
+     "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute",
+     "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Elon Musk downplays use of Anthropic's AI to train Grok",
+     "url": "https://www.thehindu.com/sci-tech/technology/elon-musk-downplays-use-of-anthropics-ai-to-train-grok/article71875153.ece",
+     "source": "The Hindu"
+    }
+   ]
+  },
+  {
+   "query": "india vs zimbabwe",
+   "traffic": "200+",
+   "published": "2026-12-31T18:20:00-08:00",
+   "articles": [
+    {
+     "title": "Zimbabwe captain Raza excited about landmark India tour",
+     "url": "https://www.thehindu.com/sport/cricket/zimbabwe-captain-raza-excited-about-landmark-india-tour/article71874009.ece",
+     "source": "The Hindu"
+    },
+    {
+     "title": "Match Predictions: Zimbabwe Tour of India 2027 - 1st ODI Match - India vs Zimbabwe - January 3rd",
+     "url": "https://www.cricketworld.com/match-predictions-zimbabwe-tour-of-india-2027-1st-odi-match-india-vs-zimbabwe-january-3rd/115036.htm",
+     "source": "Cricket World"
+    },
+    {
+     "title": "Zimbabwe cricket team hold practice session at Eden Gardens ahead of ODI series against India",
+     "url": "https://www.aninews.in/news/sports/cricket/zimbabwe-cricket-team-hold-practice-session-at-eden-gardens-ahead-of-odi-series-against-india20261231215548/",
+     "source": "ANI News"
+    }
+   ]
+  },
+  {
+   "query": "reserve bank of india updates",
    "traffic": "1000+",
-   "published": "2026-12-30T18:30:00-08:00",
+   "published": "2026-12-31T18:10:00-08:00",
    "articles": [
     {
-     "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (31/12/2026)",
-     "url": "https://www.eenadu.net/telugu-news/india/daily-horoscope-for-december-31st-2026-thursday-in-telugu/0701/126238914",
-     "source": "Eenadu"
+     "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+     "url": "https://www.reuters.com/world/india/india-asks-banks-simulate-cyberattacks-ai-powered-threats-mount-sources-say-2026-12-30/",
+     "source": "Reuters"
     },
     {
-     "title": "రాశిఫలాలు 31 డిసెంబర్ 2026: శోభన యోగం వేళ ధనస్సు, మకరం సహా ఈ 5 రాశులకు ఆర్థిక ప్రయోజనాలు కలిగే అవకాశం!",
-     "url": "https://telugu.samayam.com/astrology/daily-astrology/today-horoscope-31-december-2026-telugu-rasi-phalalu-shobhana-yoga-may-bring-financial-benefits-to-these-zodiac-signs/articleshow/137176388.cms",
-     "source": "Samayam Telugu"
+     "title": "Indian Banks’ Bad Loan Outlook Improves as RBI Sees Resilience",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/indian-banks-bad-loan-outlook-improves-as-rbi-sees-resilience",
+     "source": "Bloomberg"
     },
     {
-     "title": "Today Rasi Phalalu: ఈ ఏడాది చివరి రోజున ఏ రాశివారికి ఎలా ఉందో తెలుసా..?",
-     "url": "https://telugu.asianetnews.com/gallery/astrology/daily-horoscope-for-31-december-2026-complete-astrology-predictions-for-all-zodiac-signs-c8tlk2i",
-     "source": "Asianet News Telugu"
-    }
-   ]
-  },
-  {
-   "query": "warriors vs rockets",
-   "traffic": "200+",
-   "published": "2026-12-30T18:30:00-08:00",
-   "articles": [
-    {
-     "title": "WATCH Golden State Warriors vs Houston Rockets LIVE, Score Updates, Stats and NBA Play-by-Play",
-     "url": "https://steady.page/en/allsportsneworks/posts/38c7124c-a703-4053-8e8f-462512b4a1c2",
-     "source": "Steady"
-    },
-    {
-     "title": "Warriors vs. Rockets Prediction, Odds, Picks, Best Bets for Dec. 30",
-     "url": "https://www.fanduel.com/research/warriors-vs-rockets-prediction-nba-odds-spread-best-bets-for-12-30-2026",
-     "source": "FanDuel"
-    },
-    {
-     "title": "Steph Curry’s Status Revealed in Warriors vs Rockets Injury Report",
-     "url": "https://roundtable.io/sports/nba/warriors/news/steph-curry-s-status-revealed-in-warriors-vs-rockets-injury-report",
-     "source": "roundtable.io"
-    }
-   ]
-  },
-  {
-   "query": "मध्य रेल्वे",
-   "traffic": "100+",
-   "published": "2026-12-30T18:30:00-08:00",
-   "articles": []
-  },
-  {
-   "query": "बोर्ड परीक्षा",
-   "traffic": "100+",
-   "published": "2026-12-30T18:30:00-08:00",
-   "articles": [
-    {
-     "title": "परीक्षा तनाव नहीं, उत्सव है: आत्मविश्वास से गढ़ें सफलता की इबारत: डॉ. रघुवीर",
-     "url": "https://www.bhaskar.com/g/local/mp/sagar/news/exams-are-not-stress-they-are-celebrations-write-your-story-of-success-with-confidence-dr-raghuveer-dbp-140141132.html",
-     "source": "Dainik Bhaskar"
-    },
-    {
-     "title": "बोर्ड परीक्षा में सफलता चाहें तो एक आदर्श अध्ययन योजना बनाएं... समय का सही प्रबंधन देगा सक्सेस",
-     "url": "https://www.jagran.com/uttar-pradesh/meerut-city-meerut-expert-tips-for-board-exam-success-study-plan-40486430.html",
-     "source": "Jagran"
-    },
-    {
-     "title": "Mirzapur News: अंकों के दबाव में न आएं, आत्मविश्वास से परीक्षा की तैयारी करें",
-     "url": "https://www.amarujala.com/uttar-pradesh/mirzapur/do-not-be-pressured-by-marks-prepare-for-the-exam-with-self-confidence-mirzapur-news-c-192-1-svns1034-167684-2026-12-31",
-     "source": "Amar Ujala"
-    }
-   ]
-  },
-  {
-   "query": "പോലീസ്",
-   "traffic": "100+",
-   "published": "2026-12-30T18:30:00-08:00",
-   "articles": [
-    {
-     "title": "പോലീസ് ചമഞ്ഞ് ലോഡ്ജിൽ അതിക്രമിച്ചുകയറി കവർച്ച; അഞ്ചുപേർ അറസ്റ്റിൽ | പോലീസ് ചമഞ്ഞ് ലോഡ്ജിൽ കവർച്ച; ശ്രീകാര്യത്ത് അഞ്ച് പേർ പിടിയിൽ",
-     "url": "https://www.mathrubhumi.com/thiruvananthapuram/news/five-arrested-for-robbing-lodge-impersonating-police-sreekaryam-local1ggyo1bn",
-     "source": "Mathrubhumi"
-    },
-    {
-     "title": "പോലീസ് ഉദ്യോഗസ്ഥര്‍ ചമഞ്ഞ് പണം തട്ടി; അഞ്ചുപേര്‍ പിടിയില്‍",
-     "url": "https://www.sirajlive.com/five-arrested-for-extorting-money-posing-as-police-officers-in-thumba-thiruvananthapuram.html",
-     "source": "Siraj Daily"
-    },
-    {
-     "title": "ഭീഷണിപ്പെടുത്തി 44,000 രൂപ കവർച്ച; അഞ്ചുപേർ അറസ്റ്റിൽ",
-     "url": "https://www.keralakaumudi.com/case-diary/kerala/arrest-1842809",
-     "source": "Kerala Kaumudi"
-    }
-   ]
-  },
-  {
-   "query": "चीता",
-   "traffic": "100+",
-   "published": "2026-12-30T18:30:00-08:00",
-   "articles": [
-    {
-     "title": "भारत में चीतों की आबादी 63 हुई, 2026 में रिकॉर्ड 36 शावकों का जन्म; एशिया में ईरान को पीछे छोड़ा",
-     "url": "https://www.aajtak.in/madhya-pradesh/story/india-cheetah-population-63-record-36-cubs-born-2026-lcln-dskc-2735212-2026-12-30",
-     "source": "AajTak"
-    },
-    {
-     "title": "मध्य प्रदेश में पांच महीने में 35 बाघों की मौत, संसद में सामने आया चौंकाने वाला आंकड़ा",
-     "url": "https://www.indiatv.in/india/national/madhya-pradesh-35-tigers-death-five-months-rajya-sabha-2026-12-29-1262111",
-     "source": "India TV Hindi"
-    },
-    {
-     "title": "परियोजना चीता और रामसर स्थलों का विस्तार 2026 की प्रमुख उपलब्धियों में शामिल : पर्यावरण मंत्रालय",
-     "url": "https://hindi.theprint.in/india/project-cheetah-and-expansion-of-ramsar-sites-among-major-achievements-of-2026-environment-ministry/1114398/",
-     "source": "ThePrint Hindi"
-    }
-   ]
-  },
-  {
-   "query": "चंद्र",
-   "traffic": "500+",
-   "published": "2026-12-30T18:20:00-08:00",
-   "articles": [
-    {
-     "title": "नए परिसीमन आयोग का गठन... जस्टिस सतीश चंद्र शर्मा बने अध्यक्ष, CEC ज्ञानेश कुमार को भी मिली जिम्मेदारी",
-     "url": "https://www.aajtak.in/india/news/story/new-delimitation-commission-2026-formed-justice-satish-chandra-sharma-chairman-ntc-drmt-rptc-2735253-2026-12-31",
-     "source": "AajTak"
-    },
-    {
-     "title": "कौन हैं SC के पूर्व जज सतीश चंद्र शर्मा? परिसीमन आयोग के अध्यक्ष बने",
-     "url": "https://www.abplive.com/news/india/delimitation-commission-who-is-former-sc-judge-satish-chandra-sharma-appointed-as-the-chairman-3233852",
-     "source": "ABP News"
-    },
-    {
-     "title": "केंद्र सरकार ने परिसीमन आयोग का किया गठन, जस्टिस सतीश चंद्र शर्मा संभालेंगे कमान, CEC ज्ञानेश कुमार को भी म",
-     "url": "https://www.indiatv.in/india/national/central-government-constitutes-delimitation-commission-justice-satish-chandra-sharma-head-cec-gyanesh-kumar-member-2026-12-31-1262412",
-     "source": "India TV Hindi"
-    }
-   ]
-  },
-  {
-   "query": "ಸುದೀಪ್",
-   "traffic": "200+",
-   "published": "2026-12-30T18:20:00-08:00",
-   "articles": [
-    {
-     "title": "ತಾಂಡವ್‌ ರಾಮ್‌ಗೆ ಸುದೀಪ್‌ ಗಿಫ್ಟ್‌ : ವ್ಯಕ್ತಿತ್ವ ಮೆಚ್ಚಿ ಬಿಗ್‌ ಬಾಸ್‌ ವೇದಿಕೆ ಹಿಂದೆ ಬೆಲೆ ಬಾಳುವ ಬಟ್ಟೆ ಕೊಟ್ಟ ಕಿಚ್ಚ",
-     "url": "https://vijaykarnataka.com/tv/bigg-boss-kannada/a-gift-from-kichcha-sudeep-to-bigg-boss-tandav-ram/articleshow/137097920.cms",
-     "source": "Vijay Karnataka"
-    },
-    {
-     "title": "Sudeep Bigg Boss gifts: ಬಿಗ್‌ಬಾಸ್ ವೇದಿಕೆಯಲ್ಲಿ ಸುದೀಪ್ ಅವರಿಂದ ಉಡುಗೊರೆ ಸ್ವೀಕರಿಸಿದ ಸ್ಪರ್ಧಿಗಳಿವರು",
-     "url": "https://www.prajavani.net/entertainment/tv/kiccha-sudeep-bigg-boss-contestants-gifts-list-4493926",
-     "source": "Prajavani"
-    },
-    {
-     "title": "Thandav Ram: ನಿಮ್ಮ ವ್ಯಕ್ತಿತ್ವ ನನಗೆ ತುಂಬಾ ಇಷ್ಟ ಆಯ್ತು: ಸ್ಪರ್ಧಿ ಕುರಿತು ಸುದೀಪ್ ಮೆಚ್ಚುಗೆ",
-     "url": "https://www.prajavani.net/entertainment/tv/kiccha-sudeep-gift-to-thandav-ram-bigg-boss-kannada-4493706",
-     "source": "Prajavani"
-    }
-   ]
-  },
-  {
-   "query": "bulls vs celtics",
-   "traffic": "100+",
-   "published": "2026-12-30T18:20:00-08:00",
-   "articles": [
-    {
-     "title": "Celtics vs. Bulls Most Popular Bets & Player Props: Preview & Injury Report",
-     "url": "https://news.bet365.com/en-us/article/celtics-vs-bulls-most-popular-bets-player-props-preview-injury-report/2026123021055806176",
-     "source": "bet365"
-    },
-    {
-     "title": "Chicago Bulls vs. Boston Celtics - 1st Quarter Highlights",
-     "url": "https://www.nba.com/watch/video/chicago-bulls-vs-boston-celtics-1st-quarter-highlights-2?plsrc=nba&collection=paul-george",
-     "source": "NBA.com"
-    },
-    {
-     "title": "Celtics Bulls Basketball",
-     "url": "https://www.corsicanadailysun.com/sports/national_sports/celtics-bulls-basketball/image_c7367e48-3ee4-5538-af23-60715922f14d.html",
-     "source": "Corsicana Daily Sun"
-    }
-   ]
-  },
-  {
-   "query": "കെ. മുരളീധരന്",
-   "traffic": "100+",
-   "published": "2026-12-30T18:20:00-08:00",
-   "articles": [
-    {
-     "title": "‘നിയമനം ക്രമപ്രകാരമല്ല, അച്ചടക്ക നടപടി സ്വീകരിക്കും’: ആരോഗ്യമന്ത്രി ഇടപെട്ടു, ടി.വി.പ്രശാന്തിന്റെ നിയമനം റദ്ദാക്കി",
-     "url": "https://www.manoramaonline.com/news/latest-news/2026/12/30/tv-prasanth-kannur-medical-college-appointment-order-cancelled.html",
-     "source": "Manorama Online"
-    },
-    {
-     "title": "മരിച്ച നിലയിൽ കണ്ടെത്തിയ എഡിഎം നവീൻ ബാബു കൈക്കൂലി വാങ്ങിയെന്നാരോപിച്ചയാൾക്ക് പരിയാരത്ത് സ്ഥിരജോലി",
-     "url": "https://malayalam.news18.com/news/kerala/prasanthan-who-accused-adm-naveen-babu-of-bribery-gets-permanent-job-at-pariyaram-mm-799976.html",
-     "source": "News18 Malayalam"
-    },
-    {
-     "title": "'സർക്കാരിന്‍റെ പ്രതിച്ഛായ മോശമാക്കാൻ ശ്രമം, പ്രശാന്തിനെ പിരിച്ചുവിടണം': ടി.ഒ. മോഹനൻ",
-     "url": "https://www.deepika.com/kerala/tv-prasanth/to-mohanan/attempt-to-tarnish-the-governments-image-prashanth-must-be-dismissed-t-o-mohanan-236239",
-     "source": "Deepika.com"
+     "title": "RBI puts cybersecurity and data governance at the centre of bank supervision for 2026-27",
+     "url": "https://thepamphlet.in/rbi-puts-cybersecurity-and-data-governance-at-the-centre-of-bank-supervision-for-2026-27/",
+     "source": "The Pamphlet"
     }
    ]
   }
  ],
  "recent_posts": [],
- "failed_feeds": []
+ "failed_feeds": [
+  {
+   "feed": "RBI press releases",
+   "error": "404 Client Error: Not Found for url: https://www.rbi.org.in/pressreleases_rss.xml"
+  }
+ ]
 }
